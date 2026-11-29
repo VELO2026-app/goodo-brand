@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.5.0 (prepared; the tag waits for the owner)
+
+FE-280 (https://linear.app/velo-space/issue/FE-280): the message templates of Goodo, as comms 4.4
+reads them from the brand package (the `texts` slot, catalogue `comms/`; velo BE-268). The look is
+not touched: `skin/` is the 0.4.0 one, contract stays `2.3`, so the pin in velo's
+`.github/brand-skins.json` does not have to move.
+
+- New package `texts/` (`primer-package.yaml`: schema 1, contract "1.0"; `README.md`).
+- `texts/comms/{ru,en,uk}.yaml`: 59 keys each, the same set and the same variables as VELO's: 48
+  human types x (`in_app`, `telegram`, `email`), three `msg.*` pass-through types, eight e-mail
+  only types (`login.email_code.{verify,reset,link,sign_in}`, `account.{password_changed,
+  already_exists,email_changed,telegram_linked}`).
+- Goodo wording: "session" for "practice" in every language and form (ru "сессия", uk "сесія",
+  en "session"; the rules of `goodo-texts`), the brand is "Goodo". ru and en `telegram` equal
+  `comms-profile/templates/` + the `goodo-texts` 0.1.2 overlay leaf by leaf, with one change:
+  the two buttons that said "Open VELO" (`system.announcement`, `school.member_blocked`) say
+  "Open Goodo". Everything else (uk, `in_app`, `email`, the code letters) was derived from the VELO
+  texts by the same rules and **has not been read by Goodo**.
+- Provisional keys and per-language topic lines: as in velo-brand 0.4.0.
+- **One `texts` package per instance.** Goodo's passport takes its `texts` package from
+  `goodo-texts` today (`ui/<lang>.json`, "session" in the UI, and a `comms/templates/` overlay that
+  comms 4.4 no longer reads). This package carries `comms/` only. Before the passport moves
+  `texts` to `goodo-brand` (`subpath: texts`), `ui/{ru,uk,en}.json` of `goodo-texts` must come
+  here too (or `comms/` go to `goodo-texts`); otherwise the UI loses its "session" wording.
+
+**Order of release.** As velo-brand 0.4.0: comms >= 4.4 and the velo of BE-268 first, then tag
+`v0.5.0` on this `main`, then the passport.
+
 ## 0.4.0 (2026-11-25)
 
 Variant 4 of DSGN-38 (https://linear.app/velo-space/issue/DSGN-38) becomes the

@@ -6,7 +6,7 @@ values; which version an instance shows is in its passport.
 
 ```
 skin/     the look -- slot packages.skin of velo (apply: build)
-texts/    (later) terminology overlays -- slot texts of velo (FE-133)
+texts/    the message templates, comms/{ru,en,uk}.yaml -- slot texts of velo (FE-280)
 ```
 
 Each subdirectory carries its own `primer-package.yaml`; ONE tag `vX.Y.Z`
@@ -17,7 +17,8 @@ is not a package):
 
 ```yaml
 packages:
-  skin: { repo: git@github.com:VELO2026-app/goodo-brand.git, version: 0.4.0, subpath: skin }
+  skin:  { repo: git@github.com:VELO2026-app/goodo-brand.git, version: 0.4.0, subpath: skin }
+  texts: { repo: git@github.com:VELO2026-app/goodo-brand.git, version: 0.5.0, subpath: texts }  # 0.5.0 and later
 ```
 
 The repository is private: the machine reads it with its deploy key.
