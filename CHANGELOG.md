@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.5.0 (prepared; the tag waits for the owner)
+
+FE-280 (https://linear.app/velo-space/issue/FE-280): the message templates of Goodo, as comms 4.4
+reads them from the brand package (the `texts` slot, catalogue `comms/`; velo BE-268). The look is
+not touched: `skin/` is the 0.4.0 one, contract stays `2.3`, so the pin in velo's
+`.github/brand-skins.json` does not have to move.
+
+- New package `texts/` (`primer-package.yaml`: schema 1, contract "1.0"; `README.md`).
+- `texts/comms/{ru,en,uk}.yaml`: 56 keys each, the same set and the same variables as VELO's: 48
+  human types x (`in_app`, `telegram`, `email`), three `msg.*` pass-through types, five e-mail
+  only types (`login.email_code`, one letter for all four purposes; `account.exists`,
+  `account.password_changed`, `account.telegram_linked`, `account.email_changed`).
+- Goodo wording: "session" for "practice" in every language and form (ru "сессия", uk "сесія",
+  en "session"; the rules of `goodo-texts`), the brand is "Goodo". ru and en `telegram` equal
+  `comms-profile/templates/` + the `goodo-texts` 0.1.2 overlay leaf by leaf, apart from the editor's
+  changes below. Everything else (uk, `in_app`, `email`, the code letters) was derived from the VELO
+  texts by the same rules and **has not been read by Goodo's people**.
+- To confirm against the contract `texts` (BE-268) and per-language topic lines: as in velo-brand 0.4.0.
+- `texts/ui/{ru,uk,en}.json`: the UI overrides of `goodo-texts` v0.1.2, copied as they are (226 / 226 / 228
+  strings; `validate-texts` of velo deploy-machine dc5ba0c5: 0 problems, 0 warnings). An instance has ONE `texts`
+  package, so the UI wording had to come here before the passport could take `texts` from this repository; after
+  that `goodo-texts` is not used (its `comms/templates/` overlay is not read by comms 4.4). **Until the passport
+  moves, leave `texts` on `goodo-texts`.**
+- **Editor's pass (30.11, by an agent, not by Goodo's people).** Changes against what was derived from VELO:
+  "Open VELO" -> "Open Goodo" (two buttons); the long dash instead of " -- "; «» -> “” in en; the master is named
+  as "Мастер: {master_name}" in `prompt.leave_review` (a name has no instrumental); ru "аккаунт" / uk "акаунт" in the
+  account notices (the UI's word); en `account.password_changed` says "signed out everywhere" (in Goodo "session"
+  is a practice, not a sign-in). Needs a native reader: all of uk; the bell and e-mail wording; the sign-in letter.
+
+**Order of release.** As velo-brand 0.4.0: comms >= 4.4 and the velo of BE-268 first, then tag
+`v0.5.0` on this `main`, then the passport.
+
 ## 0.4.0 (2026-11-25)
 
 Variant 4 of DSGN-38 (https://linear.app/velo-space/issue/DSGN-38) becomes the

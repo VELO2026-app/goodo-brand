@@ -6,7 +6,7 @@ values; which version an instance shows is in its passport.
 
 ```
 skin/     the look -- slot packages.skin of velo (apply: build)
-texts/    (later) terminology overlays -- slot texts of velo (FE-133)
+texts/    the message templates, comms/{ru,en,uk}.yaml -- slot texts of velo (FE-280)
 ```
 
 Each subdirectory carries its own `primer-package.yaml`; ONE tag `vX.Y.Z`
@@ -17,12 +17,18 @@ is not a package):
 
 ```yaml
 packages:
-  skin: { repo: git@github.com:VELO2026-app/goodo-brand.git, version: 0.4.0, subpath: skin }
+  skin:  { repo: git@github.com:VELO2026-app/goodo-brand.git, version: 0.4.0, subpath: skin }
+  texts: { repo: git@github.com:VELO2026-app/goodo-brand.git, version: 0.5.0, subpath: texts }  # 0.5.0 and later
 ```
 
 The repository is private: the machine reads it with its deploy key.
 
 Version 0.3.0 needs velo >= PR VELO2026-app/velo#175 (new skin tokens, `validate-skin` refuses unknown paths). Version 0.3.1 needs velo >= PR VELO2026-app/velo#203 (contract 2.2: the brand record's `supportMark`; an older velo refuses the field as unknown). Version 0.4.0 needs velo >= PR VELO2026-app/velo#215 (contract 2.3: the mood icon set `assets/mood/`; an older velo refuses the files), deployed before the tag.
+
+Version 0.5.0 adds `texts/`: `ui/<lang>.json` (the UI wording "session", moved here from `goodo-texts` v0.1.2) and
+`comms/<lang>.yaml` (the message templates). It needs comms >= 4.4 and the velo of BE-268; `skin/` is the 0.4.0 one
+(contract 2.3). An instance has ONE `texts` package, so once the passport takes `texts` from here, `goodo-texts` is
+not used any more.
 
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
