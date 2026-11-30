@@ -1,24 +1,35 @@
 # Goodo texts
 
-The Goodo wording of the messages a person receives, as the `texts` slot package of
-VELO instances (velo `tz-i18n.md` section 7.4; data only, no code).
+The Goodo wording for VELO instances: the `texts` slot package (velo `tz-i18n.md` section 7.4;
+data only, no code). Two parts, one package, because an instance has ONE `texts` package:
 
 ```
 primer-package.yaml   schema: 1, contract: "1.0"
-comms/ru.yaml         the message templates, ru
-comms/en.yaml         same for en
+ui/ru.json            the UI overrides: only the strings that differ from velo's base catalogs
+ui/uk.json            same for uk
+ui/en.json            same for en
+comms/ru.yaml         the message templates (comms 4.4), ru
 comms/uk.yaml         same for uk
+comms/en.yaml         same for en
 README.md
 ```
 
-Languages: `ru`, `en`, `uk` -- every language the product has (`primer.yaml` `languages`).
-comms (>= 4.4) refuses to start when a language the instance has on lacks a template, so a
-language is never left out here.
+Languages: `ru`, `uk`, `en` -- every language the product has. comms refuses to start when a language the
+instance has on lacks a template, so a language is never left out.
 
-## What `comms/<lang>.yaml` holds
+## `ui/`: "session" instead of "practice"
 
-The form is the one the profile's `templates/<lang>.yaml` had: `{type: {channel: {field: str}}}`.
-Since comms 4.4 the velo profile (`comms-profile/`) holds the types only; the words are here.
+Taken as they are from `goodo-texts` v0.1.2 (the repository `VELO2026-app/goodo-texts`, which this package
+replaces for the instance). Owner decision: in Goodo the word "practice" is "session" everywhere in the UI,
+for participants and masters, in all three languages (ru "практика" -> "сессия", uk "практика" -> "сесія",
+en "practice" -> "session"). The rules, the exceptions and the way to update when velo adds keys are in
+`goodo-texts/texts/README.md` (v0.1.2); check with `node frontend/scripts/validate-texts.mjs <this dir>` from a
+velo checkout: it must print 0 problems.
+
+## `comms/`: the message templates
+
+The form is the one the profile's `templates/<lang>.yaml` had: `{type: {channel: {field: str}}}`. Since comms 4.4
+the velo profile (`comms-profile/`) holds the types only; the words are here.
 
 | channel | fields | notes |
 |---|---|---|
@@ -26,33 +37,35 @@ Since comms 4.4 the velo profile (`comms-profile/`) holds the types only; the wo
 | `telegram` | `title`, `body`, `button_text` | `<b>` is the only markup; comms escapes the variables |
 | `email` | `subject`, `body` | plain text; no links (comms composes no HTML) |
 
-- Every human type has all three channels. The chat types `msg.*` are pass-through
-  (`{title}`, `{body}`: the messaging engine supplies the words) and have `in_app` and
-  `telegram` only.
-- E-mail only types: `login.email_code` -- the code letter, **one text for all four purposes**
-  (`verify`, `reset`, `link`, `sign_in`): comms sends one template of the type for all of them and a
-  template cannot branch, so the words are neutral. Its variables are `{code}`, `{expires_minutes}`
-  and `{link_label}` (empty except for a link, otherwise "Telegram @anna": it stands on its own
-  line under the code); and the account notices `account.exists`, `account.password_changed`,
-  `account.telegram_linked` (`{telegram_label}`) -- velo's own types (BE-271, BE-272), their ru and en
-  words are the profile's -- and `account.email_changed` (the new address as
-  `{new_address:mask_email}`: `anna.k@example.com` -> `a***@e***.com`), the one velo does not send yet
-  (BE-270): its key is the one FE-280 names, the rest of its form is still to be confirmed with the
-  contract `texts` (BE-268).
-- Format: Python `{name}`, no filters. A name velo does not send for the type is printed as
-  the placeholder itself, so each type's comment in the sheets lists the variables velo sends
-  (from the backend code of 29.11; `{title}`/`{body}` of the request for
-  `system.announcement`).
-- YAML trap: a value with braces must be quoted. Every string is double-quoted here.
-- No domains or links in any text (comms checks profile data for them).
-- The telegram `ru` and `en` texts are the ones `comms-profile/templates/` held, word for
-  word; the Goodo wording is
-  "session" for "practice" (`goodo-texts` `texts/README.md`: ru "сессия", uk "сесія",
-  en "session"), and the brand is "Goodo" (the buttons that said "Open VELO" say "Open Goodo").
-  The texts that were not in `goodo-texts` (in_app, email, uk, the code letters) follow the
-  same rules and are **to be read by Goodo** -- see the PR of FE-280.
+- Every human type has all three channels. The chat types `msg.*` are pass-through (`{title}`, `{body}`) and have
+  `in_app` and `telegram` only.
+- E-mail only types: `login.email_code` -- the code letter, **one text for all four purposes** (`verify`, `reset`,
+  `link`, `sign_in`): comms sends one template of the type for all of them and a template cannot branch, so the
+  words are neutral. Its variables are `{code}`, `{expires_minutes}` and `{link_label}` (empty except for a link,
+  otherwise "Telegram @anna": it stands on its own line under the code); and the account notices `account.exists`,
+  `account.password_changed`, `account.telegram_linked` (`{telegram_label}`) -- velo's own types (BE-271, BE-272) --
+  and `account.email_changed` (the new address as `{new_address:mask_email}`: `anna.k@example.com` ->
+  `a***@e***.com`), the one velo does not send yet (BE-270).
+- Format: Python `{name}`, no filters. A name velo does not send for the type is printed as the placeholder itself,
+  so each type's comment in the sheets lists the variables velo sends.
+- YAML trap: a value with braces must be quoted. Every string is double-quoted here. No domains or links anywhere.
+
+### How the Goodo words were set
+
+- "Session" for "practice" in every language and form (the rules of `ui/`); the brand is "Goodo". The terms
+  "master", "curator", "school" are VELO's (the UI keeps them). "Occurrence" of a series is "занятие" /
+  "заняття" in the UI, so `practice.cancelled_by_curator` says "Отменено занятий" / "Скасовано занять".
+- Tone: "вы" / "ви" / "you", as in the UI. Long dash "—", never " -- ". Quotes: «…» in ru and uk, “…” in en.
+- ru and en `telegram` equal the VELO profile's sheets plus the `goodo-texts` 0.1.2 overlay, leaf by leaf, with
+  these editor's changes: "Open VELO" -> "Open Goodo" (two buttons), the long dash, «» -> “” in en, and
+  `prompt.leave_review` names the master as "Мастер: {master_name}" (a name has no instrumental).
+- In the account notices ru says "аккаунт" and uk "акаунт" (the UI's word; the profile said "учётная запись"), and
+  en `account.password_changed` says the person "was signed out everywhere" instead of "every session was closed":
+  in Goodo "session" is a practice.
+- This was read by an agent as an editor (30.11), **not by Goodo's people**: see CHANGELOG 0.5.0 for what wants a
+  native reader, uk above all.
 
 ## Check
 
-Needs comms with `comms validate --profile <velo>/comms-profile --texts <this dir>`
-(comms 4.4). The velo CI runs it on the pinned tag.
+`comms validate --texts comms` and `comms validate --profile <velo profile> --texts comms` (comms 4.4), and
+`validate-texts` of velo (above). velo CI runs them on the pinned tag.

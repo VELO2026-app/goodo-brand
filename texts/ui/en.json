@@ -1,0 +1,522 @@
+{
+  "adminScreens": {
+    "adminMasterReview": {
+      "fields": {
+        "languages": "Session languages",
+        "directions": "Session directions"
+      },
+      "revokeMessage": "The master {name} becomes a regular user again. All data (profile, sessions, history) is kept — access can be restored with the \"Make a master\" button.",
+      "revokePreviewFailed": "{base} The check for active sessions, balance and pending payouts failed — the revocation is not blocked.",
+      "warnSchedule": "{n} session(s) in the schedule"
+    },
+    "adminMasters": {
+      "practicesStat": "Sessions"
+    },
+    "adminSupport": {
+      "categories": {
+        "practices": "Sessions"
+      },
+      "categoryNames": {
+        "practices": "Sessions"
+      }
+    }
+  },
+  "console": {
+    "modules": {
+      "practices": "Sessions"
+    },
+    "practices": {
+      "scopesLabel": "Sessions to show",
+      "tableLabel": "Platform sessions",
+      "columns": {
+        "practice": "Session"
+      },
+      "empty": "No sessions here yet",
+      "loadFailed": "Failed to load the sessions",
+      "detail": {
+        "back": "To the sessions",
+        "loadFailed": "Failed to load the session",
+        "notFound": "The session was not found",
+        "tabsLabel": "Session sections",
+        "participants": {
+          "label": "Session participants"
+        },
+        "about": {
+          "title": "About the session"
+        }
+      }
+    },
+    "metrics": {
+      "checkin": "Sessions with check-in",
+      "feedback": "Sessions with feedback"
+    },
+    "dashboard": {
+      "figures": {
+        "practices": "Sessions"
+      },
+      "today": {
+        "remaining": "{n} session left | {n} sessions left",
+        "remainingMore": "{n}+ sessions left",
+        "all": "All sessions",
+        "loadFailed": "Failed to load sessions",
+        "empty": "No more sessions today",
+        "tableLabel": "Sessions today",
+        "columns": {
+          "practice": "Session"
+        }
+      }
+    },
+    "analytics": {
+      "checkin": {
+        "lowTitle": "Sessions with low check-in"
+      },
+      "return": {
+        "practices": "{n} session | {n} sessions"
+      }
+    }
+  },
+  "auth": {
+    "tagline1": "A space for sessions",
+    "onboarding": {
+      "find": {
+        "title": "Find your session",
+        "text": "Choose from meditations, breathwork and other sessions with the best masters"
+      },
+      "diary": {
+        "text": "Track how you feel before and after sessions and get AI insights"
+      },
+      "birth": {
+        "text": "Enter your date of birth so we can make sessions and the app more personal for you"
+      }
+    }
+  },
+  "common": {
+    "pwaDescription": "A platform for well-being sessions"
+  },
+  "tabs": {
+    "practices": "Sessions"
+  },
+  "supportTopics": {
+    "practice": "A problem with a session",
+    "practices": "A question about sessions",
+    "add_direction": "Add a session direction"
+  },
+  "diary": {
+    "categories": {
+      "practices": "Sessions"
+    }
+  },
+  "errors": {
+    "style_not_confirmed": "This session style has not been confirmed in your profile yet",
+    "group_in_use": "This group is the only audience of one of your sessions. Change the session audience first, then delete the group.",
+    "zoom_entry_not_joinable": "This session cannot be joined right now",
+    "blocked_by_master": "The master of this session has blocked you",
+    "not_a_student": "This session is only available to the master's students",
+    "not_in_audience": "This session is not available for your group",
+    "practice_completed": "This session has already completed — the booking cannot be cancelled",
+    "practice_not_found": "Session not found",
+    "no_active_booking": "You have no confirmed booking for this session",
+    "checkin_window_closed": "Check-in is closed — the session has already started",
+    "checkin_window_not_open": "Check-in opens {hours} hour before the session starts | Check-in opens {hours} hours before the session starts",
+    "master_id_requires_school": "Choose the school the session is created in",
+    "curator_only": "Only a school's curator can create a session on the master's behalf",
+    "reflection_not_available": "You can only share after a missed session",
+    "payments_unavailable": "Paid sessions are not available on this platform — make the session free"
+  },
+  "storeErrors": {
+    "bookings": {
+      "upcoming": "Failed to load the nearest session",
+      "join": "Failed to join the session"
+    },
+    "calendar": {
+      "schoolPractices": "Failed to load the school's sessions"
+    },
+    "practices": {
+      "selected": "Failed to load the session"
+    }
+  },
+  "report": {
+    "reasons": {
+      "disrupted_practice": "Missed the session"
+    }
+  },
+  "masterScreens": {
+    "analytics": {
+      "empty": {
+        "noPractices": "No sessions in the selected period"
+      },
+      "morePractices": "{count} more session | {count} more sessions"
+    },
+    "attendanceRoster": {
+      "empty": {
+        "text": "Nobody has been marked at this session"
+      }
+    },
+    "attendance": {
+      "empty": {
+        "text": "Nobody has booked this session yet"
+      }
+    },
+    "createPractice": {
+      "draft": {
+        "resumeText": "You have an unsaved session draft."
+      },
+      "fields": {
+        "direction": "Session direction",
+        "about": "Tell more about your session",
+        "audience": "Who the session is for"
+      },
+      "toast": {
+        "created": "The session has been created!",
+        "duplicate": "The master already has such a session",
+        "published": "The session has been published — the master will be notified",
+        "openExisting": "You have already created this session — opening the existing one",
+        "createFailed": "Failed to create the session",
+        "publishFailed": "Failed to publish the session"
+      },
+      "publishFailed": {
+        "text": "The session is already created. Publish it again or open the draft — no need to create it again."
+      },
+      "title": "New session",
+      "stylePlaceholder": "Session style",
+      "submit": "Create the session"
+    },
+    "editPractice": {
+      "fields": {
+        "audience": "Who the session is for",
+        "style": "Session style"
+      },
+      "confirm": {
+        "strandedHeadOne": "{n} {noun} will not get into this session — they are not in the selected audience. ",
+        "strandedHeadMany": "{n} {noun} will not get into this session — they are not in the selected audience. "
+      },
+      "toast": {
+        "published": "The session has been published!",
+        "cancelledRefunded": "The session has been cancelled, refunds have been issued"
+      },
+      "draft": {
+        "deleteConfirm": "Delete the session draft? This action cannot be undone."
+      },
+      "notFound": "Session not found",
+      "actions": {
+        "publish": "Publish the session",
+        "cancelPractice": "Cancel the session"
+      }
+    },
+    "masterApply": {
+      "fields": {
+        "aboutPlaceholder": "Tell about your experience and approach to sessions…",
+        "directions": "Session directions *",
+        "language": "Session language"
+      }
+    },
+    "masterDashboard": {
+      "statPractices": "Sessions",
+      "createPractice": "Create a session",
+      "nearest": "Nearest sessions",
+      "nearestOne": "Nearest session",
+      "emptyNewMaster": "No data yet — create your first session",
+      "emptyUpcoming": "No upcoming sessions"
+    },
+    "masterInbox": {
+      "filter": {
+        "practices": "Sessions"
+      }
+    },
+    "masterNotifications": {
+      "category": {
+        "practices": "Sessions"
+      }
+    },
+    "masterOnboarding": {
+      "space": {
+        "text": "A personal space with your profile, method description, schedule and session bookings"
+      },
+      "analytics": {
+        "text": "The emotional landscape of the participants before and after the session"
+      }
+    },
+    "masterPracticeDetail": {
+      "draft": {
+        "deleteConfirm": "Delete the session draft? This action cannot be undone."
+      },
+      "shareLinkHint": "The session link — for your channel and guests",
+      "pastTitle": "Past session",
+      "practiceWord": "Session",
+      "cancelCta": "Cancel the session",
+      "toast": {
+        "cancelled": "The session has been cancelled",
+        "cancelFailed": "Failed to cancel the session",
+        "deleteFailed": "Failed to delete the session"
+      },
+      "audienceUnavailable": "The school is unavailable — nobody but you and those already booked can see the session."
+    },
+    "masterPractices": {
+      "upcoming": {
+        "empty": {
+          "title": "No upcoming sessions",
+          "text": "Create your first session"
+        }
+      },
+      "past": {
+        "empty": {
+          "title": "No past sessions",
+          "text": "Completed sessions will appear here"
+        }
+      },
+      "title": "Sessions",
+      "createAria": "Create a session",
+      "loadFailed": "Failed to load the sessions",
+      "schoolUnavailable": "The school is unavailable — nobody but you and those already booked can see the session"
+    },
+    "masterStudentProfile": {
+      "blockMoveText": "The user will be moved to the \"Removed\" group. They will no longer be able to see or book your sessions and will stop receiving your notifications. You can unblock them at any time.",
+      "blockedBanner": "The user has been moved to \"Removed\". If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
+      "unblockText": "{name} will return to the \"Students\" group and will be able to see and book your sessions again.",
+      "practicesStat": "Sessions"
+    },
+    "masterStudents": {
+      "empty": {
+        "text": "They will appear after the first sessions"
+      }
+    },
+    "masterCommon": {
+      "practicesCount": "Sessions: {n}"
+    }
+  },
+  "filters": {
+    "direction": "Directions",
+    "style": "Session style"
+  },
+  "practiceCancel": {
+    "title": "Cancel the session?",
+    "recurring": "This is a recurring session"
+  },
+  "timePicker": {
+    "title": "Session time"
+  },
+  "booking": {
+    "labels": {
+      "practice": "Session"
+    },
+    "toast": {
+      "alreadyBooked": "You are already booked for this session"
+    }
+  },
+  "practice": {
+    "placeholderAlt": "Session",
+    "loadFailed": "Failed to load the session"
+  },
+  "shared": {
+    "datePicker": {
+      "title": "Session date"
+    },
+    "soldOut": {
+      "text": "Unfortunately, all spots for this session have been taken",
+      "findOther": "Find another session"
+    },
+    "analytics": {
+      "title": "Session analytics",
+      "before": "Before the session",
+      "after": "After the session"
+    }
+  },
+  "admin": {
+    "reportTarget": {
+      "practice": "Session"
+    }
+  },
+  "display": {
+    "direction": {
+      "art": "Art sessions",
+      "narrative": "Narrative sessions"
+    },
+    "feedKind": {
+      "practice_rescheduled": "The master rescheduled the session",
+      "practice_cancelled_by_master": "The session was cancelled"
+    },
+    "externalActivity": {
+      "vocal": "Vocals"
+    }
+  },
+  "user": {
+    "screens": {
+      "bookingConfirmed": {
+        "notFound": "Session not found",
+        "request": {
+          "hint": "Leaving a request helps the master prepare the session with your wishes in mind"
+        },
+        "title": "The session is booked!",
+        "practiceLine": "Session: {title}, {when}\n\n{body}",
+        "zoomNote": "You will be able to join Zoom right in @:brand — on the session screen."
+      },
+      "calendar": {
+        "pickPractices": "Choose sessions",
+        "titleMaster": "The master's sessions",
+        "titleSchool": "The school's sessions",
+        "emptyMode": "No sessions",
+        "emptyPlain": "No sessions",
+        "emptyDesc": {
+          "master": "The master has no sessions on this day yet. Choose another day.",
+          "school": "The school has no sessions on this day yet. Choose another day.",
+          "plain": "No sessions on this day. Choose another day or change the filters."
+        }
+      },
+      "checkin": {
+        "question": {
+          "subtitle": "Rate your state before the session"
+        },
+        "toast": {
+          "recorded": "Your state has been recorded. Have a great session!"
+        },
+        "restrict": {
+          "blockedByMaster": "The master has restricted your access to this session",
+          "studentsOnly": "This session is only available to the master's students",
+          "groupOnly": "You are not in the group this session is open to"
+        },
+        "windowClosedHint": "Check-in is closed — the session has already started",
+        "start": "Start the session"
+      },
+      "schoolPage": {
+        "tabs": {
+          "upcoming": "Upcoming sessions",
+          "upcoming2": "Nearest sessions"
+        },
+        "hiddenCount": "{count} upcoming session of this school will become hidden | {count} upcoming sessions of this school will become hidden.",
+        "createPractice": "Create a session",
+        "noUpcoming": "No upcoming sessions"
+      },
+      "detail": {
+        "rel": {
+          "checkin": "Before the session",
+          "feedback": "After the session"
+        }
+      },
+      "diaryFeed": {
+        "empty": {
+          "text": "Your entries, sessions, check-ins and feedback will appear here"
+        }
+      },
+      "editProfile": {
+        "methods": {
+          "adminNote": "Changing methods requires administrator confirmation."
+        },
+        "languages": {
+          "title": "Session languages"
+        },
+        "delete": {
+          "consequencePractices": "All your sessions will be cancelled"
+        }
+      },
+      "entry": {
+        "relatedLine": "Related to the session: {title} with {name}"
+      },
+      "externalActivityCreate": {
+        "activity": {
+          "vocal": "Vocals"
+        }
+      },
+      "feedback": {
+        "gate": {
+          "notAttended": "Zoom did not confirm your attendance at this session",
+          "cancelled": "The booking for this session has been cancelled"
+        },
+        "question": {
+          "title": "How was the session?"
+        },
+        "thanks": {
+          "text": "Your feedback helps us improve the sessions"
+        },
+        "moodAria": "Rate the session from 1 to 10"
+      },
+      "masterPublic": {
+        "block": {
+          "warning": "The master will be moved to the “Removed” group. They will no longer be able to create sessions on behalf of the school or see its analytics, and their upcoming school sessions will become hidden. You can unblock them at any time.",
+          "doneText": "The master has been moved to “Removed”. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support."
+        },
+        "sections": {
+          "upcoming": "Upcoming sessions",
+          "nearest": "Nearest sessions",
+          "nonePlanned": "No sessions planned yet."
+        },
+        "createPractice": "Create a session",
+        "practicesLabel": "Session | Sessions"
+      },
+      "myBookings": {
+        "empty": {
+          "text": "Your bookings will appear here after you book a session"
+        }
+      },
+      "notifications": {
+        "practiceReminders": "Session reminders"
+      },
+      "practiceDetail": {
+        "notFound": "Session not found",
+        "bookingWindow": "Booking is available within 7 days after the session",
+        "titleBooked": "My session",
+        "titlePlain": "Session",
+        "aboutSection": "About the session",
+        "zoomAfterBooking": "The Zoom link is available after booking — on the home screen and in the session",
+        "checkinCta": "Check-in before the session"
+      },
+      "practiceLive": {
+        "notFound": {
+          "title": "Session not found"
+        },
+        "cancelled": {
+          "title": "The session has been cancelled"
+        },
+        "notBookedHint": "Book the session — after booking, the Zoom entry will open here",
+        "toPractice": "To the session",
+        "toast": {
+          "stateChanged": "The session state has changed"
+        },
+        "titleFallback": "Session"
+      },
+      "reflection": {
+        "practiceFallback": "Session"
+      },
+      "schoolAnalytics": {
+        "noPractices": "No sessions in this period yet",
+        "cardsAfterFirst": "The cards will appear after the first session is held.",
+        "practicesHeld": "Sessions held",
+        "practicesOfWeek": "Sessions of the week",
+        "practicesOfMonth": "Sessions of the month",
+        "practicesOfQuarter": "Sessions of the quarter"
+      },
+      "schoolStudentProfile": {
+        "toast": {
+          "blockedHint": "The student has been moved to “Removed”. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support."
+        },
+        "blockText": "The student will be moved to the “Removed” group. They will no longer be able to see the school's sessions. You can unblock them at any time.",
+        "practicesStat": "Sessions"
+      },
+      "timezoneSettings": {
+        "note": "Session times will be shown in the selected time zone"
+      },
+      "userDashboard": {
+        "sections": {
+          "upcoming": "Upcoming sessions"
+        },
+        "upcoming": {
+          "empty": "No upcoming sessions"
+        },
+        "progress": {
+          "practicesDone": "Sessions completed",
+          "hours": "Hours in sessions"
+        },
+        "findPractice": "Find a session"
+      },
+      "userProfile": {
+        "practicesStat": "Sessions"
+      },
+      "waitlistConfirm": {
+        "openPractice": "Open the session",
+        "state": {
+          "confirmed": "The spot is already confirmed — you are booked for the session."
+        },
+        "title": "A spot in the session"
+      }
+    }
+  }
+}
