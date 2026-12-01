@@ -30,6 +30,9 @@ Version 0.5.0 adds `texts/`: `ui/<lang>.json` (the UI wording "session", moved h
 (contract 2.3). An instance has ONE `texts` package, so once the passport takes `texts` from here, `goodo-texts` is
 not used any more.
 
+Version 0.5.1 changes `texts/comms/` only: the e-mail of the five mailings ends with an unsubscribe line (the variable
+`{unsubscribe_url}`, velo of BE-276). `skin/` is the 0.4.0 one (contract 2.3).
+
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
 velo `tz-whitelabel.md` §3 / §3.2, engine `frontend/scripts/lib/skin-package.mjs`.
