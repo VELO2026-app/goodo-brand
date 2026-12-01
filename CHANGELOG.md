@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.5.1 (prepared; the tag waits for the owner)
+
+FE-280, tail (https://linear.app/velo-space/issue/FE-280): the unsubscribe line in the e-mail of the
+mailings. velo's backend (BE-276) puts `unsubscribe_url` in the job of `system.announcement`,
+`school.practice_published`, `prompt.leave_review`, `prompt.leave_feedback` and `prompt.rate_support`
+(`contracts/comms-texts.yaml` of velo); the address is `<app>/open/notification_settings`, the app's
+notification settings (the `/open/` door, FE-287). The look is not touched: `skin/` is the 0.4.0 one,
+contract stays `2.3`; the tag moves in velo's `.github/brand-skins.json`, the look, the bundle and the
+precache do not.
+
+- `texts/comms/{ru,en,uk}.yaml`: the `email.body` of those five types ends with a blank line and the line
+  `Отписаться от таких писем Goodo: {unsubscribe_url}` (ru), `Unsubscribe from Goodo emails like this: {unsubscribe_url}` (en),
+  `Відписатися від таких листів Goodo: {unsubscribe_url}` (uk). `in_app`, `telegram`, every `subject` and every other
+  type are as in 0.5.0 (56 keys each, unchanged); the comment above each of the five types lists the new
+  variable.
+- Both the header of the sheets and `texts/README.md` now say: no literal link in any text, the one link is the
+  variable `{unsubscribe_url}`.
+- **Order of release.** Needs the velo of BE-276 (the job carries `unsubscribe_url`): a velo without it prints a
+  name it does not send as the placeholder itself, so the letter would end with the text `{unsubscribe_url}`.
+  Tag `v0.5.1` on this `main`, then the pin in velo.
+
 ## 0.5.0 (prepared; the tag waits for the owner)
 
 FE-280 (https://linear.app/velo-space/issue/FE-280): the message templates of Goodo, as comms 4.4

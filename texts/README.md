@@ -35,7 +35,7 @@ the velo profile (`comms-profile/`) holds the types only; the words are here.
 |---|---|---|
 | `in_app` | `title`, `body` | the bell; plain text |
 | `telegram` | `title`, `body`, `button_text` | `<b>` is the only markup; comms escapes the variables |
-| `email` | `subject`, `body` | plain text; no links (comms composes no HTML) |
+| `email` | `subject`, `body` | plain text; no literal links (comms composes no HTML); the one link is `{unsubscribe_url}` |
 
 - Every human type has all three channels. The chat types `msg.*` are pass-through (`{title}`, `{body}`) and have
   `in_app` and `telegram` only.
@@ -48,7 +48,13 @@ the velo profile (`comms-profile/`) holds the types only; the words are here.
   `a***@e***.com`), the one velo does not send yet (BE-270).
 - Format: Python `{name}`, no filters. A name velo does not send for the type is printed as the placeholder itself,
   so each type's comment in the sheets lists the variables velo sends.
-- YAML trap: a value with braces must be quoted. Every string is double-quoted here. No domains or links anywhere.
+- YAML trap: a value with braces must be quoted. Every string is double-quoted here. No domains or literal
+  links anywhere; the one link is the variable `{unsubscribe_url}` of the mailings, below.
+- Mailings: the e-mail of `system.announcement`, `school.practice_published`, `prompt.leave_review`,
+  `prompt.leave_feedback` and `prompt.rate_support` ends with a line that links to the app's notification settings,
+  `Unsubscribe from Goodo emails like this: {unsubscribe_url}` (ru and uk the same, in their words). `{unsubscribe_url}` is velo's
+  variable (BE-276: `<app>/open/notification_settings`); no other type has it, and `in_app` and `telegram` do not
+  use it.
 
 ### How the Goodo words were set
 
