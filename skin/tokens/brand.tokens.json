@@ -12,7 +12,10 @@
           "weight": "200 800"
         }
       ],
-      "supportMark": "icon"
+      "supportMark": "icon",
+      "layouts": {
+        "diary": "goodo"
+      }
     }
   }
 }

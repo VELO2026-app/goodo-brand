@@ -7,10 +7,10 @@ diff». Converted from the velo skin of generation 1 by
 `frontend/scripts/skin-to-dtcg.mjs` (velo FE-131).
 
 ```
-primer-package.yaml          schema: 1, contract: "2.5" (velo token generation 2; 2.2 = supportMark, 2.3 = mood icons,
-                             2.4 = weight tokens, 2.5 = velo.fw.label and velo.lh.tight)
+primer-package.yaml          schema: 1, contract: "2.6" (velo token generation 2; 2.2 = supportMark, 2.3 = mood icons,
+                             2.4 = weight tokens, 2.5 = velo.fw.label and velo.lh.tight, 2.6 = brand record `layouts`)
 tokens/brand.tokens.json     $extensions["velo-skin"]: displayName, shortName,
-                             themeColor, backgroundColor, fonts?
+                             themeColor, backgroundColor, fonts?, supportMark?, layouts?
 tokens/skin.tokens.json      W3C DTCG overrides at the paths of velo's
                              frontend/tokens.json (velo.*, bare.font-body)
 assets/                      logo words, empty ring slots, PWA icons, favicon; assets/bg/
@@ -55,6 +55,16 @@ The «Bold» of the frame is SemiBold 600 here (owner, 30.11): `velo.fw.heading`
 core and Goodo, so the headings, titles and buttons need no token. Body and caption are drawn Medium in
 the design; velo has no 500 weight, so they stay regular. Card title 17 px and button 15 px take the
 nearest steps of velo's size ramp (18 and 14).
+
+## Layouts
+
+A skin cannot change markup, but velo ships two built-in layouts for a few families of screens and the
+brand record picks one per family (contract 2.6, velo FE-303): `"layouts": { "diary": "goodo" }` in
+`tokens/brand.tokens.json`. `diary` is the diary screen: with `goodo` it draws the Goodo diary of the
+design (Figma «Щоденник», DSGN-32 family): the switch «щоденник / сонник» in the header, half-moons
+at the dates, the curled arrow and the dashes between the cards, the outlined booking line, the mic
+inside the field. A family the record does not name, and every package without the field, draws
+`classic` (what gold draws). Nothing else in the package changes for it.
 
 ## Open (owner decisions, not skin data)
 
