@@ -7,7 +7,8 @@ diff». Converted from the velo skin of generation 1 by
 `frontend/scripts/skin-to-dtcg.mjs` (velo FE-131).
 
 ```
-primer-package.yaml          schema: 1, contract: "2.3" (velo token generation 2; 2.2 = supportMark, 2.3 = mood icons)
+primer-package.yaml          schema: 1, contract: "2.5" (velo token generation 2; 2.2 = supportMark, 2.3 = mood icons,
+                             2.4 = weight tokens, 2.5 = velo.fw.label and velo.lh.tight)
 tokens/brand.tokens.json     $extensions["velo-skin"]: displayName, shortName,
                              themeColor, backgroundColor, fonts?
 tokens/skin.tokens.json      W3C DTCG overrides at the paths of velo's
@@ -38,6 +39,22 @@ out of it. The set is whole or absent: velo refuses four icons of five.
 Background: `assets/bg/background.png` is the mint to lavender gradient with a 50 %
 white veil (pastel), as in the Goodo App Calendar screen. Content rail
 `velo.rail.pad.x` is 33 px (the Goodo App's 336 px content width).
+
+## Type roles
+
+The Figma frame «Typography · Goodo · DSGN-32» names ten text roles (title, heading, card title,
+button submit, button, action small, badge, label, body, caption). velo draws them with the classes
+`.velo-type-*`; this package sets the two values that make them Goodo (contract 2.5, velo FE-298):
+
+| token | value | what it does |
+|---|---|---|
+| `velo.fw.label` | `600` | the weight of badges and labels: SemiBold. velo's core keeps 400. |
+| `velo.lh.tight` | `1.111` | the line height of headings and of every role: 111.1 % of the size. velo's core keeps 1.3. |
+
+The «Bold» of the frame is SemiBold 600 here (owner, 30.11): `velo.fw.heading` is already 600 for the
+core and Goodo, so the headings, titles and buttons need no token. Body and caption are drawn Medium in
+the design; velo has no 500 weight, so they stay regular. Card title 17 px and button 15 px take the
+nearest steps of velo's size ramp (18 and 14).
 
 ## Open (owner decisions, not skin data)
 

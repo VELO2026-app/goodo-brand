@@ -33,6 +33,9 @@ not used any more.
 Version 0.5.1 changes `texts/comms/` only: the e-mail of the five mailings ends with an unsubscribe line (the variable
 `{unsubscribe_url}`, velo of BE-276). `skin/` is the 0.4.0 one (contract 2.3).
 
+Version 0.6.0 sets two tokens, `velo.fw.label` and `velo.lh.tight` (contract 2.5: the text roles of the Goodo design,
+velo FE-298). It needs velo >= PR VELO2026-app/velo#283: an older velo refuses the two tokens as unknown.
+
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
 velo `tz-whitelabel.md` §3 / §3.2, engine `frontend/scripts/lib/skin-package.mjs`.

@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.6.0 (prepared; the tag waits for the owner)
+
+FE-298 (https://linear.app/velo-space/issue/FE-298): the text roles of the Goodo design (Figma
+«Typography · Goodo · DSGN-32»). Contract `2.5`: the package sets the two tokens velo added for it.
+
+- `velo.fw.label` = `600`: the weight of badges and labels (SemiBold; velo's core keeps 400).
+- `velo.lh.tight` = `1.111`: the line height of headings and of every text role (111.1 %; velo's core
+  keeps 1.3).
+- `primer-package.yaml`: `contract: "2.5"`. `skin/README.md`: «Type roles».
+- No other token, asset or file moves. `texts/` is the 0.5.1 one.
+
+**Order of release.** Needs velo >= PR VELO2026-app/velo#283 (contract 2.5: velo refuses the two tokens
+before it, so a package that sets them cannot be built on an older velo). velo first, then this PR, then
+the tag `v0.6.0` on this `main`, then the pin in velo's `.github/brand-skins.json` (matrix, Visual,
+`visual-change`: headings tighten and badges turn SemiBold on every screen), then the passport.
+
 ## 0.5.1 (prepared; the tag waits for the owner)
 
 FE-280, tail (https://linear.app/velo-space/issue/FE-280): the unsubscribe line in the e-mail of the
