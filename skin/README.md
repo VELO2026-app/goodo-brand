@@ -58,13 +58,22 @@ nearest steps of velo's size ramp (18 and 14).
 
 ## Layouts
 
-A skin cannot change markup, but velo ships two built-in layouts for a few families of screens and the
-brand record picks one per family (contract 2.6, velo FE-303): `"layouts": { "diary": "goodo" }` in
-`tokens/brand.tokens.json`. `diary` is the diary screen: with `goodo` it draws the Goodo diary of the
-design (Figma «Щоденник», DSGN-32 family): the switch «щоденник / сонник» in the header, half-moons
-at the dates, the curled arrow and the dashes between the cards, the outlined booking line, the mic
-inside the field. A family the record does not name, and every package without the field, draws
-`classic` (what gold draws). Nothing else in the package changes for it.
+A skin cannot change markup, but velo ships two built-in layouts for a few families of screens, and the
+brand record picks one per family (contract 2.6, velo FE-303): `classic` (what gold draws) or `alt`, the
+alternative layout of the Goodo design. This package asks for `alt` in all three families velo knows:
+
+```json
+"layouts": { "diary": "alt", "analytics": "alt", "checkin": "alt" }
+```
+
+- `diary`: the diary screen (velo FE-303). With `alt` it draws the Goodo diary of the design (Figma
+  «Щоденник», DSGN-32 family): the switch «щоденник / сонник» in the header, half-moons at the dates, the
+  curled arrow and the dashes between the cards, the outlined booking line, the mic inside the field.
+- `analytics`: the analytics screens (velo FE-304).
+- `checkin`: the check-in and feedback screens (velo FE-305).
+
+A family the record does not name, and every package without the field, draws `classic`. The names are
+velo's: an unknown family or mode is refused by `validate-skin`. Nothing else in the package changes for it.
 
 ## Open (owner decisions, not skin data)
 

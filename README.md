@@ -36,8 +36,9 @@ Version 0.5.1 changes `texts/comms/` only: the e-mail of the five mailings ends 
 Version 0.6.0 sets two tokens, `velo.fw.label` and `velo.lh.tight` (contract 2.5: the text roles of the Goodo design,
 velo FE-298). It needs velo >= PR VELO2026-app/velo#283: an older velo refuses the two tokens as unknown.
 
-Version 0.7.0 adds the brand-record field `layouts` (contract 2.6: `{ "diary": "goodo" }`, the Goodo layout of the
-diary screen, velo FE-303). It needs velo with contract 2.6: an older velo refuses the field as unknown.
+Version 0.7.0 adds the brand-record field `layouts` (contract 2.6: `{ "diary": "alt", "analytics": "alt", "checkin": "alt" }`,
+the Goodo layout of the diary, analytics and check-in screens, velo FE-303, FE-304, FE-305). It needs velo with contract 2.6:
+an older velo refuses the field as unknown.
 
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:

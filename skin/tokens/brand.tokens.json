@@ -14,7 +14,9 @@
       ],
       "supportMark": "icon",
       "layouts": {
-        "diary": "goodo"
+        "diary": "alt",
+        "analytics": "alt",
+        "checkin": "alt"
       }
     }
   }

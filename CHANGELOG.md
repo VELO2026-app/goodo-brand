@@ -2,18 +2,20 @@
 
 ## 0.7.0 (prepared; the tag waits for the owner)
 
-FE-303 (https://linear.app/velo-space/issue/FE-303): the Goodo layout of the diary. Contract `2.6`: the
-brand record gets the field velo added for it.
+FE-303 (https://linear.app/velo-space/issue/FE-303), with FE-304 and FE-305: the Goodo layout of the diary,
+analytics and check-in screens. Contract `2.6`: the brand record gets the field velo added for it.
 
-- `tokens/brand.tokens.json`: `layouts` = `{ "diary": "goodo" }`. velo draws the diary in the layout
-  of the Goodo design (the switch «щоденник / сонник», half-moon dates, curled arrow and dashes, the
-  outlined booking line, the mic inside the field); without the field it draws `classic`.
+- `tokens/brand.tokens.json`: `layouts` = `{ "diary": "alt", "analytics": "alt", "checkin": "alt" }`. `alt` is velo's
+  neutral name of the alternative layout (no brand name lives in velo's core). velo draws the diary with the
+  switch «щоденник / сонник», half-moon dates, curled arrow and dashes, the outlined booking line and the mic
+  inside the field; the other two families follow their own tasks. Without the field velo draws `classic`.
 - `primer-package.yaml`: `contract: "2.6"`. `skin/README.md`: «Layouts».
 - No token, asset or file moves. This branch sits on `feat/type-roles-fe-298` (0.6.0, contract 2.5): 0.7.0 contains both.
 
-**Order of release.** Needs velo with contract 2.6 (the PR of FE-303: velo refuses the field before it).
+**Order of release.** Needs velo with contract 2.6 (VELO2026-app/velo#287: velo refuses the field before it).
 velo first, then FE-298's PR and this one, then the tag `v0.7.0` on `main`, then the pin in velo's
-`.github/brand-skins.json` (matrix, Visual, `visual-change`: the diary changes on Goodo), then the passport.
+`.github/brand-skins.json` (matrix, Visual, `visual-change`: the three families change on Goodo as their screen
+tasks land), then the passport.
 
 ## 0.6.0 (prepared; the tag waits for the owner)
 
