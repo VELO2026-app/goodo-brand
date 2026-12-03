@@ -42,6 +42,16 @@ What stays "school" on purpose: the keys (`school.*`, `school_name`, `schoolPage
 the names people gave their groups, the strings the backend sends itself, and the developer note `common._comment`
 of the catalogs (not shown to people). Gold (`velo-brand`) is not touched.
 
+### `ui/`: "student groups" (FE-322)
+
+Owner decision of 3.12 (option A): once the school is "group", the master's group of students needs its own label where
+the two meet. The students' groups are "Группы учеников" (uk "Групи учнів", en "Student groups"); the school stays
+"группа" / "група" / "group". It is set in nine strings per language (the master's list and its menu row, the heading of
+the group matches in its search, the audience option and its two messages, the "not in the group" line of the
+check-in, and the two block warnings that say "в список «Удалённые»" instead of "в группу «Удалённые»"). Not touched:
+`errors.not_in_audience` and `user.screens.checkin.restrict.groupOnly` (one backend code covers a refused students'
+group and a refused school, by design, so the word that fits both stays). The list of keys is in the CHANGELOG, 0.7.2.
+
 ## `comms/`: the message templates
 
 The form is the one the profile's `templates/<lang>.yaml` had: `{type: {channel: {field: str}}}`. Since comms 4.4

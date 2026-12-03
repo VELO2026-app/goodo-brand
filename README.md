@@ -44,6 +44,11 @@ Version 0.7.1 changes `texts/` only: in Goodo the word "school" is "group" in th
 templates (`texts/comms/`), ru, uk and en (velo FE-321). `skin/` is the 0.7.0 one (contract 2.6). It asks nothing of velo:
 the package is data, and velo's build does not read `texts/`.
 
+Version 0.7.2 changes `texts/ui/` only: in Goodo the groups of a master's students are "Группы учеников" / "Групи учнів" /
+"Student groups", so that the school (which is "group" since 0.7.1) and the students' group are told apart in the
+audience of a session and in the master's menu (velo FE-322). `skin/` is the 0.7.0 one (contract `2.6`), `texts/comms/`
+the 0.7.1 one. It asks nothing of velo.
+
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
 velo `tz-whitelabel.md` §3 / §3.2, engine `frontend/scripts/lib/skin-package.mjs`.
