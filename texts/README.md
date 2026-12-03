@@ -31,7 +31,8 @@ velo checkout: it must print 0 problems.
 Owner decision of 3.12: in Goodo the word "school" is "group" everywhere a person reads it, in all three
 languages (ru "школа" -> "группа", uk "школа" -> "група", en "school" -> "group"): the profile and the master's
 list "My groups", the screens of the group (page, members, analytics, calendar, invitation, transfer), the
-errors and confirmations, the notification categories, the admin screens and the web console. The grammar is
+errors and confirmations, the notification categories, the admin screens, the web console and the message
+templates of `comms/` (second commit of FE-321). The grammar is
 one-to-one: both words are feminine and decline the same way, so only the stem changes (ru школ- -> групп-,
 uk школ-/шкіл- -> груп-, en school -> group); the plural forms and the placeholders are the base's. The
 overlay is the base string with that one word changed and the "session" rules kept (`сесія`, `сессия`).

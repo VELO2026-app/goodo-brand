@@ -96,14 +96,14 @@ practice.cancelled_waitlist:
 practice.cancelled_by_curator:
   in_app:
     title: "Вашу сесію скасовано"
-    body: "Сесію «{practice_title}» ({scheduled_at}) скасував куратор школи «{school_name}». Скасовано занять: {cancelled_count}. Учасникам повернено оплату."
+    body: "Сесію «{practice_title}» ({scheduled_at}) скасував куратор групи «{school_name}». Скасовано занять: {cancelled_count}. Учасникам повернено оплату."
   telegram:
     title: "Вашу сесію скасовано"
-    body: "❌ Сесію <b>{practice_title}</b> {scheduled_at} скасував куратор школи <b>{school_name}</b>.\nСкасовано занять: {cancelled_count}\n\n💰 Учасникам повернено оплату."
+    body: "❌ Сесію <b>{practice_title}</b> {scheduled_at} скасував куратор групи <b>{school_name}</b>.\nСкасовано занять: {cancelled_count}\n\n💰 Учасникам повернено оплату."
     button_text: "Відкрити сесію"
   email:
     subject: "Вашу сесію скасовано"
-    body: "Сесію «{practice_title}» {scheduled_at} скасував куратор школи «{school_name}».\nСкасовано занять: {cancelled_count}\n\nУчасникам повернено оплату.\n\nПодробиці — у застосунку Goodo."
+    body: "Сесію «{practice_title}» {scheduled_at} скасував куратор групи «{school_name}».\nСкасовано занять: {cancelled_count}\n\nУчасникам повернено оплату.\n\nПодробиці — у застосунку Goodo."
 
 # variables: practice_title, scheduled_at, master_name, expires_at
 waitlist.spot_available:
@@ -391,223 +391,223 @@ system.announcement:
 # variables: actor_name, school_name
 school.transfer_offered:
   in_app:
-    title: "Вам пропонують школу"
-    body: "{actor_name} пропонує вам стати куратором школи «{school_name}». Відкрийте застосунок, щоб прийняти або відхилити."
+    title: "Вам пропонують групу"
+    body: "{actor_name} пропонує вам стати куратором групи «{school_name}». Відкрийте застосунок, щоб прийняти або відхилити."
   telegram:
-    title: "Вам пропонують школу"
-    body: "🏛 <b>{actor_name}</b> пропонує вам стати куратором школи <b>{school_name}</b>.\n\nВідкрийте застосунок, щоб прийняти або відхилити."
-    button_text: "Відкрити школу"
+    title: "Вам пропонують групу"
+    body: "🏛 <b>{actor_name}</b> пропонує вам стати куратором групи <b>{school_name}</b>.\n\nВідкрийте застосунок, щоб прийняти або відхилити."
+    button_text: "Відкрити групу"
   email:
-    subject: "Вам пропонують школу"
-    body: "{actor_name} пропонує вам стати куратором школи «{school_name}».\n\nВідкрийте застосунок, щоб прийняти або відхилити.\n\nПодробиці — у застосунку Goodo."
+    subject: "Вам пропонують групу"
+    body: "{actor_name} пропонує вам стати куратором групи «{school_name}».\n\nВідкрийте застосунок, щоб прийняти або відхилити.\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, school_name
 school.transfer_accepted:
   in_app:
-    title: "Школу передано"
-    body: "{actor_name} прийняв школу «{school_name}». Ви більше не її куратор."
+    title: "Групу передано"
+    body: "{actor_name} прийняв групу «{school_name}». Ви більше не її куратор."
   telegram:
-    title: "Школу передано"
-    body: "🏛 <b>{actor_name}</b> прийняв школу <b>{school_name}</b>. Ви більше не її куратор."
-    button_text: "Відкрити школу"
+    title: "Групу передано"
+    body: "🏛 <b>{actor_name}</b> прийняв групу <b>{school_name}</b>. Ви більше не її куратор."
+    button_text: "Відкрити групу"
   email:
-    subject: "Школу передано"
-    body: "{actor_name} прийняв школу «{school_name}». Ви більше не її куратор.\n\nПодробиці — у застосунку Goodo."
+    subject: "Групу передано"
+    body: "{actor_name} прийняв групу «{school_name}». Ви більше не її куратор.\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, school_name
 school.transfer_declined:
   in_app:
     title: "Передачу відхилено"
-    body: "{actor_name} відхилив передачу школи «{school_name}». Школа залишилася за вами."
+    body: "{actor_name} відхилив передачу групи «{school_name}». Група залишилася за вами."
   telegram:
     title: "Передачу відхилено"
-    body: "🏛 <b>{actor_name}</b> відхилив передачу школи <b>{school_name}</b>. Школа залишилася за вами."
-    button_text: "Відкрити школу"
+    body: "🏛 <b>{actor_name}</b> відхилив передачу групи <b>{school_name}</b>. Група залишилася за вами."
+    button_text: "Відкрити групу"
   email:
     subject: "Передачу відхилено"
-    body: "{actor_name} відхилив передачу школи «{school_name}». Школа залишилася за вами.\n\nПодробиці — у застосунку Goodo."
+    body: "{actor_name} відхилив передачу групи «{school_name}». Група залишилася за вами.\n\nПодробиці — у застосунку Goodo."
 
 # variables: school_name
 school.member_removed:
   in_app:
-    title: "Ви більше не в школі"
-    body: "Вас видалили зі школи «{school_name}». Її сесії більше не відображаються."
+    title: "Ви більше не в групі"
+    body: "Вас видалили з групи «{school_name}». Її сесії більше не відображаються."
   telegram:
-    title: "Ви більше не в школі"
-    body: "🏛 Вас видалили зі школи <b>{school_name}</b>. Її сесії більше не відображаються."
-    button_text: "Відкрити школу"
+    title: "Ви більше не в групі"
+    body: "🏛 Вас видалили з групи <b>{school_name}</b>. Її сесії більше не відображаються."
+    button_text: "Відкрити групу"
   email:
-    subject: "Ви більше не в школі"
-    body: "Вас видалили зі школи «{school_name}». Її сесії більше не відображаються.\n\nПодробиці — у застосунку Goodo."
+    subject: "Ви більше не в групі"
+    body: "Вас видалили з групи «{school_name}». Її сесії більше не відображаються.\n\nПодробиці — у застосунку Goodo."
 
 # variables: school_name
 school.member_blocked:
   in_app:
-    title: "Вас заблокували в школі"
-    body: "Куратор заблокував вас у школі «{school_name}». Її сесії вам більше недоступні."
+    title: "Вас заблокували в групі"
+    body: "Куратор заблокував вас у групі «{school_name}». Її сесії вам більше недоступні."
   telegram:
-    title: "Вас заблокували в школі"
-    body: "🏛 Куратор заблокував вас у школі <b>{school_name}</b>. Її сесії вам більше недоступні."
+    title: "Вас заблокували в групі"
+    body: "🏛 Куратор заблокував вас у групі <b>{school_name}</b>. Її сесії вам більше недоступні."
     button_text: "Відкрити Goodo"
   email:
-    subject: "Вас заблокували в школі"
-    body: "Куратор заблокував вас у школі «{school_name}». Її сесії вам більше недоступні.\n\nПодробиці — у застосунку Goodo."
+    subject: "Вас заблокували в групі"
+    body: "Куратор заблокував вас у групі «{school_name}». Її сесії вам більше недоступні.\n\nПодробиці — у застосунку Goodo."
 
 # variables: school_name
 school.member_unblocked:
   in_app:
-    title: "Вас розблокували в школі"
-    body: "Куратор зняв блокування в школі «{school_name}». Ви знову учасник, її сесії вам доступні."
+    title: "Вас розблокували в групі"
+    body: "Куратор зняв блокування в групі «{school_name}». Ви знову учасник, її сесії вам доступні."
   telegram:
-    title: "Вас розблокували в школі"
-    body: "🏛 Куратор зняв блокування в школі <b>{school_name}</b>. Ви знову учасник, її сесії вам доступні."
-    button_text: "Відкрити школу"
+    title: "Вас розблокували в групі"
+    body: "🏛 Куратор зняв блокування в групі <b>{school_name}</b>. Ви знову учасник, її сесії вам доступні."
+    button_text: "Відкрити групу"
   email:
-    subject: "Вас розблокували в школі"
-    body: "Куратор зняв блокування в школі «{school_name}». Ви знову учасник, її сесії вам доступні.\n\nПодробиці — у застосунку Goodo."
+    subject: "Вас розблокували в групі"
+    body: "Куратор зняв блокування в групі «{school_name}». Ви знову учасник, її сесії вам доступні.\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, school_name
 school.member_joined:
   in_app:
-    title: "Новий учасник школи"
-    body: "{actor_name} вступив до школи «{school_name}»."
+    title: "Новий учасник групи"
+    body: "{actor_name} вступив до групи «{school_name}»."
   telegram:
-    title: "Новий учасник школи"
-    body: "🏛 <b>{actor_name}</b> вступив до школи <b>{school_name}</b>."
-    button_text: "Відкрити школу"
+    title: "Новий учасник групи"
+    body: "🏛 <b>{actor_name}</b> вступив до групи <b>{school_name}</b>."
+    button_text: "Відкрити групу"
   email:
-    subject: "Новий учасник школи"
-    body: "{actor_name} вступив до школи «{school_name}».\n\nПодробиці — у застосунку Goodo."
+    subject: "Новий учасник групи"
+    body: "{actor_name} вступив до групи «{school_name}».\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, school_name
 school.master_offered:
   in_app:
-    title: "Вас запрошують вести школу"
-    body: "{actor_name} пропонує вам стати майстром школи «{school_name}». Відкрийте застосунок, щоб прийняти або відхилити."
+    title: "Вас запрошують вести групу"
+    body: "{actor_name} пропонує вам стати майстром групи «{school_name}». Відкрийте застосунок, щоб прийняти або відхилити."
   telegram:
-    title: "Вас запрошують вести школу"
-    body: "🏛 <b>{actor_name}</b> пропонує вам стати майстром школи <b>{school_name}</b>.\n\nВідкрийте застосунок, щоб прийняти або відхилити."
+    title: "Вас запрошують вести групу"
+    body: "🏛 <b>{actor_name}</b> пропонує вам стати майстром групи <b>{school_name}</b>.\n\nВідкрийте застосунок, щоб прийняти або відхилити."
     button_text: "Відкрити пропозицію"
   email:
-    subject: "Вас запрошують вести школу"
-    body: "{actor_name} пропонує вам стати майстром школи «{school_name}».\n\nВідкрийте застосунок, щоб прийняти або відхилити.\n\nПодробиці — у застосунку Goodo."
+    subject: "Вас запрошують вести групу"
+    body: "{actor_name} пропонує вам стати майстром групи «{school_name}».\n\nВідкрийте застосунок, щоб прийняти або відхилити.\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, school_name
 school.member_demoted:
   in_app:
-    title: "Ви більше не майстер школи"
-    body: "{actor_name} перевів вас в учні школи «{school_name}». Ви залишаєтеся в школі, але більше не ведете в ній сесії."
+    title: "Ви більше не майстер групи"
+    body: "{actor_name} перевів вас в учні групи «{school_name}». Ви залишаєтеся в групі, але більше не ведете в ній сесії."
   telegram:
-    title: "Ви більше не майстер школи"
-    body: "🏛 <b>{actor_name}</b> перевів вас в учні школи <b>{school_name}</b>.\n\nВи залишаєтеся в школі, але більше не ведете в ній сесії."
-    button_text: "Відкрити школу"
+    title: "Ви більше не майстер групи"
+    body: "🏛 <b>{actor_name}</b> перевів вас в учні групи <b>{school_name}</b>.\n\nВи залишаєтеся в групі, але більше не ведете в ній сесії."
+    button_text: "Відкрити групу"
   email:
-    subject: "Ви більше не майстер школи"
-    body: "{actor_name} перевів вас в учні школи «{school_name}».\n\nВи залишаєтеся в школі, але більше не ведете в ній сесії.\n\nПодробиці — у застосунку Goodo."
+    subject: "Ви більше не майстер групи"
+    body: "{actor_name} перевів вас в учні групи «{school_name}».\n\nВи залишаєтеся в групі, але більше не ведете в ній сесії.\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, school_name
 school.master_verification_required:
   in_app:
     title: "Потрібна верифікація майстра"
-    body: "{actor_name} пропонує вам стати майстром школи «{school_name}». Для цього потрібна верифікація майстра: подайте заявку або дочекайтеся рішення щодо вже поданої. Запрошення надійде після верифікації."
+    body: "{actor_name} пропонує вам стати майстром групи «{school_name}». Для цього потрібна верифікація майстра: подайте заявку або дочекайтеся рішення щодо вже поданої. Запрошення надійде після верифікації."
   telegram:
     title: "Потрібна верифікація майстра"
-    body: "🏛 <b>{actor_name}</b> пропонує вам стати майстром школи <b>{school_name}</b>.\n\nДля цього потрібна верифікація майстра: подайте заявку або дочекайтеся рішення щодо вже поданої. Запрошення надійде після верифікації."
+    body: "🏛 <b>{actor_name}</b> пропонує вам стати майстром групи <b>{school_name}</b>.\n\nДля цього потрібна верифікація майстра: подайте заявку або дочекайтеся рішення щодо вже поданої. Запрошення надійде після верифікації."
     button_text: "Відкрити заявку"
   email:
     subject: "Потрібна верифікація майстра"
-    body: "{actor_name} пропонує вам стати майстром школи «{school_name}».\n\nДля цього потрібна верифікація майстра: подайте заявку або дочекайтеся рішення щодо вже поданої. Запрошення надійде після верифікації.\n\nПодробиці — у застосунку Goodo."
+    body: "{actor_name} пропонує вам стати майстром групи «{school_name}».\n\nДля цього потрібна верифікація майстра: подайте заявку або дочекайтеся рішення щодо вже поданої. Запрошення надійде після верифікації.\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, school_name
 school.master_offer_accepted:
   in_app:
     title: "Призначення прийнято"
-    body: "{actor_name} прийняв призначення майстром школи «{school_name}»."
+    body: "{actor_name} прийняв призначення майстром групи «{school_name}»."
   telegram:
     title: "Призначення прийнято"
-    body: "🏛 <b>{actor_name}</b> прийняв призначення майстром школи <b>{school_name}</b>."
-    button_text: "Відкрити школу"
+    body: "🏛 <b>{actor_name}</b> прийняв призначення майстром групи <b>{school_name}</b>."
+    button_text: "Відкрити групу"
   email:
     subject: "Призначення прийнято"
-    body: "{actor_name} прийняв призначення майстром школи «{school_name}».\n\nПодробиці — у застосунку Goodo."
+    body: "{actor_name} прийняв призначення майстром групи «{school_name}».\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, school_name
 school.master_offer_declined:
   in_app:
     title: "Призначення відхилено"
-    body: "{actor_name} відхилив призначення майстром школи «{school_name}»."
+    body: "{actor_name} відхилив призначення майстром групи «{school_name}»."
   telegram:
     title: "Призначення відхилено"
-    body: "🏛 <b>{actor_name}</b> відхилив призначення майстром школи <b>{school_name}</b>."
-    button_text: "Відкрити школу"
+    body: "🏛 <b>{actor_name}</b> відхилив призначення майстром групи <b>{school_name}</b>."
+    button_text: "Відкрити групу"
   email:
     subject: "Призначення відхилено"
-    body: "{actor_name} відхилив призначення майстром школи «{school_name}».\n\nПодробиці — у застосунку Goodo."
+    body: "{actor_name} відхилив призначення майстром групи «{school_name}».\n\nПодробиці — у застосунку Goodo."
 
 # variables: school_name, target_name
 school.master_offer_closed:
   in_app:
     title: "Призначення закрито"
-    body: "{target_name} не пройшов верифікацію майстра. Запрошення майстром школи «{school_name}» закрито."
+    body: "{target_name} не пройшов верифікацію майстра. Запрошення майстром групи «{school_name}» закрито."
   telegram:
     title: "Призначення закрито"
-    body: "🏛 <b>{target_name}</b> не пройшов верифікацію майстра. Запрошення майстром школи <b>{school_name}</b> закрито."
-    button_text: "Відкрити школу"
+    body: "🏛 <b>{target_name}</b> не пройшов верифікацію майстра. Запрошення майстром групи <b>{school_name}</b> закрито."
+    button_text: "Відкрити групу"
   email:
     subject: "Призначення закрито"
-    body: "{target_name} не пройшов верифікацію майстра. Запрошення майстром школи «{school_name}» закрито.\n\nПодробиці — у застосунку Goodo."
+    body: "{target_name} не пройшов верифікацію майстра. Запрошення майстром групи «{school_name}» закрито.\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, practice_title, scheduled_at, school_name
 school.practice_created_for_master:
   in_app:
     title: "Куратор створив і опублікував сесію від вашого імені"
-    body: "{actor_name} створив і опублікував від вашого імені сесію «{practice_title}» ({scheduled_at}) у школі «{school_name}». Вона видима в школі."
+    body: "{actor_name} створив і опублікував від вашого імені сесію «{practice_title}» ({scheduled_at}) у групі «{school_name}». Вона видима в групі."
   telegram:
     title: "Куратор створив і опублікував сесію від вашого імені"
-    body: "🏛 <b>{actor_name}</b> створив і опублікував від вашого імені сесію <b>{practice_title}</b> ({scheduled_at}) у школі <b>{school_name}</b>.\n\nВона видима в школі."
+    body: "🏛 <b>{actor_name}</b> створив і опублікував від вашого імені сесію <b>{practice_title}</b> ({scheduled_at}) у групі <b>{school_name}</b>.\n\nВона видима в групі."
     button_text: "Відкрити сесію"
   email:
     subject: "Куратор створив і опублікував сесію від вашого імені"
-    body: "{actor_name} створив і опублікував від вашого імені сесію «{practice_title}» ({scheduled_at}) у школі «{school_name}».\n\nВона видима в школі.\n\nПодробиці — у застосунку Goodo."
+    body: "{actor_name} створив і опублікував від вашого імені сесію «{practice_title}» ({scheduled_at}) у групі «{school_name}».\n\nВона видима в групі.\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, practice_title, scheduled_at, school_name
 school.master_practice_published:
   in_app:
     title: "Куратор опублікував вашу сесію"
-    body: "{actor_name} опублікував вашу сесію «{practice_title}» ({scheduled_at}) у школі «{school_name}». Вона видима в школі."
+    body: "{actor_name} опублікував вашу сесію «{practice_title}» ({scheduled_at}) у групі «{school_name}». Вона видима в групі."
   telegram:
     title: "Куратор опублікував вашу сесію"
-    body: "🏛 <b>{actor_name}</b> опублікував вашу сесію <b>{practice_title}</b> ({scheduled_at}) у школі <b>{school_name}</b>.\n\nВона видима в школі."
+    body: "🏛 <b>{actor_name}</b> опублікував вашу сесію <b>{practice_title}</b> ({scheduled_at}) у групі <b>{school_name}</b>.\n\nВона видима в групі."
     button_text: "Відкрити сесію"
   email:
     subject: "Куратор опублікував вашу сесію"
-    body: "{actor_name} опублікував вашу сесію «{practice_title}» ({scheduled_at}) у школі «{school_name}».\n\nВона видима в школі.\n\nПодробиці — у застосунку Goodo."
+    body: "{actor_name} опублікував вашу сесію «{practice_title}» ({scheduled_at}) у групі «{school_name}».\n\nВона видима в групі.\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, practice_title, scheduled_at, school_name
 school.master_practice_edited:
   in_app:
     title: "Куратор змінив вашу сесію"
-    body: "{actor_name} змінив вашу сесію «{practice_title}» ({scheduled_at}) у школі «{school_name}». Перевірте, чи все правильно."
+    body: "{actor_name} змінив вашу сесію «{practice_title}» ({scheduled_at}) у групі «{school_name}». Перевірте, чи все правильно."
   telegram:
     title: "Куратор змінив вашу сесію"
-    body: "🏛 <b>{actor_name}</b> змінив вашу сесію <b>{practice_title}</b> ({scheduled_at}) у школі <b>{school_name}</b>.\n\nПеревірте, чи все правильно."
+    body: "🏛 <b>{actor_name}</b> змінив вашу сесію <b>{practice_title}</b> ({scheduled_at}) у групі <b>{school_name}</b>.\n\nПеревірте, чи все правильно."
     button_text: "Відкрити сесію"
   email:
     subject: "Куратор змінив вашу сесію"
-    body: "{actor_name} змінив вашу сесію «{practice_title}» ({scheduled_at}) у школі «{school_name}».\n\nПеревірте, чи все правильно.\n\nПодробиці — у застосунку Goodo."
+    body: "{actor_name} змінив вашу сесію «{practice_title}» ({scheduled_at}) у групі «{school_name}».\n\nПеревірте, чи все правильно.\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, practice_title, scheduled_at, school_name
 school.master_practice_deleted:
   in_app:
     title: "Куратор видалив вашу чернетку"
-    body: "{actor_name} видалив вашу чернетку «{practice_title}» ({scheduled_at}) у школі «{school_name}». Чернетка більше недоступна."
+    body: "{actor_name} видалив вашу чернетку «{practice_title}» ({scheduled_at}) у групі «{school_name}». Чернетка більше недоступна."
   telegram:
     title: "Куратор видалив вашу чернетку"
-    body: "🏛 <b>{actor_name}</b> видалив вашу чернетку <b>{practice_title}</b> ({scheduled_at}) у школі <b>{school_name}</b>.\n\nЧернетка більше недоступна."
+    body: "🏛 <b>{actor_name}</b> видалив вашу чернетку <b>{practice_title}</b> ({scheduled_at}) у групі <b>{school_name}</b>.\n\nЧернетка більше недоступна."
     button_text: "Відкрити мої сесії"
   email:
     subject: "Куратор видалив вашу чернетку"
-    body: "{actor_name} видалив вашу чернетку «{practice_title}» ({scheduled_at}) у школі «{school_name}».\n\nЧернетка більше недоступна.\n\nПодробиці — у застосунку Goodo."
+    body: "{actor_name} видалив вашу чернетку «{practice_title}» ({scheduled_at}) у групі «{school_name}».\n\nЧернетка більше недоступна.\n\nПодробиці — у застосунку Goodo."
 
 # -- Master-facing --
 
@@ -653,15 +653,15 @@ practice.feedback_received:
 # variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
   in_app:
-    title: "Нова сесія в школі"
-    body: "{actor_name} опублікував сесію «{practice_title}» у школі «{school_name}»."
+    title: "Нова сесія в групі"
+    body: "{actor_name} опублікував сесію «{practice_title}» у групі «{school_name}»."
   telegram:
-    title: "Нова сесія в школі"
-    body: "📣 {actor_name} опублікував сесію <b>{practice_title}</b> у школі «{school_name}»."
+    title: "Нова сесія в групі"
+    body: "📣 {actor_name} опублікував сесію <b>{practice_title}</b> у групі «{school_name}»."
     button_text: "Відкрити сесію"
   email:
-    subject: "Нова сесія в школі"
-    body: "{actor_name} опублікував сесію «{practice_title}» у школі «{school_name}».\n\nПодробиці — у застосунку Goodo.\n\nВідписатися від таких листів Goodo: {unsubscribe_url}"
+    subject: "Нова сесія в групі"
+    body: "{actor_name} опублікував сесію «{practice_title}» у групі «{school_name}».\n\nПодробиці — у застосунку Goodo.\n\nВідписатися від таких листів Goodo: {unsubscribe_url}"
 
 # -- Chat baseline (pass-through: the messaging engine supplies title/body) --
 

@@ -10,6 +10,11 @@ FE-321 (https://linear.app/velo-space/issue/FE-321): "group" instead of "school"
   group, the errors, the confirmations, the notification categories, the admin screens and the console. 116
   strings in ru and uk, 115 in en (the English "already a member" title has no "school"), 10 of them overlay strings that
   already existed (the "session" ones). `validate-texts` of velo: 0 problems, 0 warnings. The key names stay.
+- `texts/comms/{ru,uk,en}.yaml`: the same word in the message templates (in_app, telegram, e-mail): the offers and
+  transfers, the join, leave, block and unblock notices, the session notices of a group, the cancelled-by-curator
+  notice. Only the words of `title`, `body`, `subject` and `button_text` change; the type keys (`school.*`) and the
+  variables (`{school_name}`) stay, as do the comments. This is the second commit of the PR and can be dropped on its
+  own. `backend/scripts/check_comms_texts.py --brands`: 0 problems for both brands.
 - `texts/README.md`: "ui/: group instead of school".
 
 **Order of release.** Nothing in velo moves first. The tag `v0.7.1` on `main`, then the pin in velo's
