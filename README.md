@@ -40,6 +40,10 @@ Version 0.7.0 adds the brand-record field `layouts` (contract 2.6: `{ "diary": "
 the Goodo layout of the diary, analytics and check-in screens, velo FE-303, FE-304, FE-305). It needs velo with contract 2.6:
 an older velo refuses the field as unknown.
 
+Version 0.7.1 changes `texts/` only: in Goodo the word "school" is "group" in the UI wording (`texts/ui/`) and in the message
+templates (`texts/comms/`), ru, uk and en (velo FE-321). `skin/` is the 0.7.0 one (contract 2.6). It asks nothing of velo:
+the package is data, and velo's build does not read `texts/`.
+
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
 velo `tz-whitelabel.md` §3 / §3.2, engine `frontend/scripts/lib/skin-package.mjs`.
