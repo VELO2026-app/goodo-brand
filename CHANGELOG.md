@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.7.1 (prepared; the tag waits for the owner)
+
+FE-321 (https://linear.app/velo-space/issue/FE-321): "group" instead of "school" in Goodo. Owner decision of
+3.12. The `texts` package only; `skin/` is the 0.7.0 one (contract `2.6`, no token, asset or file moves).
+
+- `texts/ui/{ru,uk,en}.json`: every string the people read that says "school" now says "group" (ru
+  группа/группы/групп, uk група/групи/груп, en group/groups): the profile menu and "My groups", the screens of the
+  group, the errors, the confirmations, the notification categories, the admin screens and the console. 116
+  strings in ru and uk, 115 in en (the English "already a member" title has no "school"), 10 of them overlay strings that
+  already existed (the "session" ones). `validate-texts` of velo: 0 problems, 0 warnings. The key names stay.
+- `texts/comms/{ru,uk,en}.yaml`: the same word in the message templates (in_app, telegram, e-mail): the offers and
+  transfers, the join, leave, block and unblock notices, the session notices of a group, the cancelled-by-curator
+  notice. Only the words of `title`, `body`, `subject` and `button_text` change; the type keys (`school.*`) and the
+  variables (`{school_name}`) stay, as do the comments.
+  `backend/scripts/check_comms_texts.py --brands`: 0 problems for both brands.
+- `texts/README.md`: "ui/: group instead of school".
+
+**Order of release.** Nothing in velo moves first. The tag `v0.7.1` on `main`, then the pin in velo's
+`.github/brand-skins.json` (`texts` is not part of the build: matrix and Visual do not change, no label), then
+the passport of the instance (the `texts` slot reads `ui/` at run time).
+
 ## 0.7.0 (prepared; the tag waits for the owner)
 
 FE-303 (https://linear.app/velo-space/issue/FE-303), with FE-304 and FE-305: the Goodo layout of the diary,

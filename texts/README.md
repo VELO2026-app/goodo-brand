@@ -26,6 +26,22 @@ en "practice" -> "session"). The rules, the exceptions and the way to update whe
 `goodo-texts/texts/README.md` (v0.1.2); check with `node frontend/scripts/validate-texts.mjs <this dir>` from a
 velo checkout: it must print 0 problems.
 
+### `ui/`: "group" instead of "school" (FE-321)
+
+Owner decision of 3.12: in Goodo the word "school" is "group" everywhere a person reads it, in all three
+languages (ru "школа" -> "группа", uk "школа" -> "група", en "school" -> "group"): the profile and the master's
+list "My groups", the screens of the group (page, members, analytics, calendar, invitation, transfer), the
+errors and confirmations, the notification categories, the admin screens, the web console and the message
+templates of `comms/`. The grammar is one-to-one: both words are feminine and decline the same way, so only the
+stem changes (ru школ- -> групп-, uk школ-/шкіл- -> груп-, en school -> group); the plural forms and the placeholders
+are the base's. One uk exception: the preposition follows the sound, so "зі школи" is "з групи"
+(`user.screens.schoolStudentProfile.unavailableHint` and the notice of `comms/uk.yaml` that says it, in its three channels). The overlay
+is the base string with that one word changed and the "session" rules kept (`сесія`, `сессия`).
+
+What stays "school" on purpose: the keys (`school.*`, `school_name`, `schoolPage`...: data, not words),
+the names people gave their groups, the strings the backend sends itself, and the developer note `common._comment`
+of the catalogs (not shown to people). Gold (`velo-brand`) is not touched.
+
 ## `comms/`: the message templates
 
 The form is the one the profile's `templates/<lang>.yaml` had: `{type: {channel: {field: str}}}`. Since comms 4.4
@@ -59,7 +75,7 @@ the velo profile (`comms-profile/`) holds the types only; the words are here.
 ### How the Goodo words were set
 
 - "Session" for "practice" in every language and form (the rules of `ui/`); the brand is "Goodo". The terms
-  "master", "curator", "school" are VELO's (the UI keeps them). "Occurrence" of a series is "занятие" /
+  "master" and "curator" are VELO's (the UI keeps them); "school" is "group" (see above). "Occurrence" of a series is "занятие" /
   "заняття" in the UI, so `practice.cancelled_by_curator` says "Отменено занятий" / "Скасовано занять".
 - Tone: "вы" / "ви" / "you", as in the UI. Long dash "—", never " -- ". Quotes: «…» in ru and uk, “…” in en.
 - ru and en `telegram` equal the VELO profile's sheets plus the `goodo-texts` 0.1.2 overlay, leaf by leaf, with

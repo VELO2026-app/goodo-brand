@@ -7,7 +7,12 @@
       },
       "revokeMessage": "The master {name} becomes a regular user again. All data (profile, sessions, history) is kept — access can be restored with the \"Make a master\" button.",
       "revokePreviewFailed": "{base} The check for active sessions, balance and pending payouts failed — the revocation is not blocked.",
-      "warnSchedule": "{n} session(s) in the schedule"
+      "warnSchedule": "{n} session(s) in the schedule",
+      "allowSchoolCreation": "Allow creating groups",
+      "toast": {
+        "schoolRightGranted": "The right to create groups has been granted",
+        "schoolRightRevoked": "The right to create groups has been revoked"
+      }
     },
     "adminMasters": {
       "practicesStat": "Sessions"
@@ -19,11 +24,15 @@
       "categoryNames": {
         "practices": "Sessions"
       }
+    },
+    "adminSchools": {
+      "emptyNote": "No groups yet. A group is created by a verified master themselves — there is no separate permission grant (the admin's lever is master verification)."
     }
   },
   "console": {
     "modules": {
-      "practices": "Sessions"
+      "practices": "Sessions",
+      "schools": "Groups and companies"
     },
     "practices": {
       "scopesLabel": "Sessions to show",
@@ -73,6 +82,16 @@
       "return": {
         "practices": "{n} session | {n} sessions"
       }
+    },
+    "masters": {
+      "columns": {
+        "schools": "Groups"
+      },
+      "detail": {
+        "schoolRight": "Can create groups",
+        "schoolRightHint": "Revoking the right only closes new groups: existing ones stay.",
+        "revokeText": "The master becomes a regular user again and their groups freeze. Data is kept; access can be restored with \"Make a master\"."
+      }
     }
   },
   "auth": {
@@ -91,10 +110,12 @@
     }
   },
   "common": {
-    "pwaDescription": "A platform for well-being sessions"
+    "pwaDescription": "A platform for well-being sessions",
+    "backToSchools": "My groups"
   },
   "tabs": {
-    "practices": "Sessions"
+    "practices": "Sessions",
+    "schools": "Groups"
   },
   "supportTopics": {
     "practice": "A problem with a session",
@@ -118,10 +139,21 @@
     "no_active_booking": "You have no confirmed booking for this session",
     "checkin_window_closed": "Check-in is closed — the session has already started",
     "checkin_window_not_open": "Check-in opens {hours} hour before the session starts | Check-in opens {hours} hours before the session starts",
-    "master_id_requires_school": "Choose the school the session is created in",
-    "curator_only": "Only a school's curator can create a session on the master's behalf",
+    "master_id_requires_school": "Choose the group the session is created in",
+    "curator_only": "Only a group's curator can create a session on the master's behalf",
     "reflection_not_available": "You can only share after a missed session",
-    "payments_unavailable": "Paid sessions are not available on this platform — make the session free"
+    "payments_unavailable": "Paid sessions are not available on this platform — make the session free",
+    "school_name_taken": "You already have a group with this name",
+    "school_creation_not_allowed": "Only a master granted this right by the administrator can create groups",
+    "curator_cannot_leave": "A curator cannot leave their own group. Transfer it to another master or delete it.",
+    "own_school": "This is your own group",
+    "master_required": "Only a verified master can be appointed as a group's master",
+    "blocked_by_curator": "Joining this group is not available",
+    "blocked_in_school": "You are blocked in this group",
+    "cannot_block_curator": "You cannot block the group's curator",
+    "master_not_in_school": "This master is not in the group or is not verified",
+    "school_not_usable": "The group is unavailable: it is disabled or you are no longer a member",
+    "transfer_target_not_member": "A group can only be transferred to a master who is a member of it"
   },
   "storeErrors": {
     "bookings": {
@@ -129,7 +161,7 @@
       "join": "Failed to join the session"
     },
     "calendar": {
-      "schoolPractices": "Failed to load the school's sessions"
+      "schoolPractices": "Failed to load the group's sessions"
     },
     "practices": {
       "selected": "Failed to load the session"
@@ -164,7 +196,8 @@
       "fields": {
         "direction": "Session direction",
         "about": "Tell more about your session",
-        "audience": "Who the session is for"
+        "audience": "Who the session is for",
+        "school": "Group"
       },
       "toast": {
         "created": "The session has been created!",
@@ -179,7 +212,10 @@
       },
       "title": "New session",
       "stylePlaceholder": "Session style",
-      "submit": "Create the session"
+      "submit": "Create the session",
+      "validation": {
+        "chooseSchool": "Choose a group"
+      }
     },
     "editPractice": {
       "fields": {
@@ -225,7 +261,11 @@
     },
     "masterNotifications": {
       "category": {
-        "practices": "Sessions"
+        "practices": "Sessions",
+        "schools": "Groups"
+      },
+      "events": {
+        "schoolEvents": "Group events"
       }
     },
     "masterOnboarding": {
@@ -249,7 +289,7 @@
         "cancelFailed": "Failed to cancel the session",
         "deleteFailed": "Failed to delete the session"
       },
-      "audienceUnavailable": "The school is unavailable — nobody but you and those already booked can see the session."
+      "audienceUnavailable": "The group is unavailable — nobody but you and those already booked can see the session."
     },
     "masterPractices": {
       "upcoming": {
@@ -267,7 +307,7 @@
       "title": "Sessions",
       "createAria": "Create a session",
       "loadFailed": "Failed to load the sessions",
-      "schoolUnavailable": "The school is unavailable — nobody but you and those already booked can see the session"
+      "schoolUnavailable": "The group is unavailable — nobody but you and those already booked can see the session"
     },
     "masterStudentProfile": {
       "blockMoveText": "The user will be moved to the \"Removed\" group. They will no longer be able to see or book your sessions and will stop receiving your notifications. You can unblock them at any time.",
@@ -282,6 +322,68 @@
     },
     "masterCommon": {
       "practicesCount": "Sessions: {n}"
+    },
+    "schoolJoin": {
+      "invited": {
+        "title": "You have been invited to a group!"
+      },
+      "alreadyOwner": {
+        "title": "This is your group",
+        "text": "You are the curator of this group."
+      },
+      "alreadyMember": {
+        "text": "You are already a member of this group."
+      },
+      "restricted": {
+        "text": "The curator has restricted your access to this group."
+      },
+      "blocked": {
+        "title": "You are blocked in this group."
+      },
+      "toast": {
+        "joinFailed": "Failed to join the group. Try again."
+      },
+      "joinedToast": "You have joined the group \"{name}\""
+    },
+    "schoolMasterOffer": {
+      "invited": {
+        "title": "An invitation to become a group's master!"
+      },
+      "unavailable": "The group may be unavailable, or the invitation has been cancelled.",
+      "verifyingNote": "Accepting the group's offer requires platform master verification. Submit an application or wait for the decision on the one already submitted. The group's offer will remain.",
+      "acceptedToast": "You are now the master of the group \"{name}\""
+    },
+    "masterSchoolCreate": {
+      "unavailable": "Creating groups is unavailable",
+      "unavailableHint": "Only a master granted this right by the administrator can create groups.",
+      "fields": {
+        "avatar": "Group avatar",
+        "background": "Group background"
+      },
+      "validation": {
+        "enterName": "Enter the group name"
+      },
+      "toast": {
+        "nameTaken": "You already have a group with this name",
+        "createFailed": "Failed to create the group"
+      },
+      "title": "New group",
+      "backToSchools": "To my groups",
+      "avatarAria": "Group avatar",
+      "bannerAria": "Group background",
+      "submit": "Create the group",
+      "createdToast": "The group \"{name}\" has been created"
+    },
+    "masterSchools": {
+      "createCta": "New group",
+      "empty": {
+        "title": "No groups yet",
+        "text": "Create a group or join via a link from a curator.",
+        "joinHint": "Join via a link from a curator. Only a master granted this right by the administrator can create groups."
+      },
+      "title": "Groups",
+      "create": "Create a group",
+      "masterOnlyNote": "Only a master granted this right by the administrator can create groups."
     }
   },
   "filters": {
@@ -305,7 +407,10 @@
   },
   "practice": {
     "placeholderAlt": "Session",
-    "loadFailed": "Failed to load the session"
+    "loadFailed": "Failed to load the session",
+    "audience": {
+      "schools": "Groups"
+    }
   },
   "shared": {
     "datePicker": {
@@ -353,14 +458,15 @@
       "calendar": {
         "pickPractices": "Choose sessions",
         "titleMaster": "The master's sessions",
-        "titleSchool": "The school's sessions",
+        "titleSchool": "The group's sessions",
         "emptyMode": "No sessions",
         "emptyPlain": "No sessions",
         "emptyDesc": {
           "master": "The master has no sessions on this day yet. Choose another day.",
-          "school": "The school has no sessions on this day yet. Choose another day.",
+          "school": "The group has no sessions on this day yet. Choose another day.",
           "plain": "No sessions on this day. Choose another day or change the filters."
-        }
+        },
+        "backToSchool": "Back to the group"
       },
       "checkin": {
         "question": {
@@ -382,9 +488,34 @@
           "upcoming": "Upcoming sessions",
           "upcoming2": "Nearest sessions"
         },
-        "hiddenCount": "{count} upcoming session of this school will become hidden | {count} upcoming sessions of this school will become hidden.",
+        "hiddenCount": "{count} upcoming session of this group will become hidden | {count} upcoming sessions of this group will become hidden.",
         "createPractice": "Create a session",
-        "noUpcoming": "No upcoming sessions"
+        "noUpcoming": "No upcoming sessions",
+        "notFound": {
+          "title": "Group not found"
+        },
+        "loadFailed": "Failed to load the group",
+        "edit": {
+          "title": "Edit the group"
+        },
+        "leave": {
+          "confirmTitle": "Leave the group?",
+          "warning": "If you are a member of this group, you will leave it. Leaving works even while the group is inactive."
+        },
+        "field": {
+          "schoolFallback": "Group"
+        },
+        "toast": {
+          "left": "You have left the group",
+          "leaveFailed": "Failed to leave the group",
+          "updated": "The group has been updated",
+          "updateFailed": "Failed to update the group",
+          "transferredToYou": "The group has been transferred to you"
+        },
+        "leaveText": "You will leave the group \"{name}\".{advisory}",
+        "leaveNote": "I am a member of this group — leave it",
+        "imageHint": "A link to the group picture. Leave the field empty to remove the avatar.",
+        "leaveCta": "Leave the group"
       },
       "detail": {
         "rel": {
@@ -431,7 +562,7 @@
       },
       "masterPublic": {
         "block": {
-          "warning": "The master will be moved to the “Removed” group. They will no longer be able to create sessions on behalf of the school or see its analytics, and their upcoming school sessions will become hidden. You can unblock them at any time.",
+          "warning": "The master will be moved to the “Removed” group. They will no longer be able to create sessions on behalf of the group or see its analytics, and their upcoming group sessions will become hidden. You can unblock them at any time.",
           "doneText": "The master has been moved to “Removed”. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support."
         },
         "sections": {
@@ -440,7 +571,11 @@
           "nonePlanned": "No sessions planned yet."
         },
         "createPractice": "Create a session",
-        "practicesLabel": "Session | Sessions"
+        "practicesLabel": "Session | Sessions",
+        "toast": {
+          "roleChanged": "Role changed: the member is now a student of the group",
+          "alreadyLeftSchool": "The master is no longer in the group"
+        }
       },
       "myBookings": {
         "empty": {
@@ -482,14 +617,27 @@
         "practicesHeld": "Sessions held",
         "practicesOfWeek": "Sessions of the week",
         "practicesOfMonth": "Sessions of the month",
-        "practicesOfQuarter": "Sessions of the quarter"
+        "practicesOfQuarter": "Sessions of the quarter",
+        "unavailable": "The group is unavailable",
+        "backToSchool": "To the group",
+        "title": "Group analytics",
+        "membersLine": "People came, out of {n} in the group"
       },
       "schoolStudentProfile": {
         "toast": {
-          "blockedHint": "The student has been moved to “Removed”. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support."
+          "blockedHint": "The student has been moved to “Removed”. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
+          "alreadyLeftSchool": "The student is no longer in the group"
         },
-        "blockText": "The student will be moved to the “Removed” group. They will no longer be able to see the school's sessions. You can unblock them at any time.",
-        "practicesStat": "Sessions"
+        "blockText": "The student will be moved to the “Removed” group. They will no longer be able to see the group's sessions. You can unblock them at any time.",
+        "practicesStat": "Sessions",
+        "unavailableHint": "They may have left the group or been removed.",
+        "offer": {
+          "cancelText": "The member will remain a student of the group. You can offer them the master role again."
+        },
+        "masterOffer": {
+          "awaitingVerification": "The member needs to pass the platform master review. Once approved, they will be able to accept the group's offer.",
+          "verified": "The member is confirmed as a platform master. They will become a master of the group when they accept the offer."
+        }
       },
       "timezoneSettings": {
         "note": "Session times will be shown in the selected time zone"
@@ -508,7 +656,10 @@
         "findPractice": "Find a session"
       },
       "userProfile": {
-        "practicesStat": "Sessions"
+        "practicesStat": "Sessions",
+        "menu": {
+          "mySchools": "My groups"
+        }
       },
       "waitlistConfirm": {
         "openPractice": "Open the session",
@@ -516,7 +667,51 @@
           "confirmed": "The spot is already confirmed — you are booked for the session."
         },
         "title": "A spot in the session"
+      },
+      "schoolMembers": {
+        "unavailable": "The group is unavailable",
+        "common": {
+          "backToSchool": "To the group"
+        },
+        "masters": {
+          "empty": "A member becomes a master of the group after accepting the curator's offer."
+        },
+        "students": {
+          "empty": "Students appear in the group after joining via the invite link."
+        },
+        "empty": {
+          "masters": "No masters in the group yet",
+          "students": "No students in the group yet"
+        }
+      },
+      "schools": {
+        "create": {
+          "title": "Create a group"
+        },
+        "empty": {
+          "title": "No groups yet",
+          "text": "Join via a link from a curator. A master granted this right by the administrator can create groups."
+        },
+        "title": "Groups"
+      },
+      "userMySchools": {
+        "empty": {
+          "title": "No groups yet",
+          "text": "You can join a group via a link from a curator."
+        },
+        "title": "My groups"
       }
     }
+  },
+  "audience": {
+    "noSchools": "No groups available to choose from."
+  },
+  "transfer": {
+    "sentTo": "The offer to transfer the group has been sent to {name}. Until it is accepted, it can be cancelled.",
+    "invite": "You are invited to become the curator of this group. Accepting the offer makes you its owner.",
+    "acceptFailed": "Failed to accept the group"
+  },
+  "school": {
+    "loadFailed": "Failed to load the groups"
   }
 }
