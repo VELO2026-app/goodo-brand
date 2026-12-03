@@ -214,7 +214,8 @@
       "stylePlaceholder": "Session style",
       "submit": "Create the session",
       "validation": {
-        "chooseSchool": "Choose a group"
+        "chooseSchool": "Choose a group",
+        "chooseGroup": "Choose at least one student group"
       }
     },
     "editPractice": {
@@ -252,7 +253,8 @@
       "nearest": "Nearest sessions",
       "nearestOne": "Nearest session",
       "emptyNewMaster": "No data yet — create your first session",
-      "emptyUpcoming": "No upcoming sessions"
+      "emptyUpcoming": "No upcoming sessions",
+      "myGroups": "Student groups"
     },
     "masterInbox": {
       "filter": {
@@ -384,6 +386,12 @@
       "title": "Groups",
       "create": "Create a group",
       "masterOnlyNote": "Only a master granted this right by the administrator can create groups."
+    },
+    "masterGroups": {
+      "title": "Student groups",
+      "tabs": {
+        "groups": "Student groups"
+      }
     }
   },
   "filters": {
@@ -409,7 +417,8 @@
     "placeholderAlt": "Session",
     "loadFailed": "Failed to load the session",
     "audience": {
-      "schools": "Groups"
+      "schools": "Groups",
+      "groups": "Student groups"
     }
   },
   "shared": {
@@ -481,7 +490,8 @@
           "groupOnly": "You are not in the group this session is open to"
         },
         "windowClosedHint": "Check-in is closed — the session has already started",
-        "start": "Start the session"
+        "start": "Start the session",
+        "restrictGroupNames": "You are not in the \"{names}\" student group"
       },
       "schoolPage": {
         "tabs": {
@@ -562,7 +572,7 @@
       },
       "masterPublic": {
         "block": {
-          "warning": "The master will be moved to the “Removed” group. They will no longer be able to create sessions on behalf of the group or see its analytics, and their upcoming group sessions will become hidden. You can unblock them at any time.",
+          "warning": "The master will be moved to the “Removed” list. They will no longer be able to create sessions on behalf of the group or see its analytics, and their upcoming group sessions will become hidden. You can unblock them at any time.",
           "doneText": "The master has been moved to “Removed”. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support."
         },
         "sections": {
@@ -628,7 +638,7 @@
           "blockedHint": "The student has been moved to “Removed”. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
           "alreadyLeftSchool": "The student is no longer in the group"
         },
-        "blockText": "The student will be moved to the “Removed” group. They will no longer be able to see the group's sessions. You can unblock them at any time.",
+        "blockText": "The student will be moved to the “Removed” list. They will no longer be able to see the group's sessions. You can unblock them at any time.",
         "practicesStat": "Sessions",
         "unavailableHint": "They may have left the group or been removed.",
         "offer": {
@@ -704,7 +714,8 @@
     }
   },
   "audience": {
-    "noSchools": "No groups available to choose from."
+    "noSchools": "No groups available to choose from.",
+    "noGroups": "No student groups yet. Create a group on the \"Student groups\" screen."
   },
   "transfer": {
     "sentTo": "The offer to transfer the group has been sent to {name}. Until it is accepted, it can be cancelled.",

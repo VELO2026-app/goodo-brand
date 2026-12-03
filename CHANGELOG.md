@@ -1,5 +1,41 @@
 # Changelog
 
+## 0.7.2 (prepared; the tag waits for the owner)
+
+FE-322 (https://linear.app/velo-space/issue/FE-322): the two meanings of "group" in Goodo. Since 0.7.1 the school is
+"group" in Goodo, and velo's base already says "group" for a master's group of students. Both stood side by side on the
+same screens (the audience of a session, the master's menu and lists). Owner decision of 3.12, option A: only the
+students' side gets the word "students"; the school stays "group". The `texts` package only; `skin/` is the 0.7.0
+one (contract `2.6`) and `texts/comms/` is the 0.7.1 one.
+
+- `texts/ui/{ru,uk,en}.json`: 9 strings per language, 27 in all (7 are new overlay strings, 2 re-word an overlay string
+  that already existed). The students' groups are "Группы учеников" / "Групи учнів" / "Student groups":
+  - the master's list and its menu row: `masterScreens.masterGroups.title` and `masterScreens.masterDashboard.myGroups`
+    (the base says "Мои группы" / "Мої групи" / "My groups"; the same words stay for the school list,
+    `user.screens.userMySchools.title`), and `masterScreens.masterGroups.tabs.groups` (the heading of the group matches
+    in the search of that list; the base says "Группы" / "Групи" / "Groups");
+  - the audience of a session: `practice.audience.groups` (the base says "Конкретные группы" / "Конкретні групи" /
+    "Selected groups"; the school option stays "Группы", `practice.audience.schools`),
+    `masterScreens.createPractice.validation.chooseGroup` ("Выберите хотя бы одну группу учеников"), and
+    `audience.noGroups` (the empty list; it also names the screen it points to);
+  - `user.screens.checkin.restrictGroupNames` ("Вы не состоите в группе учеников «{names}»"): velo fills `{names}`
+    with the names of students' groups only (`audience_group_names`), never with a school;
+  - `user.screens.masterPublic.block.warning` and `user.screens.schoolStudentProfile.blockText`: "переместится в список
+    «Удалённые»" instead of "в группу «Удалённые»" (uk "до списку «Видалені»", en "the “Removed” list"), so "group"
+    in the same sentence means the school only.
+  `validate-texts` of velo: 0 problems, 0 warnings. The key names and the placeholders stay.
+- What stays as it was on purpose: `errors.not_in_audience` and `user.screens.checkin.restrict.groupOnly`. velo's backend
+  answers the same code `not_in_audience` for a refused students' group and for a refused school audience, and does
+  it by design (a stranger must not learn which kind of restriction he met), so "group" is the one word that is true
+  for both; `restrict.groupOnly` is the line shown when no students' group names came with the practice (the school
+  case). The student-group screens that name no school (`masterGroupCreate`, `masterGroupDetail`, `shared.groups`,
+  `masterStudentProfile`) keep the plain word "group": their heading says what kind it is.
+- `texts/README.md`: "ui/: student groups"; README: 0.7.2.
+
+**Order of release.** Nothing in velo moves first. The tag `v0.7.2` on `main`, then the pin in velo's
+`.github/brand-skins.json` (`texts` is not part of the build: matrix and Visual do not change, no label), then the
+passport of the instance (the `texts` slot reads `ui/` at run time).
+
 ## 0.7.1 (prepared; the tag waits for the owner)
 
 FE-321 (https://linear.app/velo-space/issue/FE-321): "group" instead of "school" in Goodo. Owner decision of
