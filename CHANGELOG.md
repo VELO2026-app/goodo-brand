@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.7.4 (prepared; the tag waits for the owner)
+
+FE-344 (https://linear.app/velo-space/issue/FE-344) and the Check-in part of FE-332: **the fields on the page have no
+rim at rest.** `skin/` only; the contract stays `2.6` (the token below is in the registry of velo since long).
+
+- `skin/tokens/skin.tokens.json`: `velo.border.input.rest` is `transparent`. The text and multi-line fields, the
+  search of "Мої учні", the selects, the date and time fields and the comment of Check-in stop drawing a rim at
+  rest; the white plate tells them from the page, the 2px ring of `velo.border.input.ring` shows while they have
+  focus (tap, click, keyboard) and goes when they lose it, the error ring stays.
+- A field on a white card, modal or sheet keeps its rim: velo hands those fields `velo.border.input.on-card` under the
+  rest token's name, and this package does not set it.
+- Needs velo from the PR of FE-344 (the card, the modal, the sheet and the console card hand the rim down). Before
+  that, a pin of this tag would clear the rim of the fields on those surfaces too.
+- Not decided here (design question, DSGN): the white plate is 1.33-1.42:1 against the page; WCAG 1.4.11 asks 3:1
+  for what tells a field from its surroundings.
+
 ## 0.7.3 (prepared; the tag waits for the owner)
 
 FE-329 (https://linear.app/velo-space/issue/FE-329): the answers of the product manager to the five questions of PM-30
