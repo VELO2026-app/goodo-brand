@@ -129,7 +129,7 @@
   },
   "errors": {
     "style_not_confirmed": "This session style has not been confirmed in your profile yet",
-    "group_in_use": "This group is the only audience of one of your sessions. Change the session audience first, then delete the group.",
+    "group_in_use": "This student group is the only audience of one of your sessions. Change the session audience first, then delete the student group.",
     "zoom_entry_not_joinable": "This session cannot be joined right now",
     "blocked_by_master": "The master of this session has blocked you",
     "not_a_student": "This session is only available to the master's students",
@@ -216,6 +216,9 @@
       "validation": {
         "chooseSchool": "Choose a group",
         "chooseGroup": "Choose at least one student group"
+      },
+      "error": {
+        "loadGroups": "Failed to load the student groups"
       }
     },
     "editPractice": {
@@ -312,7 +315,7 @@
       "schoolUnavailable": "The group is unavailable — nobody but you and those already booked can see the session"
     },
     "masterStudentProfile": {
-      "blockMoveText": "The user will be moved to the \"Removed\" group. They will no longer be able to see or book your sessions and will stop receiving your notifications. You can unblock them at any time.",
+      "blockMoveText": "The user will be moved to the \"Removed\" list. They will no longer be able to see or book your sessions and will stop receiving your notifications. You can unblock them at any time.",
       "blockedBanner": "The user has been moved to \"Removed\". If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
       "unblockText": "{name} will return to the \"Students\" group and will be able to see and book your sessions again.",
       "practicesStat": "Sessions"
@@ -391,6 +394,34 @@
       "title": "Student groups",
       "tabs": {
         "groups": "Student groups"
+      },
+      "newAria": "New student group",
+      "toast": {
+        "loadFailed": "Failed to load the student groups"
+      }
+    },
+    "masterGroupCreate": {
+      "title": "New student group",
+      "submit": "Create the student group",
+      "validation": {
+        "enterName": "Enter the student group name"
+      },
+      "toast": {
+        "created": "The student group has been created",
+        "createFailed": "Failed to create the student group"
+      }
+    },
+    "groupJoin": {
+      "addedToast": "You have been added to the \"{name}\" student group",
+      "cannotJoin": "You will not be able to join this student group."
+    },
+    "masterGroupDetail": {
+      "toast": {
+        "renameFailed": "Failed to rename the student group",
+        "deleteFailed": "Failed to delete the student group"
+      },
+      "rename": {
+        "deleteConfirm": "Delete the student group \"{name}\"? Members will return to the \"Students\" group."
       }
     }
   },
@@ -433,6 +464,11 @@
       "title": "Session analytics",
       "before": "Before the session",
       "after": "After the session"
+    },
+    "components": {
+      "addFailed": "Failed to add to the student group",
+      "removeFailed": "Failed to remove from the student group",
+      "pickGroup": "Choose at least one student group"
     }
   },
   "admin": {

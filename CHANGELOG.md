@@ -1,5 +1,67 @@
 # Changelog
 
+## 0.7.3 (prepared; the tag waits for the owner)
+
+FE-329 (https://linear.app/velo-space/issue/FE-329): the answers of the product manager to the five questions of PM-30
+(3.12), and the rule they give for Goodo: **"group" with no qualifier is the school; everything about the students'
+groups says "of students"** (ru "учеников", uk "учнів", en "student"). The `texts` package only; `skin/` is the 0.7.0
+one (contract `2.6`) and `texts/comms/` is the 0.7.1 one.
+
+- The answers. 1: "Удалённые" is a list everywhere, the master's confirmation line included. 2: the form that creates a
+  students' group is told apart from the form that creates a school. 3: the load toast names the students' groups.
+  4 (the faint trace under the header of the profile) and 5 (no "back" button from the school; the tab bar is enough):
+  nothing changes, so no string and no key of this release belongs to them.
+- `texts/ui/{ru,uk,en}.json`: 18 strings per language, 54 in all (16 are new overlay strings, 2 re-word an overlay
+  string that already existed: `blockMoveText` and `group_in_use`). Key names and placeholders stay.
+  - Question 1: `masterScreens.masterStudentProfile.blockMoveText` says "переместится в список «Удалённые»" (uk "буде
+    переміщено до списку «Видалені»", en "moved to the "Removed" list"), as the two school lines of 0.7.2 do. The name in
+    quotes is spelled "Удалённые", the name velo's backend gives the list (`_GROUP_NAME_DELETED`); the base spelled it
+    without the "ё".
+  - Question 2, the students' group form (velo `MasterGroupCreateView`): `masterScreens.masterGroupCreate.title`
+    "Новая группа учеников" / "Нова група учнів" / "New student group", `.submit` "Создать группу учеников" /
+    "Створити групу учнів" / "Create the student group", and the rest of that form, so that no line of it says plain
+    "group": `.validation.enterName`, `.toast.created`, `.toast.createFailed`; and the button that opens it,
+    `masterScreens.masterGroups.newAria`. The school form stays "Новая группа" / "Создать группу"
+    (`masterSchoolCreate.*`, `masterSchools.create`, `masterSchools.createCta`).
+  - Question 3: `masterScreens.createPractice.error.loadGroups` "Не удалось загрузить группы учеников" / "Не вдалося
+    завантажити групи учнів" / "Failed to load the student groups", and the same message of the master's own list,
+    `masterScreens.masterGroups.toast.loadFailed` (the school's `school.loadFailed` stays "группы").
+  - The rule, applied to the lines the master and the student read as toasts, errors, validation and confirmations
+    about a students' group (they sit on no screen heading that says which kind of group it is):
+    `errors.group_in_use` (velo's backend raises it only when a students' group is the sole audience of a session; a
+    school's delete is never blocked, `schools/service.py`), `masterScreens.groupJoin.addedToast` and `.cannotJoin` (the
+    page of the invitation link of a students' group; the school's twin is `schoolJoin.*`),
+    `masterScreens.masterGroupDetail.toast.renameFailed`, `.toast.deleteFailed` and `.rename.deleteConfirm` (its first
+    half; see "not decided" below), `shared.components.addFailed`, `.removeFailed` and `.pickGroup` (the sheets "add to /
+    remove from a group" of the master's student profile; the twin of `createPractice.validation.chooseGroup` of 0.7.2).
+  `validate-texts` of velo (deploy-machine `86f8363a`): 0 problems, 3 warnings, the same three the 0.7.2 files give on
+  that velo: `user.screens.userProfile.menu.mySchools` is a dead key since velo FE-327 removed the profile row. It stays:
+  an instance on a velo build from before FE-327 still shows that row, and there this overlay string is what reads
+  "Мои группы". Remove it when no instance runs such a build.
+- Kept on purpose, with the reason (the lines the rule does not reach: short labels of the screens of the students'
+  groups, under the heading "Группы учеников" or beside the group's own name, where one more word would only make the pill,
+  the menu or the button longer): `masterScreens.masterGroups.empty.title`, `.moreGroups` (the "show more" pill under the
+  list of groups), `.search.aria`; `masterScreens.masterGroupDetail.inviteCta`, `.deleteCta`, `.fields.namePlaceholder`, `.menuAria`,
+  `.notFound`, `.rename.title`; `shared.groups.*` (the two sheets); `masterScreens.masterStudentProfile.addToGroup` and
+  `.removeFromGroup`. The lines that say "перемещён в «Удалённые»" with no noun (`blockedBanner`, `masterPublic.block.doneText`,
+  `schoolStudentProfile.toast.blockedHint`) name no kind of thing, so question 1 does not reach them.
+- Not decided, for the product manager (not changed): the system group "Ученики" is still called "группа «Ученики»"
+  (`masterStudentProfile.unblockText`, `shared.groups.autoMove`, the second half of `rename.deleteConfirm`), while
+  "Удалённые" is now a list; whether "Ученики" becomes "список" too, or stays a group of students, is her call.
+  `errors.not_in_audience` and `checkin.restrict.groupOnly` keep "группа" for the reasons of 0.7.2 (one backend code
+  covers a refused students' group and a refused school; a candidate that is true for both and has no noun: "Эта сессия
+  недоступна для вас"). `masterScreens.masterOnboarding.analytics.title` ("AI-аналитика о состоянии группы") is a slide of the
+  master's onboarding with no screen behind it, and the line under it speaks of "участников" as a whole, so it is not
+  clear which group is meant (the school, a students' group, or just the people of the master); the word to add depends
+  on the answer. `audience.noGroups` ends "Создайте группу на экране «Группы учеников»": the screen name carries the
+  kind.
+
+**Order of release.** Nothing in velo moves first. The tag `v0.7.3` on `main`, then the pin in velo's
+`.github/brand-skins.json` and `docs/delivery.md` (`texts` is not part of the build: matrix and Visual do not change, no
+label), then the passport of the instance (the `texts` slot reads `ui/` at run time). Nothing in velo's tests, snapshots or
+e2e reads these strings: `frontend/e2e/texts.spec.ts` brings its own overlay, Visual and the e2e builds take `skin/` only,
+and the CI of velo reads `texts/comms/` only.
+
 ## 0.7.2 (prepared; the tag waits for the owner)
 
 FE-322 (https://linear.app/velo-space/issue/FE-322): the two meanings of "group" in Goodo. Since 0.7.1 the school is
