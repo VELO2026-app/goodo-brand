@@ -57,10 +57,11 @@ group and a refused school, by design, so the word that fits both stays). The li
 Answers of the product manager of 3.12 (PM-30): in Goodo, "группа" / "група" / "group" with no qualifier is the school;
 whatever is about the students' groups of a master says "учеников" / "учнів" / "student". So the form that creates a
 students' group is "Новая группа учеников" (button "Создать группу учеников"), the school's form stays "Новая группа",
-"Удалённые" is "список «Удалённые»" in every line that names what it is, and the toasts, errors, validation and
-confirmations about a students' group carry the qualifier. When velo adds a key about a students' group, write it so; a
-short label under the heading "Группы учеников" may stay plain. The list of keys, what was kept and what waits for a
-decision is in the CHANGELOG, 0.7.3.
+"Удалённые" is "список «Удалённые»" in every line that names it, a line true for a school and for a students' group
+(one backend code) says no noun ("Эта сессия недоступна для вас"), and the messages, labels and sheets about a students'
+group carry the qualifier; the header of the screen of one group is the group's own name. When velo adds a key about a
+students' group, write it so; only a label under the header "Группы учеников" may stay plain. The list of keys, what
+was kept and what waits for a decision is in the CHANGELOG, 0.7.3.
 
 ## `comms/`: the message templates
 
