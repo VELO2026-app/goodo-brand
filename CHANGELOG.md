@@ -1,5 +1,79 @@
 # Changelog
 
+## 0.7.3 (prepared; the tag waits for the owner)
+
+FE-329 (https://linear.app/velo-space/issue/FE-329): the answers of the product manager to the five questions of PM-30
+(3.12), and the rule they give for Goodo: **"group" with no qualifier is the school; everything about the students'
+groups says "of students"** (ru "учеников", uk "учнів", en "student"). The `texts` package only; `skin/` is the 0.7.0
+one (contract `2.6`) and `texts/comms/` is the 0.7.1 one.
+
+- The answers. 1: "Удалённые" is a list everywhere, every line that names it. 2: the form that creates a students'
+  group is told apart from the form that creates a school. 3: the load toast names the students' groups.
+  4 (the faint trace under the header of the profile) and 5 (no "back" button from the school; the tab bar is enough):
+  nothing changes, so no string and no key of this release belongs to them.
+- `texts/ui/{ru,uk,en}.json`: 40 strings per language, 120 in all (33 are new overlay strings, 7 re-word an overlay
+  string that already existed). Key names and placeholders stay.
+  - Question 1, "список «Удалённые»" in all the lines that say where a blocked user went:
+    `masterScreens.masterStudentProfile.blockMoveText` (the confirmation, the last line that said "группа") and
+    `.blockedBanner`, `user.screens.masterPublic.block.doneText`, `user.screens.schoolStudentProfile.toast.blockedHint`
+    (they named the list with no noun; uk read "до «Видалені»", a wrong case). ru "переместится в список «Удалённые»",
+    uk "до списку «Видалені»", en "the "Removed" list". The name in quotes is spelled "Удалённые", the name velo's backend
+    gives the list (`_GROUP_NAME_DELETED`); the base spelled it without the "ё" (and "вёл", "перемещён" in
+    `blockedBanner`, now with it).
+  - Question 2, the students' group form (velo `MasterGroupCreateView`): `masterScreens.masterGroupCreate.title`
+    "Новая группа учеников" / "Нова група учнів" / "New student group", `.submit` "Создать группу учеников" /
+    "Створити групу учнів" / "Create student group", and the rest of that form, so that no line of it says plain
+    "group": `.validation.enterName`, `.toast.created`, `.toast.createFailed`; and the button that opens it,
+    `masterScreens.masterGroups.newAria`. The school form stays "Новая группа" / "Создать группу"
+    (`masterSchoolCreate.*`, `masterSchools.create`, `masterSchools.createCta`).
+  - Question 3: `masterScreens.createPractice.error.loadGroups` "Не удалось загрузить группы учеников" / "Не вдалося
+    завантажити групи учнів" / "Failed to load the student groups", and the same message of the master's own list,
+    `masterScreens.masterGroups.toast.loadFailed` (the school's `school.loadFailed` stays "группы").
+  - The rule, applied to the lines about a students' group that sit on no heading naming the kind. Messages (toasts,
+    errors, validation, confirmations): `errors.group_in_use` (velo's backend raises it only when a students' group is the
+    sole audience of a session; a school's delete is never blocked, `schools/service.py`; the second "group" of the
+    sentence is "it"), `masterScreens.groupJoin.addedToast` and `.cannotJoin` (the page of the invitation link of a
+    students' group; the school's twin is `schoolJoin.*`), `masterScreens.masterGroupDetail.toast.renameFailed`,
+    `.toast.deleteFailed`, `.notFound` and `.rename.deleteConfirm` (its first half; see "not decided" below),
+    `shared.components.addFailed`, `.removeFailed` and `.pickGroup`. The sheets "add to / remove from a group", which
+    `MasterStudentProfileView` opens (its header is "Профиль ученика", it names no group): `shared.groups.addTitle`, `.choose`, `.empty`,
+    `.removeToggle`, `.removeTitle`, `.removeCurrent`, `.removeSelected`, `.removeAll`, and the two buttons that open
+    them, `masterScreens.masterStudentProfile.addToGroup` and `.removeFromGroup`. The screen of one group
+    (`MasterGroupDetailView`): its header is now the group's own name, `masterScreens.masterGroupDetail.rename.title`
+    = `{name}` (it was `Группа "{name}"`, which read `Группа "Удалённые"` on the system list and plain "group" on every
+    students' group; the key is the header of that screen and nowhere else, the one name serves "Ученики", "Удалённые"
+    and the groups a master made), and its labels `.inviteCta`, `.deleteCta`, `.menuAria`, `.fields.namePlaceholder`.
+  - Said without the noun, so that one line is true for a school and for a students' group (velo's backend answers one
+    code, `not_in_audience`, for both, by design: a stranger must not learn which kind of restriction he met):
+    `errors.not_in_audience` "Эта сессия недоступна для вас" / "Ця сесія недоступна для вас" / "This session is not
+    available to you", and `user.screens.checkin.restrict.groupOnly` "Вы не в числе тех, кому открыта эта сессия" /
+    "Ви не серед тих, кому відкрита ця сесія" / "You are not among those this session is open to".
+  - `masterScreens.masterOnboarding.analytics.title` ("AI-аналитика о состоянии группы"): the line under the slide speaks
+    of the master's participants, so it is "…о состоянии учеников" / "…про стан учнів" / "…of the students' state".
+  - Style: `masterScreens.groupJoin.addedToast` quotes the name «{name}» in ru and uk, as `deleteConfirm` does.
+  `validate-texts` of velo (deploy-machine `86f8363a`): 0 problems, 3 warnings, one key in three languages:
+  `user.screens.userProfile.menu.mySchools` is a dead key since velo FE-327 removed the profile row (the same warning the
+  0.7.2 files give on that velo). It stays: an instance on a velo build from before FE-327 still shows that row, and
+  there this overlay string is what reads "Мои группы". Remove it when no instance runs such a build.
+- Kept on purpose: the list of the students' groups (`MasterGroupsView`), where the header "Группы учеников" names the kind:
+  `masterScreens.masterGroups.empty.title` ("Групп пока нет"; the line under it says "группу учеников"), `.moreGroups`
+  (the "show more" pill under the list) and `.search.aria`.
+- Not decided, for the product manager (not changed): the system group "Ученики" is still called "группа «Ученики»"
+  (`masterStudentProfile.unblockText`, `shared.groups.autoMove`, the second half of `masterGroupDetail.rename.deleteConfirm`),
+  while "Удалённые" is now a list; whether "Ученики" becomes "список" too, or stays a group of students, is her call.
+  `audience.noGroups` ends "Создайте группу на экране «Группы учеников»": the screen name carries the kind.
+- Known, not a text matter: the names of the two system groups ("Ученики", "Удалённые") come from velo's backend in
+  Russian whatever the language of the interface, so in uk and en the quoted names of the lines above are the
+  translated ones while the list shows the Russian ones (as the base lines already did). In ru, the header of the
+  new form and of the list "Группы учеников" is clipped with "…" when the window is 345 px wide or less (`VHeader` keeps
+  the title on one line).
+
+**Order of release.** Nothing in velo moves first. The tag `v0.7.3` on `main`, then the pin in velo's
+`.github/brand-skins.json` and `docs/delivery.md` (`texts` is not part of the build: matrix and Visual do not change, no
+label), then the passport of the instance (the `texts` slot reads `ui/` at run time). Nothing in velo's tests, snapshots or
+e2e reads these strings: `frontend/e2e/texts.spec.ts` brings its own overlay, Visual and the e2e builds take `skin/` only,
+and the CI of velo reads `texts/comms/` only.
+
 ## 0.7.2 (prepared; the tag waits for the owner)
 
 FE-322 (https://linear.app/velo-space/issue/FE-322): the two meanings of "group" in Goodo. Since 0.7.1 the school is

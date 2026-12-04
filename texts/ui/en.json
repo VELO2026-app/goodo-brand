@@ -129,11 +129,11 @@
   },
   "errors": {
     "style_not_confirmed": "This session style has not been confirmed in your profile yet",
-    "group_in_use": "This group is the only audience of one of your sessions. Change the session audience first, then delete the group.",
+    "group_in_use": "This student group is the only audience of one of your sessions. Change the session audience first, then delete it.",
     "zoom_entry_not_joinable": "This session cannot be joined right now",
     "blocked_by_master": "The master of this session has blocked you",
     "not_a_student": "This session is only available to the master's students",
-    "not_in_audience": "This session is not available for your group",
+    "not_in_audience": "This session is not available to you",
     "practice_completed": "This session has already completed — the booking cannot be cancelled",
     "practice_not_found": "Session not found",
     "no_active_booking": "You have no confirmed booking for this session",
@@ -216,6 +216,9 @@
       "validation": {
         "chooseSchool": "Choose a group",
         "chooseGroup": "Choose at least one student group"
+      },
+      "error": {
+        "loadGroups": "Failed to load the student groups"
       }
     },
     "editPractice": {
@@ -275,7 +278,8 @@
         "text": "A personal space with your profile, method description, schedule and session bookings"
       },
       "analytics": {
-        "text": "The emotional landscape of the participants before and after the session"
+        "text": "The emotional landscape of the participants before and after the session",
+        "title": "AI analytics of the students' state"
       }
     },
     "masterPracticeDetail": {
@@ -312,10 +316,12 @@
       "schoolUnavailable": "The group is unavailable — nobody but you and those already booked can see the session"
     },
     "masterStudentProfile": {
-      "blockMoveText": "The user will be moved to the \"Removed\" group. They will no longer be able to see or book your sessions and will stop receiving your notifications. You can unblock them at any time.",
-      "blockedBanner": "The user has been moved to \"Removed\". If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
+      "blockMoveText": "The user will be moved to the \"Removed\" list. They will no longer be able to see or book your sessions and will stop receiving your notifications. You can unblock them at any time.",
+      "blockedBanner": "The user has been moved to the \"Removed\" list. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
       "unblockText": "{name} will return to the \"Students\" group and will be able to see and book your sessions again.",
-      "practicesStat": "Sessions"
+      "practicesStat": "Sessions",
+      "addToGroup": "Add to a student group",
+      "removeFromGroup": "Remove from the student group"
     },
     "masterStudents": {
       "empty": {
@@ -391,6 +397,42 @@
       "title": "Student groups",
       "tabs": {
         "groups": "Student groups"
+      },
+      "newAria": "New student group",
+      "toast": {
+        "loadFailed": "Failed to load the student groups"
+      }
+    },
+    "masterGroupCreate": {
+      "title": "New student group",
+      "submit": "Create student group",
+      "validation": {
+        "enterName": "Enter the student group name"
+      },
+      "toast": {
+        "created": "The student group has been created",
+        "createFailed": "Failed to create the student group"
+      }
+    },
+    "groupJoin": {
+      "addedToast": "You have been added to the \"{name}\" student group",
+      "cannotJoin": "You will not be able to join this student group."
+    },
+    "masterGroupDetail": {
+      "toast": {
+        "renameFailed": "Failed to rename the student group",
+        "deleteFailed": "Failed to delete the student group"
+      },
+      "rename": {
+        "deleteConfirm": "Delete the student group \"{name}\"? Members will return to the \"Students\" group.",
+        "title": "{name}"
+      },
+      "notFound": "Student group not found",
+      "inviteCta": "Invite to the student group",
+      "deleteCta": "Delete the student group",
+      "menuAria": "Student group menu",
+      "fields": {
+        "namePlaceholder": "Student group name"
       }
     }
   },
@@ -433,6 +475,21 @@
       "title": "Session analytics",
       "before": "Before the session",
       "after": "After the session"
+    },
+    "components": {
+      "addFailed": "Failed to add to the student group",
+      "removeFailed": "Failed to remove from the student group",
+      "pickGroup": "Choose at least one student group"
+    },
+    "groups": {
+      "addTitle": "Add to a student group",
+      "choose": "Choose a student group",
+      "empty": "No student groups yet",
+      "removeToggle": "Remove from the current student group",
+      "removeTitle": "Remove from a student group",
+      "removeCurrent": "Remove from the current student group",
+      "removeSelected": "Remove from the selected student groups",
+      "removeAll": "Remove from all student groups"
     }
   },
   "admin": {
@@ -487,7 +544,7 @@
         "restrict": {
           "blockedByMaster": "The master has restricted your access to this session",
           "studentsOnly": "This session is only available to the master's students",
-          "groupOnly": "You are not in the group this session is open to"
+          "groupOnly": "You are not among those this session is open to"
         },
         "windowClosedHint": "Check-in is closed — the session has already started",
         "start": "Start the session",
@@ -573,7 +630,7 @@
       "masterPublic": {
         "block": {
           "warning": "The master will be moved to the “Removed” list. They will no longer be able to create sessions on behalf of the group or see its analytics, and their upcoming group sessions will become hidden. You can unblock them at any time.",
-          "doneText": "The master has been moved to “Removed”. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support."
+          "doneText": "The master has been moved to the “Removed” list. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support."
         },
         "sections": {
           "upcoming": "Upcoming sessions",
@@ -635,7 +692,7 @@
       },
       "schoolStudentProfile": {
         "toast": {
-          "blockedHint": "The student has been moved to “Removed”. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
+          "blockedHint": "The student has been moved to the “Removed” list. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
           "alreadyLeftSchool": "The student is no longer in the group"
         },
         "blockText": "The student will be moved to the “Removed” list. They will no longer be able to see the group's sessions. You can unblock them at any time.",

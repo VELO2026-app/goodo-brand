@@ -52,6 +52,17 @@ check-in, and the two block warnings that say "в список «Удалённ�
 `errors.not_in_audience` and `user.screens.checkin.restrict.groupOnly` (one backend code covers a refused students'
 group and a refused school, by design, so the word that fits both stays). The list of keys is in the CHANGELOG, 0.7.2.
 
+### `ui/`: the rule "of students" (FE-329)
+
+Answers of the product manager of 3.12 (PM-30): in Goodo, "группа" / "група" / "group" with no qualifier is the school;
+whatever is about the students' groups of a master says "учеников" / "учнів" / "student". So the form that creates a
+students' group is "Новая группа учеников" (button "Создать группу учеников"), the school's form stays "Новая группа",
+"Удалённые" is "список «Удалённые»" in every line that names it, a line true for a school and for a students' group
+(one backend code) says no noun ("Эта сессия недоступна для вас"), and the messages, labels and sheets about a students'
+group carry the qualifier; the header of the screen of one group is the group's own name. When velo adds a key about a
+students' group, write it so; only a label under the header "Группы учеников" may stay plain. The list of keys, what
+was kept and what waits for a decision is in the CHANGELOG, 0.7.3.
+
 ## `comms/`: the message templates
 
 The form is the one the profile's `templates/<lang>.yaml` had: `{type: {channel: {field: str}}}`. Since comms 4.4
