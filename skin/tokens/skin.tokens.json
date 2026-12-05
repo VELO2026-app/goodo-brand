@@ -78,6 +78,11 @@
       "$value": "{velo.primary}",
       "light": {
         "$value": "rgba(18, 0, 84, 0.15)"
+      },
+      "input": {
+        "rest": {
+          "$value": "transparent"
+        }
       }
     },
     "nav": {
