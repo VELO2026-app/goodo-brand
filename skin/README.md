@@ -7,8 +7,9 @@ diff». Converted from the velo skin of generation 1 by
 `frontend/scripts/skin-to-dtcg.mjs` (velo FE-131).
 
 ```
-primer-package.yaml          schema: 1, contract: "2.6" (velo token generation 2; 2.2 = supportMark, 2.3 = mood icons,
-                             2.4 = weight tokens, 2.5 = velo.fw.label and velo.lh.tight, 2.6 = brand record `layouts`)
+primer-package.yaml          schema: 1, contract: "2.7" (velo token generation 2; 2.2 = supportMark, 2.3 = mood icons,
+                             2.4 = weight tokens, 2.5 = velo.fw.label and velo.lh.tight, 2.6 = brand record `layouts`,
+                             2.7 = velo.tg.bg.keyboard)
 tokens/brand.tokens.json     $extensions["velo-skin"]: displayName, shortName,
                              themeColor, backgroundColor, fonts?, supportMark?, layouts?
 tokens/skin.tokens.json      W3C DTCG overrides at the paths of velo's
@@ -32,6 +33,7 @@ out of it. The set is whole or absent: velo refuses four icons of five.
 |---|---|---|
 | ink | `#120054` | text, primary, outlines, tab-bar disc, Telegram header |
 | mint | `#8EE2C6` | screen base (`velo.bg.start`, `velo.tg.bg`), manifest background |
+| keyboard edge | `#BFCFE7` | Telegram's surface behind the open keyboard (`velo.tg.bg.keyboard`) |
 | lavender | `#B1A5FF` | illustrations, analytics "not great" |
 | done | `#A1E0C7` on `#005409` | paid / done badge |
 | green | `#00AE69` | check mark, analytics "good" |
@@ -39,6 +41,11 @@ out of it. The set is whole or absent: velo refuses four icons of five.
 Background: `assets/bg/background.png` is the mint to lavender gradient with a 50 %
 white veil (pastel), as in the Goodo App Calendar screen. Content rail
 `velo.rail.pad.x` is 33 px (the Goodo App's 336 px content width).
+
+Under the keyboard (velo FE-346): the rounded top corners of the iOS keyboard show Telegram's own surface, which
+takes ONE colour. `#BFCFE7` is the midpoint of what the background draws at the two ends of the keyboard's top edge
+(left `#C3DFE5`, right `#BCBEE9`, the same on iPhone widths 375-440). Neither corner matches exactly, because the
+two ends of the gradient differ from each other. A new background asset needs this value measured again.
 
 ## Type roles
 

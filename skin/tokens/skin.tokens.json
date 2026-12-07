@@ -6,8 +6,8 @@
       },
       "bg": {
         "$value": "#8EE2C6",
-        "kbd": {
-          "$value": "#425C65"
+        "keyboard": {
+          "$value": "#BFCFE7"
         }
       }
     },

@@ -54,6 +54,10 @@ it, the form of a students' group is "Новая группа учеников" 
 stays "Новая группа"), and the rule for Goodo: "group" with no qualifier is the school, everything about the students'
 groups says "of students". `skin/` is the 0.7.0 one (contract `2.6`), `texts/comms/` the 0.7.1 one. It asks nothing of velo.
 
+Version 0.8.0 sets `velo.tg.bg.keyboard` (contract 2.7: the colour behind the open keyboard, velo FE-346) and drops
+`velo.tg.bg.kbd`, which velo no longer reads. It needs velo with contract 2.7: an older velo refuses the new token as
+unknown. `texts/` is the 0.7.3 one.
+
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
 velo `tz-whitelabel.md` §3 / §3.2, engine `frontend/scripts/lib/skin-package.mjs`.
