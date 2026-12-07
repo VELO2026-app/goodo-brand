@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.8.0 (prepared; the tag waits for the owner)
+
+FE-346 (https://linear.app/velo-space/issue/FE-346): **no mint corners around the keyboard.** `skin/` only; the
+contract is `2.7`.
+
+- `skin/tokens/skin.tokens.json`: `velo.tg.bg.keyboard` is `#BFCFE7`, the colour Telegram paints behind the open
+  keyboard. Before, that surface kept `velo.tg.bg` (mint `#8EE2C6`, the top of the background) while the keyboard
+  stands where the background is blue to lavender. At rest the surface stays `velo.tg.bg`; the header is untouched.
+- `velo.tg.bg.kbd` is gone: it was the colour under a dimmed search velo no longer has, and nothing reads it.
+- One colour for two corners: the background's own ends at the keyboard's edge differ, so each corner keeps a
+  faint difference (CIEDE2000 about 10, from 17 left and 30 right).
+- Needs velo from the PR of FE-346 (contract `2.7`). An older velo refuses the package, so the instance's passport
+  takes this tag after velo is rolled out.
+
 ## 0.7.4 (prepared; the tag waits for the owner)
 
 FE-344 (https://linear.app/velo-space/issue/FE-344) and the Check-in part of FE-332: **the fields on the page have no
