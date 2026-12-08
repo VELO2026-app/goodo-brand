@@ -61,7 +61,8 @@ its own ramp; this package sets what makes them Goodo:
 | `velo.fw.body` | `500` | body and caption: Medium 500. velo's core keeps 400. | 2.8 |
 | `velo.lh.tight` | `1.111` | the line height of headings and of every role. velo's core keeps 1.3. | 2.5 |
 | `velo.lh.control` | `1.111` | the line height of velo's buttons and badges. Unset in the core. | 2.8 |
-| `velo.fs.dashboard.action` | `{velo.fs.15}` | the Zoom and Check-in labels of the two dashboards: the Button role, 15. velo's core keeps 14. | 2.8 |
+| `velo.badge.padding.y` | `5.7px` | the badge's top and bottom padding: with the 111.1 % line a one-line badge stays about 27 px high. velo's core keeps 4 px. | 2.8 |
+| `velo.dashboard.action.fs` | `{velo.fs.15}` | the Zoom and Check-in labels of the two dashboards: the Button role, 15. velo's core keeps 14. | 2.8 |
 
 Card title 17 px and Button 15 px are steps of velo's size ramp since contract 2.8 (before, velo took
 18 and 14). The header title keeps its own line height 1.3 in velo: at 1.111 it cut the tails of g and y.

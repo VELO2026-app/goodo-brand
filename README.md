@@ -69,8 +69,8 @@ euro. It is for an instance with `CURRENCY=uah` (velo BE-295). `skin/` is the 0.
 
 Version 0.10.0 changes `skin/` only (contract 2.8, velo FE-376): the text roles take the values of DSGN-48 (headings,
 buttons, badges and labels Bold 700, body and caption Medium 500, buttons and badges at line height 111.1 %, the
-dashboard action label 15). It needs velo with contract 2.8: an older velo refuses the new tokens as unknown. `texts/`
-is the 0.9.1 one, `seeds/` the 0.9.0 one.
+badge keeps its height by its own padding, the dashboard action label 15). It needs velo with contract 2.8: an older
+velo refuses the new tokens as unknown. `texts/` is the 0.9.1 one, `seeds/` the 0.9.0 one.
 
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:

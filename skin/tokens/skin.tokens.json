@@ -276,10 +276,17 @@
         "$value": "1.111"
       }
     },
-    "fs": {
-      "dashboard": {
-        "action": {
+    "dashboard": {
+      "action": {
+        "fs": {
           "$value": "{velo.fs.15}"
+        }
+      }
+    },
+    "badge": {
+      "padding": {
+        "y": {
+          "$value": "5.7px"
         }
       }
     }

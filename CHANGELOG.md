@@ -8,8 +8,10 @@ the contract is `2.8`. `texts/comms/` is the 0.9.1 one, `texts/ui/` the 0.7.3 on
 - `skin/tokens/skin.tokens.json`: headings, titles and buttons are Bold 700 (`velo.fw.heading` was 600), badges and
   labels too (`velo.fw.label` 600 -> 700), body and caption are Medium 500 (new `velo.fw.body`).
 - New `velo.lh.control` = 1.111: velo's buttons and badges take the line height of the roles. A button keeps its
-  height; a badge gets lower.
-- New `velo.fs.dashboard.action` = `{velo.fs.15}`: the Zoom and Check-in labels of the two dashboards are 15.
+  height.
+- New `velo.badge.padding.y` = 5.7px: with that shorter line a badge keeps its height, about 27 px (owner, 8.12). A
+  badge that was 29 px is 27 px now; a badge whose text wraps to two lines is 42.5 px instead of 50.
+- New `velo.dashboard.action.fs` = `{velo.fs.15}`: the Zoom and Check-in labels of the two dashboards are 15.
 - Needs velo from the PR of FE-376 (contract `2.8`). An older velo refuses the package, so the instance's passport
   takes this tag after velo is rolled out.
 
