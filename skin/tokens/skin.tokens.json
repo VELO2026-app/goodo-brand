@@ -258,13 +258,36 @@
       }
     },
     "fw": {
+      "heading": {
+        "$value": "{velo.fw.bold}"
+      },
       "label": {
-        "$value": "600"
+        "$value": "700"
+      },
+      "body": {
+        "$value": "500"
       }
     },
     "lh": {
       "tight": {
         "$value": "1.111"
+      },
+      "control": {
+        "$value": "1.111"
+      }
+    },
+    "dashboard": {
+      "action": {
+        "fs": {
+          "$value": "{velo.fs.15}"
+        }
+      }
+    },
+    "badge": {
+      "padding": {
+        "y": {
+          "$value": "5.7px"
+        }
       }
     }
   },
