@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.0 (prepared; the tag waits for the owner)
+
+FE-372 (https://linear.app/velo-space/issue/FE-372), the brand's half of BE-232: **the demo data of Goodo moves
+into this repository.** `skin/` is the 0.8.0 one (contract `2.7`), `texts/` the 0.7.3 one.
+
+- New package `seeds/` (`primer-package.yaml`: schema 1, contract "1.0"; `README.md`).
+- `seeds/demo.json` is velo `backend/scripts/seed_profiles/goodo-demo.json`, byte for byte (velo deploy-machine
+  25260a76). Its `_notes` still name the old profile `goodo-demo`; the profile is `demo` here.
+- Needs a velo with the slot `seeds` (BE-232). The passport takes `seeds` from this tag; `skin` and `texts` may stay
+  where they are.
+
 ## 0.8.0 (prepared; the tag waits for the owner)
 
 FE-346 (https://linear.app/velo-space/issue/FE-346): **no mint corners around the keyboard.** `skin/` only; the
