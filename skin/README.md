@@ -7,9 +7,9 @@ diff». Converted from the velo skin of generation 1 by
 `frontend/scripts/skin-to-dtcg.mjs` (velo FE-131).
 
 ```
-primer-package.yaml          schema: 1, contract: "2.7" (velo token generation 2; 2.2 = supportMark, 2.3 = mood icons,
+primer-package.yaml          schema: 1, contract: "2.8" (velo token generation 2; 2.2 = supportMark, 2.3 = mood icons,
                              2.4 = weight tokens, 2.5 = velo.fw.label and velo.lh.tight, 2.6 = brand record `layouts`,
-                             2.7 = velo.tg.bg.keyboard)
+                             2.7 = velo.tg.bg.keyboard, 2.8 = the text role tokens of velo FE-376)
 tokens/brand.tokens.json     $extensions["velo-skin"]: displayName, shortName,
                              themeColor, backgroundColor, fonts?, supportMark?, layouts?
 tokens/skin.tokens.json      W3C DTCG overrides at the paths of velo's
@@ -50,18 +50,21 @@ two ends of the gradient differ from each other. A new background asset needs th
 ## Type roles
 
 The Figma frame «Typography · Goodo · DSGN-32» names ten text roles (title, heading, card title,
-button submit, button, action small, badge, label, body, caption). velo draws them with the classes
-`.velo-type-*`; this package sets the two values that make them Goodo (contract 2.5, velo FE-298):
+button submit, button, action small, badge, label, body, caption); their values are fixed in DSGN-48
+(all at 111.1 %; owner, 8.12). velo draws them with the classes `.velo-type-*` and takes the sizes from
+its own ramp; this package sets what makes them Goodo:
 
-| token | value | what it does |
-|---|---|---|
-| `velo.fw.label` | `600` | the weight of badges and labels: SemiBold. velo's core keeps 400. |
-| `velo.lh.tight` | `1.111` | the line height of headings and of every role: 111.1 % of the size. velo's core keeps 1.3. |
+| token | value | what it does | contract |
+|---|---|---|---|
+| `velo.fw.heading` | `{velo.fw.bold}` | headings, titles and buttons: Bold 700. velo's core keeps 600. | 2.4 |
+| `velo.fw.label` | `700` | badges and labels: Bold 700. velo's core keeps 400. | 2.5 |
+| `velo.fw.body` | `500` | body and caption: Medium 500. velo's core keeps 400. | 2.8 |
+| `velo.lh.tight` | `1.111` | the line height of headings and of every role. velo's core keeps 1.3. | 2.5 |
+| `velo.lh.control` | `1.111` | the line height of velo's buttons and badges. Unset in the core. | 2.8 |
+| `velo.fs.dashboard.action` | `{velo.fs.15}` | the Zoom and Check-in labels of the two dashboards: the Button role, 15. velo's core keeps 14. | 2.8 |
 
-The «Bold» of the frame is SemiBold 600 here (owner, 30.11): `velo.fw.heading` is already 600 for the
-core and Goodo, so the headings, titles and buttons need no token. Body and caption are drawn Medium in
-the design; velo has no 500 weight, so they stay regular. Card title 17 px and button 15 px take the
-nearest steps of velo's size ramp (18 and 14).
+Card title 17 px and Button 15 px are steps of velo's size ramp since contract 2.8 (before, velo took
+18 and 14). The header title keeps its own line height 1.3 in velo: at 1.111 it cut the tails of g and y.
 
 ## Layouts
 
