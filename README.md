@@ -63,6 +63,10 @@ unknown. `texts/` is the 0.7.3 one.
 Version 0.9.0 adds `seeds/`: the demo data of Goodo (velo FE-372, BE-232). `skin/` is the 0.8.0 one (contract `2.7`),
 `texts/` the 0.7.3 one. The sets are read by a velo with the slot `seeds`.
 
+Version 0.9.1 changes `texts/comms/` only (velo FE-359): the message templates write money in hryvnia ("₴") instead of
+euro. It is for an instance with `CURRENCY=uah` (velo BE-295). `skin/` is the 0.8.0 one (contract `2.7`), `seeds/` the
+0.9.0 one.
+
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
 velo `tz-whitelabel.md` §3 / §3.2, engine `frontend/scripts/lib/skin-package.mjs`.

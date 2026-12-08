@@ -34,11 +34,11 @@ booking.confirmed:
     body: "Ви записані на сесію «{practice_title}». Початок: {scheduled_at}. Майстер: {master_name}."
   telegram:
     title: "Бронювання підтверджено"
-    body: "✅ Ваше бронювання на <b>{practice_title}</b> підтверджено.\n\n📅 {scheduled_at}\n👤 Майстер: {master_name}\n💰 Сплачено: €{paid_amount}"
+    body: "✅ Ваше бронювання на <b>{practice_title}</b> підтверджено.\n\n📅 {scheduled_at}\n👤 Майстер: {master_name}\n💰 Сплачено: {paid_amount} ₴"
     button_text: "Відкрити сесію"
   email:
     subject: "Бронювання підтверджено"
-    body: "Ваше бронювання на «{practice_title}» підтверджено.\n\nПочаток: {scheduled_at}\nМайстер: {master_name}\nСплачено: €{paid_amount}\n\nПодробиці — у застосунку Goodo."
+    body: "Ваше бронювання на «{practice_title}» підтверджено.\n\nПочаток: {scheduled_at}\nМайстер: {master_name}\nСплачено: {paid_amount} ₴\n\nПодробиці — у застосунку Goodo."
 
 # variables: practice_title, scheduled_at
 booking.cancelled_by_user:
@@ -204,40 +204,40 @@ master.suspended:
 wallet.topup_confirmed:
   in_app:
     title: "Баланс поповнено"
-    body: "Ваш баланс поповнено на €{amount}."
+    body: "Ваш баланс поповнено на {amount} ₴."
   telegram:
     title: "Поповнення підтверджено"
-    body: "💰 Ваш баланс поповнено на <b>€{amount}</b>.\n\nПоточний баланс: €{balance}"
+    body: "💰 Ваш баланс поповнено на <b>{amount} ₴</b>.\n\nПоточний баланс: {balance} ₴"
     button_text: "Відкрити гаманець"
   email:
     subject: "Поповнення підтверджено"
-    body: "Ваш баланс поповнено на €{amount}.\n\nПоточний баланс: €{balance}\n\nПодробиці — у застосунку Goodo."
+    body: "Ваш баланс поповнено на {amount} ₴.\n\nПоточний баланс: {balance} ₴\n\nПодробиці — у застосунку Goodo."
 
 # variables: amount
 wallet.withdrawal_approved:
   in_app:
     title: "Виведення коштів схвалено"
-    body: "Ваш запит на виведення коштів схвалено: €{amount}."
+    body: "Ваш запит на виведення коштів схвалено: {amount} ₴."
   telegram:
     title: "Виведення коштів схвалено"
-    body: "💸 Ваше виведення <b>€{amount}</b> схвалено та обробляється."
+    body: "💸 Ваше виведення <b>{amount} ₴</b> схвалено та обробляється."
     button_text: "Відкрити гаманець"
   email:
     subject: "Виведення коштів схвалено"
-    body: "Ваше виведення €{amount} схвалено та обробляється.\n\nПодробиці — у застосунку Goodo."
+    body: "Ваше виведення {amount} ₴ схвалено та обробляється.\n\nПодробиці — у застосунку Goodo."
 
 # variables: amount, reason
 wallet.withdrawal_rejected:
   in_app:
     title: "Виведення коштів відхилено"
-    body: "Ваш запит на виведення €{amount} не було схвалено. Причина: {reason}"
+    body: "Ваш запит на виведення {amount} ₴ не було схвалено. Причина: {reason}"
   telegram:
     title: "Виведення коштів відхилено"
-    body: "Ваш запит на виведення €{amount} не було схвалено.\n\nПричина: {reason}"
+    body: "Ваш запит на виведення {amount} ₴ не було схвалено.\n\nПричина: {reason}"
     button_text: "Відкрити гаманець"
   email:
     subject: "Виведення коштів відхилено"
-    body: "Ваш запит на виведення €{amount} не було схвалено.\n\nПричина: {reason}\n\nПодробиці — у застосунку Goodo."
+    body: "Ваш запит на виведення {amount} ₴ не було схвалено.\n\nПричина: {reason}\n\nПодробиці — у застосунку Goodo."
 
 # -- Reminders, support, prompts --
 
