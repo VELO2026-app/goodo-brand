@@ -7,10 +7,11 @@ values; which version an instance shows is in its passport.
 ```
 skin/     the look -- slot packages.skin of velo (apply: build)
 texts/    the message templates, comms/{ru,en,uk}.yaml -- slot texts of velo (FE-280)
+seeds/    demo data, the set demo -- slot seeds of velo (BE-232)
 ```
 
 Each subdirectory carries its own `primer-package.yaml`; ONE tag `vX.Y.Z`
-versions them together, and both slots of an instance take this repository
+versions them together, and every slot of an instance takes this repository
 by that tag through `subpath` in the passport (the form of the machine's
 reference `primer-blank-brand`; `subpath` is required -- the repository root
 is not a package):
@@ -19,6 +20,7 @@ is not a package):
 packages:
   skin:  { repo: git@github.com:VELO2026-app/goodo-brand.git, version: 0.4.0, subpath: skin }
   texts: { repo: git@github.com:VELO2026-app/goodo-brand.git, version: 0.5.0, subpath: texts }  # 0.5.0 and later
+  seeds: { repo: git@github.com:VELO2026-app/goodo-brand.git, version: 0.9.0, subpath: seeds }  # 0.9.0 and later
 ```
 
 The repository is private: the machine reads it with its deploy key.
@@ -57,6 +59,9 @@ groups says "of students". `skin/` is the 0.7.0 one (contract `2.6`), `texts/com
 Version 0.8.0 sets `velo.tg.bg.keyboard` (contract 2.7: the colour behind the open keyboard, velo FE-346) and drops
 `velo.tg.bg.kbd`, which velo no longer reads. It needs velo with contract 2.7: an older velo refuses the new token as
 unknown. `texts/` is the 0.7.3 one.
+
+Version 0.9.0 adds `seeds/`: the demo data of Goodo (velo FE-372, BE-232). `skin/` is the 0.8.0 one (contract `2.7`),
+`texts/` the 0.7.3 one. The sets are read by a velo with the slot `seeds`.
 
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
