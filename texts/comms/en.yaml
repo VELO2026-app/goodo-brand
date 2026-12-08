@@ -34,11 +34,11 @@ booking.confirmed:
     body: "You are booked for “{practice_title}”. Starts: {scheduled_at}. Master: {master_name}."
   telegram:
     title: "Booking confirmed"
-    body: "✅ Your booking for <b>{practice_title}</b> is confirmed.\n\n📅 {scheduled_at}\n👤 Master: {master_name}\n💰 Paid: €{paid_amount}"
+    body: "✅ Your booking for <b>{practice_title}</b> is confirmed.\n\n📅 {scheduled_at}\n👤 Master: {master_name}\n💰 Paid: ₴{paid_amount}"
     button_text: "Open session"
   email:
     subject: "Booking confirmed"
-    body: "Your booking for “{practice_title}” is confirmed.\n\nStarts: {scheduled_at}\nMaster: {master_name}\nPaid: €{paid_amount}\n\nDetails are in the Goodo app."
+    body: "Your booking for “{practice_title}” is confirmed.\n\nStarts: {scheduled_at}\nMaster: {master_name}\nPaid: ₴{paid_amount}\n\nDetails are in the Goodo app."
 
 # variables: practice_title, scheduled_at
 booking.cancelled_by_user:
@@ -204,40 +204,40 @@ master.suspended:
 wallet.topup_confirmed:
   in_app:
     title: "Balance topped up"
-    body: "Your balance has been topped up by €{amount}."
+    body: "Your balance has been topped up by ₴{amount}."
   telegram:
     title: "Top-up confirmed"
-    body: "💰 Your balance has been topped up by <b>€{amount}</b>.\n\nCurrent balance: €{balance}"
+    body: "💰 Your balance has been topped up by <b>₴{amount}</b>.\n\nCurrent balance: ₴{balance}"
     button_text: "Open wallet"
   email:
     subject: "Top-up confirmed"
-    body: "Your balance has been topped up by €{amount}.\n\nCurrent balance: €{balance}\n\nDetails are in the Goodo app."
+    body: "Your balance has been topped up by ₴{amount}.\n\nCurrent balance: ₴{balance}\n\nDetails are in the Goodo app."
 
 # variables: amount
 wallet.withdrawal_approved:
   in_app:
     title: "Withdrawal approved"
-    body: "Your withdrawal request has been approved: €{amount}."
+    body: "Your withdrawal request has been approved: ₴{amount}."
   telegram:
     title: "Withdrawal approved"
-    body: "💸 Your withdrawal of <b>€{amount}</b> has been approved and is being processed."
+    body: "💸 Your withdrawal of <b>₴{amount}</b> has been approved and is being processed."
     button_text: "Open wallet"
   email:
     subject: "Withdrawal approved"
-    body: "Your withdrawal of €{amount} has been approved and is being processed.\n\nDetails are in the Goodo app."
+    body: "Your withdrawal of ₴{amount} has been approved and is being processed.\n\nDetails are in the Goodo app."
 
 # variables: amount, reason
 wallet.withdrawal_rejected:
   in_app:
     title: "Withdrawal rejected"
-    body: "Your withdrawal request for €{amount} was not approved. Reason: {reason}"
+    body: "Your withdrawal request for ₴{amount} was not approved. Reason: {reason}"
   telegram:
     title: "Withdrawal rejected"
-    body: "Your withdrawal request for €{amount} was not approved.\n\nReason: {reason}"
+    body: "Your withdrawal request for ₴{amount} was not approved.\n\nReason: {reason}"
     button_text: "Open wallet"
   email:
     subject: "Withdrawal rejected"
-    body: "Your withdrawal request for €{amount} was not approved.\n\nReason: {reason}\n\nDetails are in the Goodo app."
+    body: "Your withdrawal request for ₴{amount} was not approved.\n\nReason: {reason}\n\nDetails are in the Goodo app."
 
 # -- Reminders, support, prompts --
 

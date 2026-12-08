@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.1 (prepared; the tag waits for the owner)
+
+FE-359 (https://linear.app/velo-space/issue/FE-359): **the message templates write money in hryvnia.** `texts/comms/`
+only; `skin/` is the 0.8.0 one (contract `2.7`), `texts/ui/` the 0.7.3 one, `seeds/` the 0.9.0 one.
+
+- `texts/comms/{en,ru,uk}.yaml`: "€" becomes "₴" in 11 strings per language (booking confirmation, top-up, withdrawal
+  approved and rejected). The sign stands where the app puts it: "₴{amount}" in en, "{amount} ₴" in ru and uk. No
+  other word, key or placeholder changes.
+- For an instance whose passport says `CURRENCY=uah` (velo BE-295). On an euro instance these templates would name
+  the wrong currency: it keeps `texts` of an older tag.
+
 ## 0.9.0 (prepared; the tag waits for the owner)
 
 FE-372 (https://linear.app/velo-space/issue/FE-372), the brand's half of BE-232: **the demo data of Goodo moves
