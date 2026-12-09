@@ -1,16 +1,19 @@
 # Goodo texts
 
 The Goodo wording for VELO instances: the `texts` slot package (velo `tz-i18n.md` section 7.4;
-data only, no code). Two parts, one package, because an instance has ONE `texts` package:
+data only, no code). Three parts, one package, because an instance has ONE `texts` package:
 
 ```
-primer-package.yaml   schema: 1, contract: "1.0"
+primer-package.yaml   schema: 1, contract: "1.1"
 ui/ru.json            the UI overrides: only the strings that differ from velo's base catalogs
 ui/uk.json            same for uk
 ui/en.json            same for en
 comms/ru.yaml         the message templates (comms 4.4), ru
 comms/uk.yaml         same for uk
 comms/en.yaml         same for en
+payments/skin.json    the colours and the font of velpay's payment page
+payments/logo.svg     its logo
+payments/texts/ru.json  its words; uk.json and en.json the same
 README.md
 ```
 
@@ -107,6 +110,31 @@ the velo profile (`comms-profile/`) holds the types only; the words are here.
   in Goodo "session" is a practice.
 - This was read by an agent as an editor (30.11), **not by Goodo's people**: see CHANGELOG 0.5.0 for what wants a
   native reader, uk above all.
+
+## `payments/`: the Brand of velpay's payment page
+
+The person who tops up the balance pays on a page of velpay (velpay's contract for products, section 8). The page shows what this directory says; without it the page is neutral (no colours, logo or
+words of Goodo). With the option `payments` on and this package given, the directory is required: the machine refuses
+the rollout without it (`data-missing`). velo keeps `payments/**` and never reads it; velpay checks it before the
+rollout (`accepts.texts`, `python -m app.validate payments <dir>`). The contract of the package is `1.1` for it.
+
+- `skin.json`: `primary`, `background`, `text`, `error` (`#rrggbb`) and `font`, nothing else. No new colour: the values
+  are the Goodo palette of `skin/` (ink `#120054`, danger `#B3283F` = `pink.300`) on white. The page draws the button
+  in `primary` with the label in `background`, so contrast is ink on white 18.2:1, danger on white 6.4:1, white on ink
+  18.2:1 (the check wants 4.5:1). `font` is `system-ui`: velpay loads no font, so Manrope of the app is not there.
+  White is the page's own ground; the app's mint-lavender background is not used because `error` on mint is 4.2:1.
+- `logo.svg`: the Goodo round mark, the file of `skin/assets/favicon.svg` (2.3 KB, no script, no link). The page shows
+  the logo in a 2.5 rem square beside the title, so the mark and not the wide word.
+- `texts/<lang>.json`: ru, uk, en, the 24 keys of velpay's neutral set, no more and no less (title, `item_name`,
+  choose, total, fee, pay, wait, close, failure, `kind.*` of the four ways to pay, `code.*` of the eleven refusals).
+  A language the invoice asks for and the package lacks gives the neutral English, never another language of Goodo.
+  `item_name` is the name of the position on the agent's own form: "Поповнення балансу Goodo" / "Пополнение баланса
+  Goodo" / "Goodo balance top-up". Total and fee are labels, the page puts the amount after them ("Разом: 500,00 ₴").
+  Same tone as above: "ви" / "вы" / "you", the word "session" is not used (it is a practice in Goodo).
+- The words were written by an agent as an editor, **not by Goodo's people**: uk above all wants a native reader.
+  The keys are velpay's; a new key or code in a newer contract needs this directory changed with it.
+- Check: `python -m app.validate payments texts/payments` in a checkout of velpay (v0.3.0 and later; the selftest with
+  `--selftest texts/payments`), and `validate-texts` of velo on this whole directory.
 
 ## Check
 
