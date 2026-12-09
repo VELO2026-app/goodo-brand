@@ -6,7 +6,8 @@ values; which version an instance shows is in its passport.
 
 ```
 skin/     the look -- slot packages.skin of velo (apply: build)
-texts/    the message templates, comms/{ru,en,uk}.yaml -- slot texts of velo (FE-280)
+texts/    the wording (ui/), the message templates (comms/), the Brand of velpay's payment page (payments/)
+          -- slot texts of velo (FE-280, FE-378)
 seeds/    demo data, the set demo -- slot seeds of velo (BE-232)
 ```
 
@@ -71,6 +72,12 @@ Version 0.10.0 changes `skin/` only (contract 2.8, velo FE-376): the text roles 
 buttons, badges and labels Bold 700, body and caption Medium 500, buttons and badges at line height 111.1 %, the
 badge keeps its height by its own padding, the dashboard action label 15). It needs velo with contract 2.8: an older
 velo refuses the new tokens as unknown. `texts/` is the 0.9.1 one, `seeds/` the 0.9.0 one.
+
+Version 0.11.0 adds `texts/payments/` (velo FE-378): the Brand of velpay's payment page, `skin.json`, `logo.svg` and
+`texts/{ru,uk,en}.json`, and raises the contract of `texts/primer-package.yaml` to `1.1` (the contract that added
+`payments/`). It needs velo from BE-310 (dab449e): that velo reads texts `1.1` and keeps `payments/**`; an older velo
+refuses a package of the newer minor. With the option `payments` on the passport takes this tag (or a later one) for
+`texts`, else the rollout is refused. `skin/` is the 0.10.0 one (contract `2.8`), `seeds/` the 0.9.0 one.
 
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:

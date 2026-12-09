@@ -1,4 +1,6 @@
 # A VELO texts package: data only (slot `texts`, velo tz-i18n.md section 7.4).
 # Languages: ru, uk, en (one ui/<lang>.json and one comms/<lang>.yaml each).
+# payments/ is the Brand of velpay's payment page (contract 1.1; velpay contract
+# for products, section 8): skin.json, logo.svg, texts/<lang>.json.
 schema: 1
-contract: "1.0"
+contract: "1.1"

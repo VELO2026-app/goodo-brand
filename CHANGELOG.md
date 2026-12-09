@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.11.0 (prepared; the tag waits for the owner)
+
+FE-378 (https://linear.app/velo-space/issue/FE-378): **the Brand of velpay's payment page.** `texts/` only: the new
+directory `texts/payments/` and `contract: "1.1"` in `texts/primer-package.yaml`. `skin/` is the 0.10.0 one (contract
+`2.8`), `seeds/` the 0.9.0 one, `texts/ui/` the 0.7.3 one and `texts/comms/` the 0.9.1 one.
+
+- `texts/payments/skin.json`: primary and text ink `#120054`, background white, error `#B3283F`, font `system-ui`.
+  No colour outside the Goodo palette. Contrast: text on background 18.2:1, error on background 6.4:1, the button label
+  (background on primary) 18.2:1.
+- `texts/payments/logo.svg`: the round mark of `skin/assets/favicon.svg`, 2323 bytes.
+- `texts/payments/texts/{ru,uk,en}.json`: the 24 keys of velpay's neutral set, each language whole. `item_name` is
+  "Поповнення балансу Goodo" / "Пополнение баланса Goodo" / "Goodo balance top-up".
+- Based on velpay's contract for products v0.12, section 8 (the section is the one of v0.9: the revision notes of v0.10 to v0.12 do not touch it). Checked with velpay's own
+  `python -m app.validate payments` at v0.3.0 and at main (508dffe): "the form is right", and with velo's
+  `validate-texts` on the whole `texts/`: 0 problems.
+- Needs velo from BE-310 (dab449e): texts contract `1.1`, slot range `>=1,<1.2`, `payments/**` kept unread. An older
+  velo refuses the package, so the passport takes this tag after velo is rolled out.
+- With the option `payments` on, the instance's `texts` package must carry `payments/` (contract for products 1.5): the
+  passport takes this tag (or a later one) before payments are switched on at Goodo.
+- The words were written by an agent as an editor, not by Goodo's people. uk is the one that wants a native reader.
+
 ## 0.10.0 (prepared; the tag waits for the owner)
 
 FE-376 (https://linear.app/velo-space/issue/FE-376): **the text roles take the values of DSGN-48.** `skin/` only;
