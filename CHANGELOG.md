@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.11.1 (prepared; the tag waits for the owner)
+
+FE-401 (https://linear.app/velo-space/issue/FE-401): **the first topic of the master's support form is about a
+payment, not about a withdrawal** (owner, 9.12). `texts/ui/` only; `skin/` is the 0.10.0 one (contract `2.8`),
+`texts/comms/` the 0.9.1 one, `texts/payments/` the 0.11.0 one, `seeds/` the 0.9.0 one.
+
+- `texts/ui/{ru,uk,en}.json`, one new overlay string per language, `supportTopics.withdrawal`: "Проблема с оплатой" /
+  "Проблема з оплатою" / "A problem with a payment". velo's base says "Проблема с выводом" / "Проблема з виведенням" /
+  "A problem with a withdrawal", and keeps saying it.
+- The key is the label of the topic code, so the admin console of Goodo names such a ticket the same way. The code
+  `withdrawal` and its category (payments) stay.
+- Not changed: the admin's Telegram signal of a new support message. velo's backend writes the topic line of that
+  signal itself, in ru and en, and it still says "withdrawal".
+- It asks nothing of velo: the package is data, and velo's build does not read `texts/`.
+
 ## 0.11.0 (prepared; the tag waits for the owner)
 
 FE-378 (https://linear.app/velo-space/issue/FE-378): **the Brand of velpay's payment page.** `texts/` only: the new
