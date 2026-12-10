@@ -66,6 +66,14 @@ group carry the qualifier; the header of the screen of one group is the group's 
 students' group, write it so; only a label under the header "Группы учеников" may stay plain. The list of keys, what
 was kept and what waits for a decision is in the CHANGELOG, 0.7.3.
 
+### `ui/`: the master's first support topic (FE-401)
+
+Owner decision of 9.12: the first topic of the master's support form, velo's `supportTopics.withdrawal`, reads
+"Проблема с оплатой" / "Проблема з оплатою" / "A problem with a payment" in Goodo. This is a wording of the topic, not a
+word replaced everywhere: the other withdrawal strings of velo stay. The label belongs to the topic code, so the admin
+console shows the same words; the participant's own topic `supportTopics.payment` ("… / транзакцией") is velo's and
+stays.
+
 ## `comms/`: the message templates
 
 The form is the one the profile's `templates/<lang>.yaml` had: `{type: {channel: {field: str}}}`. Since comms 4.4

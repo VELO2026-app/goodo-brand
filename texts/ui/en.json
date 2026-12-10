@@ -119,6 +119,7 @@
   },
   "supportTopics": {
     "practice": "A problem with a session",
+    "withdrawal": "A problem with a payment",
     "practices": "A question about sessions",
     "add_direction": "Add a session direction"
   },
