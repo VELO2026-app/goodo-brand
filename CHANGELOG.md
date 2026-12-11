@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.11.2 (prepared; the tag waits for the owner)
+
+FE-421 (https://linear.app/velo-space/issue/FE-421), for BE-346: **the master hears that an administrator changed the
+price of their session.** `texts/comms/` only; `skin/` is the 0.10.0 one (contract `2.8`), `texts/ui/` the 0.11.1 one,
+`texts/payments/` the 0.11.0 one, `seeds/` the 0.9.0 one.
+
+- `texts/comms/{ru,uk,en}.yaml`: the new type `practice.price_set_by_admin` (57 keys each, the other 56 unchanged) with
+  `in_app` (title, body), `telegram` (title, body, button_text) and `email` (subject, body). Variables:
+  `practice_title`, `scheduled_at`. No amount: the person opens the session to see the price. "Session" as in every
+  template of Goodo.
+- **Order of release.** The type comes with velo's BE-346. With a velo whose profile lacks it, `comms validate`
+  refuses this package (a template of a type the profile does not declare). With the velo of BE-346 and an older
+  package, velo's CI is red (`check_comms_texts.py`: no template) but `comms validate` 4.5.0 passes, so nothing stops a
+  rollout that left the old tag in the passport. The pin in velo moves in the commit of BE-346, and the instance's
+  passport takes this tag together with that velo.
+
 ## 0.11.1 (prepared; the tag waits for the owner)
 
 FE-401 (https://linear.app/velo-space/issue/FE-401): **the first topic of the master's support form is about a

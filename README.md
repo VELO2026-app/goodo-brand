@@ -84,6 +84,10 @@ Version 0.11.1 changes `texts/ui/` only (velo FE-401): the first topic of the ma
 one (contract `2.8`), `texts/comms/` the 0.9.1 one, `texts/payments/` the 0.11.0 one, `seeds/` the 0.9.0 one. It asks
 nothing of velo.
 
+Version 0.11.2 changes `texts/comms/` only (velo FE-421): the message `practice.price_set_by_admin`. It goes with the
+velo of BE-346, neither without the other (see CHANGELOG). `skin/` is the 0.10.0 one (contract `2.8`), `texts/ui/` the
+0.11.1 one, `texts/payments/` the 0.11.0 one, `seeds/` the 0.9.0 one.
+
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
 velo `tz-whitelabel.md` §3 / §3.2, engine `frontend/scripts/lib/skin-package.mjs`.
