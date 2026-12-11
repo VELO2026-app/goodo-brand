@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.11.3 (prepared; the tag waits for the owner)
+
+FE-423 (https://linear.app/velo-space/issue/FE-423): **the default price in the admin's "Prices and rates" is the price
+of a session, not of a practice.** `texts/ui/` only; `skin/` is the 0.10.0 one (contract `2.8`), `texts/comms/` the
+0.11.2 one, `texts/payments/` the 0.11.0 one, `seeds/` the 0.9.0 one.
+
+- `texts/ui/{ru,uk,en}.json`, three new overlay strings per language:
+  `console.finance.prices.private.{title,amount,note}`. velo's base strings with "session" for "practice"; nothing
+  else in them changes.
+- The keys mean the default price since velo's FE-420; before, they named the price of a private consultation. The
+  order below keeps the package off such a velo.
+- **Order of release.** This tag carries the comms template of 0.11.2, so it has that version's rule: velo's pin and
+  the instance's passport take it with the velo of BE-346 or later, not before.
+
 ## 0.11.2 (prepared; the tag waits for the owner)
 
 FE-421 (https://linear.app/velo-space/issue/FE-421), for BE-346: **the master hears that an administrator changed the

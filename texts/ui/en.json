@@ -92,6 +92,15 @@
         "schoolRightHint": "Revoking the right only closes new groups: existing ones stay.",
         "revokeText": "The master becomes a regular user again and their groups freeze. Data is kept; access can be restored with \"Make a master\"."
       }
+    },
+    "finance": {
+      "prices": {
+        "private": {
+          "title": "Default session price",
+          "amount": "Session price",
+          "note": "The price field starts with this price when a master makes a session paid; the master can change it. Sessions already created keep their price. A value below 1 is not put into the field. Revenue is counted from real payments, not from this price."
+        }
+      }
     }
   },
   "auth": {
