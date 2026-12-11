@@ -650,6 +650,19 @@ practice.feedback_received:
     subject: "New review"
     body: "{rating} {participant_name} left a review of “{practice_title}”.\n\n{comment}\n\nDetails are in the Goodo app."
 
+# variables: practice_title, scheduled_at
+practice.price_set_by_admin:
+  in_app:
+    title: "An administrator changed the price of your session"
+    body: "An administrator changed the price of your session “{practice_title}” ({scheduled_at}). Open the session to see the price."
+  telegram:
+    title: "An administrator changed the price of your session"
+    body: "📝 An administrator changed the price of your session <b>{practice_title}</b> ({scheduled_at}).\n\nOpen the session to see the price."
+    button_text: "Open session"
+  email:
+    subject: "An administrator changed the price of your session"
+    body: "An administrator changed the price of your session “{practice_title}” ({scheduled_at}).\n\nOpen the session to see the price.\n\nDetails are in the Goodo app."
+
 # variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
   in_app:

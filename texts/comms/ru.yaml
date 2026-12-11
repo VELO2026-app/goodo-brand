@@ -650,6 +650,19 @@ practice.feedback_received:
     subject: "Новый отзыв"
     body: "{rating} {participant_name} оставил отзыв о сессии «{practice_title}».\n\n{comment}\n\nПодробности — в приложении Goodo."
 
+# variables: practice_title, scheduled_at
+practice.price_set_by_admin:
+  in_app:
+    title: "Администратор изменил цену вашей сессии"
+    body: "Администратор изменил цену вашей сессии «{practice_title}» ({scheduled_at}). Откройте сессию, чтобы увидеть цену."
+  telegram:
+    title: "Администратор изменил цену вашей сессии"
+    body: "📝 Администратор изменил цену вашей сессии <b>{practice_title}</b> ({scheduled_at}).\n\nОткройте сессию, чтобы увидеть цену."
+    button_text: "Открыть сессию"
+  email:
+    subject: "Администратор изменил цену вашей сессии"
+    body: "Администратор изменил цену вашей сессии «{practice_title}» ({scheduled_at}).\n\nОткройте сессию, чтобы увидеть цену.\n\nПодробности — в приложении Goodo."
+
 # variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
   in_app:
