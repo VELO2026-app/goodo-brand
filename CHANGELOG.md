@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.11.3 (prepared; the tag waits for the owner)
+
+FE-423 (https://linear.app/velo-space/issue/FE-423) and FE-424 (https://linear.app/velo-space/issue/FE-424): **what
+velo added since says "session" and "group" too.** `texts/ui/` only; `skin/` is the 0.10.0 one (contract `2.8`),
+`texts/comms/` the 0.11.2 one, `texts/payments/` the 0.11.0 one, `seeds/` the 0.9.0 one.
+
+- FE-423, the default price in the admin's "Prices and rates": `console.finance.prices.private.{title,amount,note}`.
+  The keys mean the default price since velo's FE-420; before, they named the price of a private consultation. The
+  order below keeps the package off such a velo.
+- FE-424, 33 more keys (uk 32: its base string of `console.finance.invoices.lines.who` has no such word), against velo
+  `cacbbb85`:
+  - `console.analytics.charts.{directions.practices,journey.booked}`
+  - `console.catalog.{demo.description,extras.practices,practicesCount}`,
+    `console.catalog.serviceKinds.{billingNote,held,note}`
+  - `console.companies.{note,noteClosed,kind.school,tabs.school,card.to.school,card.retype.school}`
+  - `console.finance.demo.practices.{morning,evening}`, `console.finance.invoices.lines.who`
+  - `console.masters.{cardTabs.practices,practicesEmpty}`
+  - `console.practices.detail.{cancelled.label,participants.snapshotNote,serviceKind.changeLabel}`
+  - `console.search.{practices,school,anySchool}`
+  - `console.settings.instance.option.{schools.title,schools.hint,zoom.hint}`, `console.support.user.practices`
+  - `errors.service_kind_in_use`
+  - `masterScreens.masterPractices.upcoming.{emptyDay.title,emptyDay.text,dayFailed.title}`
+- Every string is velo's with the word replaced ("practice" -> "session", "school" -> "group"). One idiom fix:
+  `console.catalog.serviceKinds.note` says "sessions and their outcomes" (ru "сессии и их итоги", uk "сесії та їхні
+  підсумки"), not "sessions and session outcomes".
+- **Order of release.** This tag carries the comms template of 0.11.2, so it has that version's rule: velo's pin and
+  the instance's passport take it with the velo of BE-346 or later, not before.
+
 ## 0.11.2 (prepared; the tag waits for the owner)
 
 FE-421 (https://linear.app/velo-space/issue/FE-421), for BE-346: **the master hears that an administrator changed the

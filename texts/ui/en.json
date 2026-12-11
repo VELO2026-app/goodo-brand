@@ -48,10 +48,17 @@
         "notFound": "The session was not found",
         "tabsLabel": "Session sections",
         "participants": {
-          "label": "Session participants"
+          "label": "Session participants",
+          "snapshotNote": "The service type under an outcome was recorded when the session outcome was decided. It can differ from the session's current service type if that was changed later."
         },
         "about": {
           "title": "About the session"
+        },
+        "cancelled": {
+          "label": "The session's cancelled bookings"
+        },
+        "serviceKind": {
+          "changeLabel": "Service type of the session"
         }
       }
     },
@@ -81,6 +88,14 @@
       },
       "return": {
         "practices": "{n} session | {n} sessions"
+      },
+      "charts": {
+        "directions": {
+          "practices": "Sessions"
+        },
+        "journey": {
+          "booked": "Booked a session"
+        }
       }
     },
     "masters": {
@@ -91,6 +106,85 @@
         "schoolRight": "Can create groups",
         "schoolRightHint": "Revoking the right only closes new groups: existing ones stay.",
         "revokeText": "The master becomes a regular user again and their groups freeze. Data is kept; access can be restored with \"Make a master\"."
+      },
+      "cardTabs": {
+        "practices": "Sessions"
+      },
+      "practicesEmpty": "This master has no sessions yet"
+    },
+    "finance": {
+      "prices": {
+        "private": {
+          "title": "Default session price",
+          "amount": "Session price",
+          "note": "The price field starts with this price when a master makes a session paid; the master can change it. Sessions already created keep their price. A value below 1 is not put into the field. Revenue is counted from real payments, not from this price."
+        }
+      },
+      "demo": {
+        "practices": {
+          "evening": "Evening session",
+          "morning": "Morning session"
+        }
+      },
+      "invoices": {
+        "lines": {
+          "who": "Employee · session"
+        }
+      }
+    },
+    "catalog": {
+      "demo": {
+        "description": "Sessions of “{name}”: how they help and whom they suit."
+      },
+      "extras": {
+        "practices": "Sessions"
+      },
+      "practicesCount": "{n} session | {n} sessions",
+      "serviceKinds": {
+        "billingNote": "Billing per event is for webinars, group therapy and trainings for companies: the company pays one agreed price for the whole event, the master gets one rate, and the number of participants does not change the amount. Billing can be changed only while no session has this type.",
+        "held": "Has sessions",
+        "note": "How a session is sold: consultation, webinar, group therapy, training. A type is never deleted: switch it off, and sessions and their outcomes keep it. While the catalog has a type that is on, a master must pick one when creating a session. Fill the catalog before the first sessions."
+      }
+    },
+    "companies": {
+      "card": {
+        "retype": {
+          "school": "Make “{name}” a group?"
+        },
+        "to": {
+          "school": "Make it a group"
+        }
+      },
+      "kind": {
+        "school": "group"
+      },
+      "note": "A company is a group with requisites, employees, a session price and invoices.",
+      "noteClosed": "A company is a closed group: its members see and book only the sessions of their group.",
+      "tabs": {
+        "school": "Groups"
+      }
+    },
+    "search": {
+      "anySchool": "All groups",
+      "practices": "Session title",
+      "school": "Group"
+    },
+    "settings": {
+      "instance": {
+        "option": {
+          "schools": {
+            "hint": "Masters join into groups",
+            "title": "Groups"
+          },
+          "zoom": {
+            "hint": "Session meetings in Zoom"
+          }
+        }
+      }
+    },
+    "support": {
+      "user": {
+        "practices": "Sessions"
       }
     }
   },
@@ -154,7 +248,8 @@
     "cannot_block_curator": "You cannot block the group's curator",
     "master_not_in_school": "This master is not in the group or is not verified",
     "school_not_usable": "The group is unavailable: it is disabled or you are no longer a member",
-    "transfer_target_not_member": "A group can only be transferred to a master who is a member of it"
+    "transfer_target_not_member": "A group can only be transferred to a master who is a member of it",
+    "service_kind_in_use": "A session already has this service type: its billing cannot change"
   },
   "storeErrors": {
     "bookings": {
@@ -303,6 +398,13 @@
         "empty": {
           "title": "No upcoming sessions",
           "text": "Create your first session"
+        },
+        "dayFailed": {
+          "title": "Couldn't load this day's sessions"
+        },
+        "emptyDay": {
+          "text": "Pick another day or create a session",
+          "title": "No sessions on this day"
         }
       },
       "past": {
