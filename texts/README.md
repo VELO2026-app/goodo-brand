@@ -119,6 +119,20 @@ the velo profile (`comms-profile/`) holds the types only; the words are here.
 - This was read by an agent as an editor (30.11), **not by Goodo's people**: see CHANGELOG 0.5.0 for what wants a
   native reader, uk above all.
 
+## The section `oauth`: the pages of the AI clients' door (comms >= 4.6)
+
+Not a type: the section `oauth` at the end of each sheet holds the texts comms-auth draws on the sign-in and consent
+pages of an AI client (comms `deploy/contract/profile.schema.json` `$defs/oauthTexts`; velo BE-359).
+
+- The 15 texts of the page: `title`, `signin_heading`, `signin_telegram`, `signin_email_label`, `signin_email_button`,
+  `signin_code_label`, `signin_code_button`, `signin_code_sent`, `signin_retry`, `consent_heading`, `consent_allow`,
+  `consent_deny`, `not_in_product`, `nothing_to_grant`, `client_error`; and under `scopes` the text of each right of
+  velo's profile (`comms-profile/types.yaml` `oauth.scopes`: `read`, `diary:write`, `bookings:write`), no other --
+  comms refuses a text of a right the profile does not declare.
+- Every text in every language; plain text (comms escapes it), not blank, no format. `{client}`, the AI client's name,
+  may stand in a text of the page alone -- here in `consent_heading`; a text of a right takes no placeholder.
+  `signin_retry` shows both after a refused address and after a wrong code.
+
 ## `payments/`: the Brand of velpay's payment page
 
 The person who tops up the balance pays on a page of velpay (velpay's contract for products, section 8). The page shows what this directory says; without it the page is neutral (no colours, logo or

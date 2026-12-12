@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.11.5 (prepared; the tag waits for the owner)
+
+BE-359 (https://linear.app/velo-space/issue/BE-359), for BE-325: **the pages comms-auth shows an AI client's person
+-- sign-in and consent -- say Goodo's words.** `texts/comms/` only; `skin/` is the 0.10.0 one (contract `2.8`),
+`texts/ui/` the 0.11.3 one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.9.0 one.
+
+- `texts/comms/{ru,uk,en}.yaml`: the section `oauth` at the end of each sheet (comms 4.6,
+  `deploy/contract/profile.schema.json` `$defs/oauthTexts`): the 15 texts of the page and, under `scopes`, the text
+  of each right of velo's profile -- `read`, `diary:write`, `bookings:write`. Not a type: the 57 types are unchanged.
+  `{client}`, the AI client's name, stands in `consent_heading` alone. "Session" for "practice", the brand "Goodo",
+  "ИИ" / "ШІ" / "AI" as on the "AI connections" screen. The words were approved by the owner (12.12).
+- Checked with comms v4.6.0 (`e4a8fe0d`), `comms validate --profile <velo's profile with the section oauth> --texts
+  texts/comms --languages ru,uk,en`: "good". The same against the 0.11.4 sheets refuses each of the 18 texts in each
+  language (54 lines); against a profile of two of the three rights, the text of the third right in each language.
+- **Order of release.** `comms validate` 4.5.0 (the comms of a velo before BE-324) refuses this package: it reads
+  `oauth` as a template of a type the profile does not declare. With comms 4.6 (velo BE-324 and later) and velo's
+  profile as it is before BE-325 (no section `oauth`), `comms validate` says "good" and the door stays closed. velo's
+  CI takes the package with the velo of BE-325 alone: before it, velo's `check_comms_texts.py` says
+  `<lang>/oauth: not a type of the profile`; with it, an older package lacks the 18 texts. The pin in velo moves in
+  the commit of BE-325, and the instance's passport takes this tag with that velo.
+
 ## 0.11.4 (prepared; the tag waits for the owner)
 
 BE-356 (https://linear.app/velo-space/issue/BE-356): **the payment page names the last two refusals of velpay in Goodo's
