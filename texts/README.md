@@ -133,15 +133,15 @@ rollout (`accepts.texts`, `python -m app.validate payments <dir>`). The contract
   White is the page's own ground; the app's mint-lavender background is not used because `error` on mint is 4.2:1.
 - `logo.svg`: the Goodo round mark, the file of `skin/assets/favicon.svg` (2.3 KB, no script, no link). The page shows
   the logo in a 2.5 rem square beside the title, so the mark and not the wide word.
-- `texts/<lang>.json`: ru, uk, en, the 24 keys of velpay's neutral set, no more and no less (title, `item_name`,
-  choose, total, fee, pay, wait, close, failure, `kind.*` of the four ways to pay, `code.*` of the eleven refusals).
+- `texts/<lang>.json`: ru, uk, en, the 26 keys of velpay's neutral set, no more and no less (title, `item_name`,
+  choose, total, fee, pay, wait, close, failure, `kind.*` of the four ways to pay, `code.*` of the thirteen refusals).
   A language the invoice asks for and the package lacks gives the neutral English, never another language of Goodo.
   `item_name` is the name of the position on the agent's own form: "Поповнення балансу Goodo" / "Пополнение баланса
   Goodo" / "Goodo balance top-up". Total and fee are labels, the page puts the amount after them ("Разом: 500,00 ₴").
   Same tone as above: "ви" / "вы" / "you", the word "session" is not used (it is a practice in Goodo).
 - The words were written by an agent as an editor, **not by Goodo's people**: uk above all wants a native reader.
   The keys are velpay's; a new key or code in a newer contract needs this directory changed with it.
-- Check: `python -m app.validate payments texts/payments` in a checkout of velpay (v0.3.0 and later; the selftest with
+- Check: `python -m app.validate payments texts/payments` in a checkout of velpay (v0.7.0 and later; the selftest with
   `--selftest texts/payments`), and `validate-texts` of velo on this whole directory.
 
 ## Check

@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.11.4 (prepared; the tag waits for the owner)
+
+BE-356 (https://linear.app/velo-space/issue/BE-356): **the payment page names the last two refusals of velpay in Goodo's
+words.** `texts/payments/texts/` only; `skin/` is the 0.10.0 one (contract `2.8`), `texts/ui/` the 0.11.3 one,
+`texts/comms/` the 0.11.2 one, `texts/payments/skin.json` and `texts/payments/logo.svg` the 0.11.0 ones, `seeds/` the
+0.9.0 one.
+
+- `texts/payments/texts/{ru,uk,en}.json`: two keys of velpay's closed set, after `code.already_paid` in the order of
+  velpay's codes; 26 keys each, the other 24 unchanged. The words were approved by the owner (12.12):
+  - `code.too_many_attempts`:
+    - ru "Открыто слишком много оплат. Попробуйте позже."
+    - uk "Відкрито забагато оплат. Спробуйте пізніше."
+    - en "Too many payments are open. Please try again later."
+  - `code.attempt_open`:
+    - ru "Оплата открывается. Попробуйте ещё раз через несколько секунд."
+    - uk "Оплата відкривається. Спробуйте ще раз за кілька секунд."
+    - en "This payment is opening. Please try again in a few seconds."
+
+  The English is velpay's neutral English word for word.
+- velpay's strict check (`accepts.texts`, `python -m app.validate payments`) takes this package from velpay v0.7.0:
+  v0.7.0 and v0.8.0 say "the form is right". v0.6.0 refuses it (`code.attempt_open` is not of its set); v0.3.0 to
+  v0.5.0 refuse both keys (v0.1.0 and v0.2.0 have no check of `payments/`). The same check at v0.8.0 refuses 0.11.0
+  to 0.11.3, whose `texts/payments/` is one: both keys missing in each language.
+- velpay v0.8.0 starts with an older tag too: it takes the Brand as it is and shows the missing key's name in braces on
+  the page (`{code.too_many_attempts}`); this tag puts the words there.
+- **Order of release.** None against velo or velpay: velo keeps `payments/**` and does not read it (its `validate-texts`
+  checks the names only), and velo's pin does not move. The instance's passport takes this tag when it is there.
+
 ## 0.11.3 (prepared; the tag waits for the owner)
 
 FE-423 (https://linear.app/velo-space/issue/FE-423) and FE-424 (https://linear.app/velo-space/issue/FE-424): **what

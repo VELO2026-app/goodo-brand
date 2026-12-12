@@ -15,6 +15,8 @@
   "code.bad_signature": "This payment link is not valid.",
   "code.expired": "This payment link has expired.",
   "code.already_paid": "This top-up is already paid.",
+  "code.too_many_attempts": "Too many payments are open. Please try again later.",
+  "code.attempt_open": "This payment is opening. Please try again in a few seconds.",
   "code.bad_invoice": "This payment link is not valid.",
   "code.key_conflict": "This payment cannot be made. Please start again.",
   "code.bad_currency": "This currency is not accepted.",
