@@ -24,9 +24,6 @@
       "categoryNames": {
         "practices": "Sessions"
       }
-    },
-    "adminSchools": {
-      "emptyNote": "No groups yet. A group is created by a verified master themselves — there is no separate permission grant (the admin's lever is master verification)."
     }
   },
   "console": {
@@ -141,7 +138,7 @@
       },
       "practicesCount": "{n} session | {n} sessions",
       "serviceKinds": {
-        "billingNote": "Billing per event is for webinars, group therapy and trainings for companies: the company pays one agreed price for the whole event, the master gets one rate, and the number of participants does not change the amount. Billing can be changed only while no session has this type.",
+        "billingNote": "Billing per event is for webinars, group therapy and trainings for groups: the group pays one agreed price for the whole event, the master gets one rate, and the number of participants does not change the amount. Billing can be changed only while no session has this type.",
         "held": "Has sessions",
         "note": "How a session is sold: consultation, webinar, group therapy, training. A type is never deleted: switch it off, and sessions and their outcomes keep it. While the catalog has a type that is on, a master must pick one when creating a session. Fill the catalog before the first sessions."
       }
@@ -761,7 +758,6 @@
         "titleBooked": "My session",
         "titlePlain": "Session",
         "aboutSection": "About the session",
-        "zoomAfterBooking": "The Zoom link is available after booking — on the home screen and in the session",
         "checkinCta": "Check-in before the session"
       },
       "practiceLive": {
@@ -826,10 +822,7 @@
         "findPractice": "Find a session"
       },
       "userProfile": {
-        "practicesStat": "Sessions",
-        "menu": {
-          "mySchools": "My groups"
-        }
+        "practicesStat": "Sessions"
       },
       "waitlistConfirm": {
         "openPractice": "Open the session",

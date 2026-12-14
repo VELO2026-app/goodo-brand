@@ -102,6 +102,10 @@ Version 0.11.5 changes `texts/comms/` only (velo BE-359): the section `oauth` of
 clients' door (comms 4.6). It goes with the velo of BE-325 (see CHANGELOG). `skin/` is the 0.10.0 one (contract
 `2.8`), `texts/ui/` the 0.11.3 one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.9.0 one.
 
+Version 0.11.6 changes `texts/ui/` only (velo FE-462): the note on billing per event says "group" instead of
+"company", and three keys velo no longer has are removed. It asks nothing of velo beyond 0.11.5. `skin/` is the 0.10.0
+one (contract `2.8`), `texts/comms/` the 0.11.5 one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.9.0 one.
+
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
 velo `tz-whitelabel.md` §3 / §3.2, engine `frontend/scripts/lib/skin-package.mjs`.
