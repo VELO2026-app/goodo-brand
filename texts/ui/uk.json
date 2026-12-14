@@ -24,9 +24,6 @@
       "categoryNames": {
         "practices": "Сесії"
       }
-    },
-    "adminSchools": {
-      "emptyNote": "Груп поки немає. Групу створює сам верифікований майстер — окремої видачі прав не передбачено (важіль адміна — верифікація майстра)."
     }
   },
   "console": {
@@ -747,7 +744,6 @@
         "titleBooked": "Моя сесія",
         "titlePlain": "Сесія",
         "aboutSection": "Про сесію",
-        "zoomAfterBooking": "Посилання на Zoom доступне після запису — на головному екрані та в сесії",
         "checkinCta": "Check-in перед сесією"
       },
       "practiceLive": {
@@ -812,10 +808,7 @@
         "findPractice": "Знайти сесію"
       },
       "userProfile": {
-        "practicesStat": "Сесій",
-        "menu": {
-          "mySchools": "Мої групи"
-        }
+        "practicesStat": "Сесій"
       },
       "waitlistConfirm": {
         "openPractice": "Відкрити сесію",

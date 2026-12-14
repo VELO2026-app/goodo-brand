@@ -24,9 +24,6 @@
       "categoryNames": {
         "practices": "Sessions"
       }
-    },
-    "adminSchools": {
-      "emptyNote": "No groups yet. A group is created by a verified master themselves — there is no separate permission grant (the admin's lever is master verification)."
     }
   },
   "console": {
@@ -761,7 +758,6 @@
         "titleBooked": "My session",
         "titlePlain": "Session",
         "aboutSection": "About the session",
-        "zoomAfterBooking": "The Zoom link is available after booking — on the home screen and in the session",
         "checkinCta": "Check-in before the session"
       },
       "practiceLive": {
@@ -826,10 +822,7 @@
         "findPractice": "Find a session"
       },
       "userProfile": {
-        "practicesStat": "Sessions",
-        "menu": {
-          "mySchools": "My groups"
-        }
+        "practicesStat": "Sessions"
       },
       "waitlistConfirm": {
         "openPractice": "Open the session",

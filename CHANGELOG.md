@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.11.6 (prepared; no tag of its own, it goes with the next brand tag)
+
+FE-462 (https://linear.app/velo-space/issue/FE-462): **three keys velo no longer has are gone.** `texts/ui/` only;
+`skin/` is the 0.10.0 one (contract `2.8`), `texts/comms/` the 0.11.5 one, `texts/payments/` the 0.11.4 one, `seeds/`
+the 0.9.0 one.
+
+- Removed, in the three languages: `adminScreens.adminSchools.emptyNote`,
+  `user.screens.practiceDetail.zoomAfterBooking`, `user.screens.userProfile.menu.mySchools`. No velo that can take
+  a tag with this change has them: they left its base before BE-325, which the package needs since 0.11.5.
+- Kept: `user.screens.practiceDetail.notFound`. velo dropped it in FE-447, after BE-325, so a velo between the two
+  still shows it.
+- No string changes. "Company" stays in Goodo as the name of the B2B client (the owner, 15.12).
+- Order of release: nothing beyond 0.11.5's.
+
 ## 0.11.5 (prepared; the tag waits for the owner)
 
 BE-359 (https://linear.app/velo-space/issue/BE-359), for BE-325: **the pages comms-auth shows an AI client's person
