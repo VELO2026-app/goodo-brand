@@ -1,21 +1,17 @@
 # Changelog
 
-## 0.11.6 (prepared; the tag waits for the owner)
+## 0.11.6 (prepared; no tag of its own, it goes with the next brand tag)
 
-FE-462 (https://linear.app/velo-space/issue/FE-462): **the note on billing per event says "group", and three keys
-velo no longer has are gone.** `texts/ui/` only; `skin/` is the 0.10.0 one (contract `2.8`), `texts/comms/` the 0.11.5
-one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.9.0 one.
+FE-462 (https://linear.app/velo-space/issue/FE-462): **three keys velo no longer has are gone.** `texts/ui/` only;
+`skin/` is the 0.10.0 one (contract `2.8`), `texts/comms/` the 0.11.5 one, `texts/payments/` the 0.11.4 one, `seeds/`
+the 0.9.0 one.
 
-- `texts/ui/{ru,uk,en}.json`, `console.catalog.serviceKinds.billingNote`: "тренингов для групп: группа платит" /
-  "тренінгів для груп: група платить" / "trainings for groups: the group pays" instead of the company wording.
 - Removed, in the three languages: `adminScreens.adminSchools.emptyNote`,
   `user.screens.practiceDetail.zoomAfterBooking`, `user.screens.userProfile.menu.mySchools`. No velo that can take
-  this tag has them: they left its base before BE-325, which this tag needs since 0.11.5.
+  a tag with this change has them: they left its base before BE-325, which the package needs since 0.11.5.
 - Kept: `user.screens.practiceDetail.notFound`. velo dropped it in FE-447, after BE-325, so a velo between the two
   still shows it.
-- Kept: `console.modules.schools` and `console.companies.{note,noteClosed}` still say "company". There it is the name
-  of the B2B kind of group, set against the plain group; velo's base names it so on the same screens, and this package
-  does not override that. Another word for it is the owner's choice.
+- No string changes. "Company" stays in Goodo as the name of the B2B client (the owner, 15.12).
 - Order of release: nothing beyond 0.11.5's.
 
 ## 0.11.5 (prepared; the tag waits for the owner)
