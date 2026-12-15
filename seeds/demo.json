@@ -1634,6 +1634,7 @@
       "direction": "breathwork",
       "difficulty": "medium",
       "max_participants": 1,
+      "addressee": "emma",
       "timezone": "Europe/London",
       "description": "A private hour on breathing, tuned to your current state. One seat.",
       "contraindications": "Pregnancy, high blood pressure, epilepsy: check with your doctor first."

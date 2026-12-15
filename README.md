@@ -111,6 +111,10 @@ velo of BE-373 (see CHANGELOG). The tag v0.11.7 also carries 0.11.6 (FE-462), wh
 the 0.10.0 one (contract `2.8`), `texts/ui/` the 0.11.6 one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.9.0
 one.
 
+Version 0.11.8 changes `texts/comms/` and `seeds/` (velo BE-379): the four messages `practice.one_on_one_*` of the
+personal session and the addressee of the demo's `one_on_one` session. It goes with the velo of BE-368 (see
+CHANGELOG). `skin/` is the 0.10.0 one (contract `2.8`), `texts/ui/` the 0.11.6 one, `texts/payments/` the 0.11.4 one.
+
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
 velo `tz-whitelabel.md` §3 / §3.2, engine `frontend/scripts/lib/skin-package.mjs`.
