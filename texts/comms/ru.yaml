@@ -663,6 +663,19 @@ practice.price_set_by_admin:
     subject: "Администратор изменил цену вашей сессии"
     body: "Администратор изменил цену вашей сессии «{practice_title}» ({scheduled_at}).\n\nОткройте сессию, чтобы увидеть цену.\n\nПодробности — в приложении Goodo."
 
+# variables: practice_title, scheduled_at
+practice.created_by_admin:
+  in_app:
+    title: "Администратор создал и опубликовал сессию от вашего имени"
+    body: "Администратор создал и опубликовал от вашего имени сессию «{practice_title}» ({scheduled_at}). Откройте её, чтобы посмотреть подробности."
+  telegram:
+    title: "Администратор создал и опубликовал сессию от вашего имени"
+    body: "📝 Администратор создал и опубликовал от вашего имени сессию <b>{practice_title}</b> ({scheduled_at}).\n\nОткройте её, чтобы посмотреть подробности."
+    button_text: "Открыть сессию"
+  email:
+    subject: "Администратор создал и опубликовал сессию от вашего имени"
+    body: "Администратор создал и опубликовал от вашего имени сессию «{practice_title}» ({scheduled_at}).\n\nПодробности — в приложении Goodo."
+
 # variables: actor_name, practice_title, school_name, unsubscribe_url
 school.practice_published:
   in_app:

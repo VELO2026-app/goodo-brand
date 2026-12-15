@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.11.7 (prepared; the tag waits for the owner)
+
+BE-378 (https://linear.app/velo-space/issue/BE-378), for BE-373: **the psychologist hears that an administrator created
+and published a session on their behalf.** `texts/comms/` only; `skin/` is the 0.10.0 one (contract `2.8`),
+`texts/ui/` the 0.11.6 one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.9.0 one. The tag `v0.11.7` also carries
+0.11.6 (FE-462), which has no tag of its own.
+
+- `texts/comms/{ru,uk,en}.yaml`: the new type `practice.created_by_admin`, right after `practice.price_set_by_admin`
+  (58 types and the section `oauth` in each sheet; the other 57 types and `oauth` unchanged) with `in_app` (title,
+  body), `telegram` (title, body, button_text) and `email` (subject, body). Variables: `practice_title`,
+  `scheduled_at`. "Session" for "practice", the brand "Goodo" in the letter's last line, as in the other sheets. The
+  words were approved by the owner (15.12).
+- Checked with comms v4.6.0 (`e4a8fe0d`) and velo's `backend/scripts/check_comms_texts.py`, both against a copy of
+  velo's profile and texts contract at `81ad01b8` with the type added in the form of `practice.price_set_by_admin`:
+  `comms validate --profile <that profile> --texts texts/comms --languages ru,uk,en` says "good",
+  `check_comms_texts.py` finds 0 problems. Against velo's profile as it is (no such type) both refuse the template in
+  each language. `comms validate` reads no variables: only `check_comms_texts.py` holds the sheets to the variables
+  velo sends.
+- **Order of release.** The type comes with velo's BE-373. Tag `v0.11.7`, then BE-373 raises velo's pin
+  (`.github/brand-skins.json`, tag and sha) in the same commit as the type: with a velo whose profile lacks it, velo's
+  CI refuses this package (`<lang>/practice.created_by_admin: not a type of the profile`); with the velo of BE-373 and
+  an older package, velo's CI is red too (`no template`), while `comms validate` passes, so nothing else stops a
+  rollout that left the old tag in the passport. The instance's passport takes this tag together with that velo.
+
 ## 0.11.6 (prepared; no tag of its own, it goes with the next brand tag)
 
 FE-462 (https://linear.app/velo-space/issue/FE-462): **three keys velo no longer has are gone.** `texts/ui/` only;

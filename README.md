@@ -106,6 +106,11 @@ Version 0.11.6 changes `texts/ui/` only (velo FE-462): three keys velo no longer
 velo beyond 0.11.5. `skin/` is the 0.10.0 one (contract `2.8`), `texts/comms/` the 0.11.5 one, `texts/payments/` the
 0.11.4 one, `seeds/` the 0.9.0 one.
 
+Version 0.11.7 changes `texts/comms/` only (velo BE-378): the message `practice.created_by_admin`. It goes with the
+velo of BE-373 (see CHANGELOG). The tag v0.11.7 also carries 0.11.6 (FE-462), which has no tag of its own. `skin/` is
+the 0.10.0 one (contract `2.8`), `texts/ui/` the 0.11.6 one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.9.0
+one.
+
 Releases are tags; a released tag is never moved -- an instance goes back to
 a look by its tag. The format and its checks are defined by the product:
 velo `tz-whitelabel.md` §3 / §3.2, engine `frontend/scripts/lib/skin-package.mjs`.
