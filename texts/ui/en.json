@@ -418,7 +418,7 @@
     "masterStudentProfile": {
       "blockMoveText": "The user will be moved to the \"Removed\" list. They will no longer be able to see or book your sessions and will stop receiving your notifications. You can unblock them at any time.",
       "blockedBanner": "The user has been moved to the \"Removed\" list. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
-      "unblockText": "{name} will return to the \"Students\" group and will be able to see and book your sessions again.",
+      "unblockText": "{name} will be able to see your sessions again. Anyone who came only through your link will become your student again once they open the link again.",
       "practicesStat": "Sessions",
       "addToGroup": "Add to a student group",
       "removeFromGroup": "Remove from the student group"
