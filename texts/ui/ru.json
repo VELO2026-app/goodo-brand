@@ -532,6 +532,11 @@
       "fields": {
         "namePlaceholder": "Название группы учеников"
       }
+    },
+    "personal": {
+      "toggle": "Личная сессия",
+      "heroFor": "Личная сессия для {name}",
+      "heroNobody": "Личная сессия · ученик не выбран"
     }
   },
   "filters": {
