@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.11.9 (prepared; the tag waits for the orchestrator)
+
+FE-466 (https://linear.app/velo-space/issue/FE-466), the Goodo part of velo's PR #439: **the unblock dialog no longer
+promises a return to the students.** `texts/ui/` only; `skin/` is the 0.10.0 one (contract `2.8`), `texts/comms/` and
+`seeds/` the 0.11.8 ones, `texts/payments/` the 0.11.4 one.
+
+- `texts/ui/{ru,uk,en}.json`: `masterScreens.masterStudentProfile.unblockText` says that the person will see the
+  sessions again, and that someone who came only through the link becomes a student again by opening the link again.
+  Before, it promised the group "Students" and booking, which is not true for a link-only student.
+- No key is added or removed. It asks nothing of velo beyond 0.11.8.
+
 ## 0.11.8 (prepared; the tag waits for the owner)
 
 BE-379 (https://linear.app/velo-space/issue/BE-379), for BE-368: **the personal session -- its four messages, and the

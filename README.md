@@ -115,6 +115,10 @@ Version 0.11.8 changes `texts/comms/` and `seeds/` (velo BE-379): the four messa
 personal session and the addressee of the demo's `one_on_one` session. It goes with the velo of BE-368 (see
 CHANGELOG). `skin/` is the 0.10.0 one (contract `2.8`), `texts/ui/` the 0.11.6 one, `texts/payments/` the 0.11.4 one.
 
+Version 0.11.9 changes `texts/ui/` only (velo FE-466): the text of the unblock dialog no longer promises that the person
+returns to the students. It asks nothing of velo. `skin/` is the 0.10.0 one (contract `2.8`), `texts/comms/` and
+`seeds/` the 0.11.8 ones, `texts/payments/` the 0.11.4 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
