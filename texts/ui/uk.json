@@ -527,6 +527,11 @@
       "fields": {
         "namePlaceholder": "Назва групи учнів"
       }
+    },
+    "personal": {
+      "toggle": "Особиста сесія",
+      "heroFor": "Особиста сесія для {name}",
+      "heroNobody": "Особиста сесія · учня не вибрано"
     }
   },
   "filters": {

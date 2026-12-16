@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.11.10 (prepared; the tag waits for the orchestrator)
+
+FE-478 (https://linear.app/velo-space/issue/FE-478), the Goodo part of velo's PR #455: **the personal session says
+"session".** `texts/ui/` only; `skin/` is the 0.10.0 one (contract `2.8`), `texts/comms/` and `seeds/` the 0.11.8 ones,
+`texts/payments/` the 0.11.4 one.
+
+- `texts/ui/{ru,uk,en}.json`: three keys under `masterScreens.personal`. `heroFor` and `heroNobody` are the line in the
+  card of a personal session on the psychologist's screen. `toggle` is the label of the personal switch in the form,
+  which says the noun in Goodo ("Личная сессия" / "Особиста сесія" / "Personal session").
+- The other strings of the personal session, its link and the share message were compared with velo's catalogs: none
+  says "practice" without an override already.
+- **Order of release.** `heroFor` and `heroNobody` are new in velo's PR #455: that PR raises velo's pin to this tag.
+  `validate-texts.mjs` of a velo without them does not know the two keys.
+
 ## 0.11.9 (prepared; the tag waits for the orchestrator)
 
 FE-466 (https://linear.app/velo-space/issue/FE-466), the Goodo part of velo's PR #439: **the unblock dialog no longer

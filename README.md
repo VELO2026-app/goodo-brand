@@ -119,6 +119,10 @@ Version 0.11.9 changes `texts/ui/` only (velo FE-466): the text of the unblock d
 returns to the students. It asks nothing of velo. `skin/` is the 0.10.0 one (contract `2.8`), `texts/comms/` and
 `seeds/` the 0.11.8 ones, `texts/payments/` the 0.11.4 one.
 
+Version 0.11.10 changes `texts/ui/` only (velo FE-478): three strings of the personal session say "session". It goes
+with the velo of FE-478 (see CHANGELOG). `skin/` is the 0.10.0 one (contract `2.8`), `texts/comms/` and `seeds/` the
+0.11.8 ones, `texts/payments/` the 0.11.4 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from

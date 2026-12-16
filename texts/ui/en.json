@@ -534,6 +534,11 @@
       "fields": {
         "namePlaceholder": "Student group name"
       }
+    },
+    "personal": {
+      "toggle": "Personal session",
+      "heroFor": "Personal session for {name}",
+      "heroNobody": "Personal session · no student picked"
     }
   },
   "filters": {
