@@ -336,14 +336,14 @@ support.translation_unavailable:
 prompt.leave_review:
   in_app:
     title: "Как прошла сессия?"
-    body: "Вы посетили «{practice_title}». Мастер: {master_name}. Оставьте отзыв и помогите другим ученикам."
+    body: "Вы посетили «{practice_title}». Мастер: {master_name}. Оставьте отзыв и помогите другим клиентам."
   telegram:
     title: "Как прошла сессия?"
-    body: "📝 Вы посетили <b>{practice_title}</b>.\n\n👤 Мастер: {master_name}\n\nНажмите, чтобы оставить отзыв и помочь другим ученикам."
+    body: "📝 Вы посетили <b>{practice_title}</b>.\n\n👤 Мастер: {master_name}\n\nНажмите, чтобы оставить отзыв и помочь другим клиентам."
     button_text: "Оставить отзыв"
   email:
     subject: "Как прошла сессия?"
-    body: "Вы посетили «{practice_title}».\n\nМастер: {master_name}\n\nОставьте отзыв и помогите другим ученикам.\n\nОтписаться от таких писем Goodo: {unsubscribe_url}"
+    body: "Вы посетили «{practice_title}».\n\nМастер: {master_name}\n\nОставьте отзыв и помогите другим клиентам.\n\nОтписаться от таких писем Goodo: {unsubscribe_url}"
 
 # variables: practice_title, unsubscribe_url
 prompt.leave_feedback:
@@ -496,14 +496,14 @@ school.master_offered:
 school.member_demoted:
   in_app:
     title: "Вы больше не мастер группы"
-    body: "{actor_name} перевёл вас в ученики группы «{school_name}». Вы остаётесь в группе, но больше не ведёте в ней сессии."
+    body: "{actor_name} перевёл вас в клиенты группы «{school_name}». Вы остаётесь в группе, но больше не ведёте в ней сессии."
   telegram:
     title: "Вы больше не мастер группы"
-    body: "🏛 <b>{actor_name}</b> перевёл вас в ученики группы <b>{school_name}</b>.\n\nВы остаётесь в группе, но больше не ведёте в ней сессии."
+    body: "🏛 <b>{actor_name}</b> перевёл вас в клиенты группы <b>{school_name}</b>.\n\nВы остаётесь в группе, но больше не ведёте в ней сессии."
     button_text: "Открыть группу"
   email:
     subject: "Вы больше не мастер группы"
-    body: "{actor_name} перевёл вас в ученики группы «{school_name}».\n\nВы остаётесь в группе, но больше не ведёте в ней сессии.\n\nПодробности — в приложении Goodo."
+    body: "{actor_name} перевёл вас в клиенты группы «{school_name}».\n\nВы остаётесь в группе, но больше не ведёте в ней сессии.\n\nПодробности — в приложении Goodo."
 
 # variables: actor_name, school_name
 school.master_verification_required:

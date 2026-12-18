@@ -162,3 +162,12 @@ rollout (`accepts.texts`, `python -m app.validate payments <dir>`). The contract
 
 `comms validate --texts comms` and `comms validate --profile <velo profile> --texts comms` (comms 4.4), and
 `validate-texts` of velo (above). velo CI runs them on the pinned tag.
+
+### `ui/` and `comms/`: "client" instead of "student" (FE-480)
+
+Owner decision of 17.12: in Goodo nobody is a "student" (ru ученик, uk учень, en student); the person is a "client"
+(ru клиент, uk клієнт, en client), in the UI and in every channel of the messages. This replaces the wording of the
+two sections above where they say "учеников" / "учнів" / "student": the rule "of students" now reads "of clients", and
+the master's groups are "Группы клиентов" / "Групи клієнтів" / "Client groups". The sections stay as the history of the
+rule. Keys the package did not override before are added (see `CHANGELOG.md`, 0.11.11); a new velo key that says
+"ученик" / "учень" / "student" needs an override here.

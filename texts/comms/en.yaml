@@ -336,14 +336,14 @@ support.translation_unavailable:
 prompt.leave_review:
   in_app:
     title: "How was your session?"
-    body: "You attended “{practice_title}” with {master_name}. Leave a review and help other students."
+    body: "You attended “{practice_title}” with {master_name}. Leave a review and help other clients."
   telegram:
     title: "How was your session?"
-    body: "📝 You attended <b>{practice_title}</b> with {master_name}.\n\nTap to leave a review and help other students."
+    body: "📝 You attended <b>{practice_title}</b> with {master_name}.\n\nTap to leave a review and help other clients."
     button_text: "Leave a review"
   email:
     subject: "How was your session?"
-    body: "You attended “{practice_title}” with {master_name}.\n\nLeave a review and help other students.\n\nUnsubscribe from Goodo emails like this: {unsubscribe_url}"
+    body: "You attended “{practice_title}” with {master_name}.\n\nLeave a review and help other clients.\n\nUnsubscribe from Goodo emails like this: {unsubscribe_url}"
 
 # variables: practice_title, unsubscribe_url
 prompt.leave_feedback:
@@ -496,14 +496,14 @@ school.master_offered:
 school.member_demoted:
   in_app:
     title: "You are no longer a master of the group"
-    body: "{actor_name} made you a student of “{school_name}”. You stay in the group, but no longer teach in it."
+    body: "{actor_name} made you a client of “{school_name}”. You stay in the group, but no longer teach in it."
   telegram:
     title: "You are no longer a master of the group"
-    body: "🏛 <b>{actor_name}</b> made you a student of <b>{school_name}</b>.\n\nYou stay in the group, but no longer teach in it."
+    body: "🏛 <b>{actor_name}</b> made you a client of <b>{school_name}</b>.\n\nYou stay in the group, but no longer teach in it."
     button_text: "Open group"
   email:
     subject: "You are no longer a master of the group"
-    body: "{actor_name} made you a student of “{school_name}”.\n\nYou stay in the group, but no longer teach in it.\n\nDetails are in the Goodo app."
+    body: "{actor_name} made you a client of “{school_name}”.\n\nYou stay in the group, but no longer teach in it.\n\nDetails are in the Goodo app."
 
 # variables: actor_name, school_name
 school.master_verification_required:
