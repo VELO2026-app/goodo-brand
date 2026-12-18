@@ -15,7 +15,8 @@
       }
     },
     "adminMasters": {
-      "practicesStat": "Sessions"
+      "practicesStat": "Sessions",
+      "studentsStat": "Clients"
     },
     "adminSupport": {
       "categories": {
@@ -107,7 +108,14 @@
       "cardTabs": {
         "practices": "Sessions"
       },
-      "practicesEmpty": "This master has no sessions yet"
+      "practicesEmpty": "This master has no sessions yet",
+      "actions": {
+        "copyStudentsLink": "Copy the “My clients” link"
+      },
+      "newPractice": {
+        "students": "All of the master’s clients",
+        "noGroups": "The master’s separate client groups cannot be picked in the admin yet."
+      }
     },
     "finance": {
       "prices": {
@@ -221,10 +229,10 @@
   },
   "errors": {
     "style_not_confirmed": "This session style has not been confirmed in your profile yet",
-    "group_in_use": "This student group is the only audience of one of your sessions. Change the session audience first, then delete it.",
+    "group_in_use": "This client group is the only audience of one of your sessions. Change the session audience first, then delete it.",
     "zoom_entry_not_joinable": "This session cannot be joined right now",
     "blocked_by_master": "The master of this session has blocked you",
-    "not_a_student": "This session is only available to the master's students",
+    "not_a_student": "This session is only available to the master's clients",
     "not_in_audience": "This session is not available to you",
     "practice_completed": "This session has already completed — the booking cannot be cancelled",
     "practice_not_found": "Session not found",
@@ -246,7 +254,11 @@
     "master_not_in_school": "This master is not in the group or is not verified",
     "school_not_usable": "The group is unavailable: it is disabled or you are no longer a member",
     "transfer_target_not_member": "A group can only be transferred to a master who is a member of it",
-    "service_kind_in_use": "A session already has this service type: its billing cannot change"
+    "service_kind_in_use": "A session already has this service type: its billing cannot change",
+    "addressee_is_master": "You can’t pick yourself. Pick a client from the list.",
+    "addressee_not_student": "This person is not one of your clients. Pick a client from the list.",
+    "addressee_unavailable": "This person’s access is closed. Pick another client.",
+    "addressee_locked": "The client can’t be changed now: they are booked, a request by link is waiting, or the start time has passed."
   },
   "storeErrors": {
     "bookings": {
@@ -308,10 +320,13 @@
       "submit": "Create the session",
       "validation": {
         "chooseSchool": "Choose a group",
-        "chooseGroup": "Choose at least one student group"
+        "chooseGroup": "Choose at least one client group"
       },
       "error": {
-        "loadGroups": "Failed to load the student groups"
+        "loadGroups": "Failed to load the client groups"
+      },
+      "audience": {
+        "allMyStudents": "All my clients"
       }
     },
     "editPractice": {
@@ -350,7 +365,7 @@
       "nearestOne": "Nearest session",
       "emptyNewMaster": "No data yet — create your first session",
       "emptyUpcoming": "No upcoming sessions",
-      "myGroups": "Student groups"
+      "myGroups": "Client groups"
     },
     "masterInbox": {
       "filter": {
@@ -363,7 +378,8 @@
         "schools": "Groups"
       },
       "events": {
-        "schoolEvents": "Group events"
+        "schoolEvents": "Group events",
+        "studentMessages": "Client messages"
       }
     },
     "masterOnboarding": {
@@ -372,7 +388,7 @@
       },
       "analytics": {
         "text": "The emotional landscape of the participants before and after the session",
-        "title": "AI analytics of the students' state"
+        "title": "AI analytics of the clients' state"
       }
     },
     "masterPracticeDetail": {
@@ -418,15 +434,27 @@
     "masterStudentProfile": {
       "blockMoveText": "The user will be moved to the \"Removed\" list. They will no longer be able to see or book your sessions and will stop receiving your notifications. You can unblock them at any time.",
       "blockedBanner": "The user has been moved to the \"Removed\" list. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
-      "unblockText": "{name} will be able to see your sessions again. Anyone who came only through your link will become your student again once they open the link again.",
+      "unblockText": "{name} will be able to see your sessions again. Anyone who came only through your link will become your client again once they open the link again.",
       "practicesStat": "Sessions",
-      "addToGroup": "Add to a student group",
-      "removeFromGroup": "Remove from the student group"
+      "addToGroup": "Add to a client group",
+      "removeFromGroup": "Remove from the client group",
+      "title": "Client profile",
+      "menuAria": "Client menu",
+      "studentFallback": "Client"
     },
     "masterStudents": {
       "empty": {
-        "text": "They will appear after the first sessions"
-      }
+        "text": "They will appear after the first sessions",
+        "title": "No clients yet"
+      },
+      "toast": {
+        "loadFailed": "Failed to load the clients"
+      },
+      "search": {
+        "aria": "Search for a client"
+      },
+      "moreStudents": "{count} more client | {count} more clients",
+      "title": "My clients"
     },
     "masterCommon": {
       "practicesCount": "Sessions: {n}"
@@ -494,51 +522,109 @@
       "masterOnlyNote": "Only a master granted this right by the administrator can create groups."
     },
     "masterGroups": {
-      "title": "Student groups",
+      "title": "Client groups",
       "tabs": {
-        "groups": "Student groups"
+        "groups": "Client groups"
       },
-      "newAria": "New student group",
+      "newAria": "New client group",
       "toast": {
-        "loadFailed": "Failed to load the student groups"
+        "loadFailed": "Failed to load the client groups"
+      },
+      "empty": {
+        "text": "Create the first client group"
+      },
+      "systemNames": {
+        "students": "Clients"
       }
     },
     "masterGroupCreate": {
-      "title": "New student group",
-      "submit": "Create student group",
+      "title": "New client group",
+      "submit": "Create client group",
       "validation": {
-        "enterName": "Enter the student group name"
+        "enterName": "Enter the client group name"
       },
       "toast": {
-        "created": "The student group has been created",
-        "createFailed": "Failed to create the student group"
+        "created": "The client group has been created",
+        "createFailed": "Failed to create the client group"
       }
     },
     "groupJoin": {
-      "addedToast": "You have been added to the \"{name}\" student group",
-      "cannotJoin": "You will not be able to join this student group."
+      "addedToast": "You have been added to the \"{name}\" client group",
+      "cannotJoin": "You will not be able to join this client group."
     },
     "masterGroupDetail": {
       "toast": {
-        "renameFailed": "Failed to rename the student group",
-        "deleteFailed": "Failed to delete the student group"
+        "renameFailed": "Failed to rename the client group",
+        "deleteFailed": "Failed to delete the client group"
       },
       "rename": {
-        "deleteConfirm": "Delete the student group \"{name}\"? Members will return to the \"Students\" group.",
+        "deleteConfirm": "Delete the client group \"{name}\"? Members will return to the \"Clients\" group.",
         "title": "{name}"
       },
-      "notFound": "Student group not found",
-      "inviteCta": "Invite to the student group",
-      "deleteCta": "Delete the student group",
-      "menuAria": "Student group menu",
+      "notFound": "Client group not found",
+      "inviteCta": "Invite to the client group",
+      "deleteCta": "Delete the client group",
+      "menuAria": "Client group menu",
       "fields": {
-        "namePlaceholder": "Student group name"
+        "namePlaceholder": "Client group name"
+      },
+      "search": {
+        "placeholder": "Search for a client...",
+        "aria": "Search for a client"
+      },
+      "empty": {
+        "addFirst": "Add the first client"
       }
     },
     "personal": {
       "toggle": "Personal session",
       "heroFor": "Personal session for {name}",
-      "heroNobody": "Personal session · no student picked"
+      "heroNobody": "Personal session · no client picked",
+      "hint": "For one client, one place. Your other clients won’t see it.",
+      "choose": "Pick a client",
+      "noStudents": "You have no clients yet. Send your invite link: whoever opens it will appear in this list.",
+      "locked": "The client is already booked or the start time has passed, so they can’t be changed.",
+      "nobody": "No client picked"
+    },
+    "masterMessages": {
+      "empty": {
+        "text": "Conversations with your clients will appear here",
+        "hint": "Clients write to you from your profile page"
+      },
+      "peerFallback": "Client"
+    },
+    "studentInvite": {
+      "hint": "Send the link to your chat or group — everyone who follows it becomes your client",
+      "resetConfirm": "Reset the link? The old one will stop working. Those who have already followed it stay your clients."
+    },
+    "studentJoin": {
+      "title": "You are now a client of",
+      "restricted": {
+        "text": "You cannot become this master's client."
+      },
+      "own": {
+        "text": "Send it to the people you want to invite as clients."
+      }
+    },
+    "masterChat": {
+      "peerFallback": "Client"
+    },
+    "personalLink": {
+      "create": {
+        "student": "From my clients",
+        "hint": "For someone who isn't one of your clients yet. You'll get the link after you create it."
+      },
+      "request": {
+        "hint": "The request came by your personal link. If you approve it, this person becomes one of your clients."
+      }
+    },
+    "shareMessage": {
+      "students": "{name} invites you to become their client\n{link}",
+      "studentsUnnamed": "You are invited to become a client\n{link}"
+    },
+    "masterSummary": {
+      "allWell": "All clients are doing well",
+      "checkedOf": "Clients checked: {shown} of {total}"
     }
   },
   "filters": {
@@ -565,7 +651,8 @@
     "loadFailed": "Failed to load the session",
     "audience": {
       "schools": "Groups",
-      "groups": "Student groups"
+      "groups": "Client groups",
+      "students": "All clients"
     }
   },
   "shared": {
@@ -582,19 +669,20 @@
       "after": "After the session"
     },
     "components": {
-      "addFailed": "Failed to add to the student group",
-      "removeFailed": "Failed to remove from the student group",
-      "pickGroup": "Choose at least one student group"
+      "addFailed": "Failed to add to the client group",
+      "removeFailed": "Failed to remove from the client group",
+      "pickGroup": "Choose at least one client group"
     },
     "groups": {
-      "addTitle": "Add to a student group",
-      "choose": "Choose a student group",
-      "empty": "No student groups yet",
-      "removeToggle": "Remove from the current student group",
-      "removeTitle": "Remove from a student group",
-      "removeCurrent": "Remove from the current student group",
-      "removeSelected": "Remove from the selected student groups",
-      "removeAll": "Remove from all student groups"
+      "addTitle": "Add to a client group",
+      "choose": "Choose a client group",
+      "empty": "No client groups yet",
+      "removeToggle": "Remove from the current client group",
+      "removeTitle": "Remove from a client group",
+      "removeCurrent": "Remove from the current client group",
+      "removeSelected": "Remove from the selected client groups",
+      "removeAll": "Remove from all client groups",
+      "autoMove": "The member is moved to the \"Clients\" group automatically"
     }
   },
   "admin": {
@@ -648,12 +736,12 @@
         },
         "restrict": {
           "blockedByMaster": "The master has restricted your access to this session",
-          "studentsOnly": "This session is only available to the master's students",
+          "studentsOnly": "This session is only available to the master's clients",
           "groupOnly": "You are not among those this session is open to"
         },
         "windowClosedHint": "Check-in is closed — the session has already started",
         "start": "Start the session",
-        "restrictGroupNames": "You are not in the \"{names}\" student group"
+        "restrictGroupNames": "You are not in the \"{names}\" client group"
       },
       "schoolPage": {
         "tabs": {
@@ -745,8 +833,11 @@
         "createPractice": "Create a session",
         "practicesLabel": "Session | Sessions",
         "toast": {
-          "roleChanged": "Role changed: the member is now a student of the group",
+          "roleChanged": "Role changed: the member is now a client of the group",
           "alreadyLeftSchool": "The master is no longer in the group"
+        },
+        "role": {
+          "student": "Client"
         }
       },
       "myBookings": {
@@ -792,23 +883,37 @@
         "unavailable": "The group is unavailable",
         "backToSchool": "To the group",
         "title": "Group analytics",
-        "membersLine": "People came, out of {n} in the group"
+        "membersLine": "People came, out of {n} in the group",
+        "studentsLine": "Clients: {n}"
       },
       "schoolStudentProfile": {
         "toast": {
-          "blockedHint": "The student has been moved to the “Removed” list. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
-          "alreadyLeftSchool": "The student is no longer in the group"
+          "blockedHint": "The client has been moved to the “Removed” list. If they broke the rules — for example, missed a session or behaved inappropriately — you can report it to support.",
+          "alreadyLeftSchool": "The client is no longer in the group",
+          "blocked": "The client has been blocked",
+          "blockFailed": "Failed to block the client"
         },
-        "blockText": "The student will be moved to the “Removed” list. They will no longer be able to see the group's sessions. You can unblock them at any time.",
+        "blockText": "The client will be moved to the “Removed” list. They will no longer be able to see the group's sessions. You can unblock them at any time.",
         "practicesStat": "Sessions",
         "unavailableHint": "They may have left the group or been removed.",
         "offer": {
-          "cancelText": "The member will remain a student of the group. You can offer them the master role again."
+          "cancelText": "The member will remain a client of the group. You can offer them the master role again."
         },
         "masterOffer": {
           "awaitingVerification": "The member needs to pass the platform master review. Once approved, they will be able to accept the group's offer.",
-          "verified": "The member is confirmed as a platform master. They will become a master of the group when they accept the offer."
-        }
+          "verified": "The member is confirmed as a platform master. They will become a master of the group when they accept the offer.",
+          "awaitingNote": "Until the offer is accepted, they remain a client. There is no deadline."
+        },
+        "role": {
+          "student": "Client"
+        },
+        "block": {
+          "confirmTitle": "Block this client?"
+        },
+        "unavailable": "The client is unavailable",
+        "backToStudents": "To the clients list",
+        "title": "Client",
+        "actionsAria": "Actions for the client"
       },
       "timezoneSettings": {
         "note": "Session times will be shown in the selected time zone"
@@ -845,11 +950,19 @@
           "empty": "A member becomes a master of the group after accepting the curator's offer."
         },
         "students": {
-          "empty": "Students appear in the group after joining via the invite link."
+          "empty": "Clients appear in the group after joining via the invite link."
         },
         "empty": {
           "masters": "No masters in the group yet",
-          "students": "No students in the group yet"
+          "students": "No clients in the group yet",
+          "searchStudent": "Search clients..."
+        },
+        "tabs": {
+          "students": "Clients"
+        },
+        "roleStudent": "Client",
+        "loadFailed": {
+          "students": "Failed to load the clients"
         }
       },
       "schools": {
@@ -868,12 +981,15 @@
           "text": "You can join a group via a link from a curator."
         },
         "title": "My groups"
+      },
+      "practiceUnavailable": {
+        "text": "It may be open to the master's clients only. Ask the master for an invitation."
       }
     }
   },
   "audience": {
     "noSchools": "No groups available to choose from.",
-    "noGroups": "No student groups yet. Create a group on the \"Student groups\" screen."
+    "noGroups": "No client groups yet. Create a group on the \"Client groups\" screen."
   },
   "transfer": {
     "sentTo": "The offer to transfer the group has been sent to {name}. Until it is accepted, it can be cancelled.",
@@ -881,6 +997,7 @@
     "acceptFailed": "Failed to accept the group"
   },
   "school": {
-    "loadFailed": "Failed to load the groups"
+    "loadFailed": "Failed to load the groups",
+    "students": "{n} client | {n} clients"
   }
 }

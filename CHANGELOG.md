@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.11.11 (prepared; the tag waits for the owner)
+
+FE-480 (https://linear.app/velo-space/issue/FE-480): **Goodo says "client", not "student".** `texts/ui/` and
+`texts/comms/` only; `skin/` is the 0.10.0 one (contract `2.8`), `seeds/` the 0.11.8 one, `texts/payments/` the 0.11.4
+one. Owner decision of 17.12: for psychological help the word "student" does not fit; "My students" is "My clients".
+
+- Words, per language: ru ученик/ученики/учеников -> клиент/клиенты/клиентов; uk учень/учні/учнів -> клієнт/клієнти/
+  клієнтів; en student/students -> client/clients. Cases follow the stem (ученикам -> клиентам, учнем -> клієнтом).
+- `texts/ui/{ru,uk,en}.json`: 51 strings that the package already had are reworded ("Группы клиентов" / "Групи
+  клієнтів" / "Client groups", the system group "Клиенты", the unblock and block texts, the group errors).
+- `texts/ui/{ru,uk,en}.json`: 63 keys are new in each language, because the package did not override them and velo's
+  catalog says "ученик" / "учень" / "student" there: `masterScreens.masterStudents.*` ("Мои клиенты"),
+  `masterScreens.masterGroups.systemNames.students`, `masterScreens.masterStudentProfile.*`, `masterScreens.personal.*`,
+  `masterScreens.personalLink.*`, `masterScreens.shareMessage.*`, `masterScreens.studentInvite.*`,
+  `masterScreens.studentJoin.*`, `masterScreens.masterChat|masterMessages|masterGroupDetail|masterSummary|
+  masterNotifications`, `errors.addressee_*`, `practice.audience.students`, `school.students`, `shared.groups.autoMove`,
+  `masterScreens.createPractice.audience.allMyStudents`, `masterScreens.masterGroups.empty.text`,
+  `user.screens.practiceUnavailable.text`, `user.screens.school*` and `user.screens.masterPublic.role.student`, and four admin
+  keys (`adminScreens.adminMasters.studentsStat`, `console.masters.actions.copyStudentsLink`,
+  `console.masters.newPractice.noGroups`, `console.masters.newPractice.students`). The plural keys keep their three forms.
+- `texts/comms/{ru,uk,en}.yaml`: the review request ("help other clients") and the notice that a group member became a
+  client of the group, in the three channels each.
+- Keys, placeholders and the plural separators are unchanged; "компания" for B2B and "группа" are not touched.
+- uk comms: "перевів вас у клієнти" (у, not в) in the three channels of `school.member_demoted`. en: "Search for a
+  client", "Create the first client group".
+- **Asks of velo.** All 63 new keys exist in velo's catalogs (`deploy-machine`, checked with `validate-texts.mjs`: 0
+  problems); a velo without one of them reports an unknown key. No new key is needed from velo.
+- In the finance columns of the admin "Клиент" means the payer; kept on purpose.
+- Not changed: `seeds/demo.json` (the field names `students` / `student` are data keys, not shown text).
+
 ## 0.11.10 (prepared; the tag waits for the orchestrator)
 
 FE-478 (https://linear.app/velo-space/issue/FE-478), the Goodo part of velo's PR #455: **the personal session says
