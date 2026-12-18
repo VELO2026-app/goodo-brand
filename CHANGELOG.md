@@ -16,11 +16,18 @@ one. Owner decision of 17.12: for psychological help the word "student" does not
   `masterScreens.personalLink.*`, `masterScreens.shareMessage.*`, `masterScreens.studentInvite.*`,
   `masterScreens.studentJoin.*`, `masterScreens.masterChat|masterMessages|masterGroupDetail|masterSummary|
   masterNotifications`, `errors.addressee_*`, `practice.audience.students`, `school.students`, `shared.groups.autoMove`,
-  `user.screens.school*` and `user.screens.masterPublic.role.student`, and five admin keys (`adminScreens.adminMasters`,
-  `console.masters.*`). The plural keys keep their three forms.
+  `masterScreens.createPractice.audience.allMyStudents`, `masterScreens.masterGroups.empty.text`,
+  `user.screens.practiceUnavailable.text`, `user.screens.school*` and `user.screens.masterPublic.role.student`, and four admin
+  keys (`adminScreens.adminMasters.studentsStat`, `console.masters.actions.copyStudentsLink`,
+  `console.masters.newPractice.noGroups`, `console.masters.newPractice.students`). The plural keys keep their three forms.
 - `texts/comms/{ru,uk,en}.yaml`: the review request ("help other clients") and the notice that a group member became a
   client of the group, in the three channels each.
 - Keys, placeholders and the plural separators are unchanged; "компания" for B2B and "группа" are not touched.
+- uk comms: "перевів вас у клієнти" (у, not в) in the three channels of `school.member_demoted`. en: "Search for a
+  client", "Create the first client group".
+- **Asks of velo.** All 63 new keys exist in velo's catalogs (`deploy-machine`, checked with `validate-texts.mjs`: 0
+  problems); a velo without one of them reports an unknown key. No new key is needed from velo.
+- In the finance columns of the admin "Клиент" means the payer; kept on purpose.
 - Not changed: `seeds/demo.json` (the field names `students` / `student` are data keys, not shown text).
 
 ## 0.11.10 (prepared; the tag waits for the orchestrator)

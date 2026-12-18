@@ -123,6 +123,12 @@ Version 0.11.10 changes `texts/ui/` only (velo FE-478): three strings of the per
 with the velo of FE-478 (see CHANGELOG). `skin/` is the 0.10.0 one (contract `2.8`), `texts/comms/` and `seeds/` the
 0.11.8 ones, `texts/payments/` the 0.11.4 one.
 
+Version 0.11.11 changes `texts/ui/` and `texts/comms/` (velo FE-480): in Goodo nobody is a "student", the person is a
+"client" (ru клиент, uk клієнт, en client): 51 strings reworded and 63 keys added that the package did not override.
+It asks nothing new of velo. `skin/` is the 0.10.0 one (contract `2.8`), `seeds/` the 0.11.8 one, `texts/payments/` the
+0.11.4 one. In the finance columns of the admin, "Клиент" means the payer; that is deliberate. uk above all wants a
+native reader.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from

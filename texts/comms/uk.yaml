@@ -496,14 +496,14 @@ school.master_offered:
 school.member_demoted:
   in_app:
     title: "Ви більше не майстер групи"
-    body: "{actor_name} перевів вас в клієнти групи «{school_name}». Ви залишаєтеся в групі, але більше не ведете в ній сесії."
+    body: "{actor_name} перевів вас у клієнти групи «{school_name}». Ви залишаєтеся в групі, але більше не ведете в ній сесії."
   telegram:
     title: "Ви більше не майстер групи"
-    body: "🏛 <b>{actor_name}</b> перевів вас в клієнти групи <b>{school_name}</b>.\n\nВи залишаєтеся в групі, але більше не ведете в ній сесії."
+    body: "🏛 <b>{actor_name}</b> перевів вас у клієнти групи <b>{school_name}</b>.\n\nВи залишаєтеся в групі, але більше не ведете в ній сесії."
     button_text: "Відкрити групу"
   email:
     subject: "Ви більше не майстер групи"
-    body: "{actor_name} перевів вас в клієнти групи «{school_name}».\n\nВи залишаєтеся в групі, але більше не ведете в ній сесії.\n\nПодробиці — у застосунку Goodo."
+    body: "{actor_name} перевів вас у клієнти групи «{school_name}».\n\nВи залишаєтеся в групі, але більше не ведете в ній сесії.\n\nПодробиці — у застосунку Goodo."
 
 # variables: actor_name, school_name
 school.master_verification_required:

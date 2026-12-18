@@ -451,7 +451,7 @@
         "loadFailed": "Failed to load the clients"
       },
       "search": {
-        "aria": "Search a client"
+        "aria": "Search for a client"
       },
       "moreStudents": "{count} more client | {count} more clients",
       "title": "My clients"
@@ -531,7 +531,7 @@
         "loadFailed": "Failed to load the client groups"
       },
       "empty": {
-        "text": "Create the first group of clients"
+        "text": "Create the first client group"
       },
       "systemNames": {
         "students": "Clients"
@@ -569,8 +569,8 @@
         "namePlaceholder": "Client group name"
       },
       "search": {
-        "placeholder": "Search a client...",
-        "aria": "Search a client"
+        "placeholder": "Search for a client...",
+        "aria": "Search for a client"
       },
       "empty": {
         "addFirst": "Add the first client"

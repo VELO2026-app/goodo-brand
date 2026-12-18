@@ -74,6 +74,21 @@ word replaced everywhere: the other withdrawal strings of velo stay. The label b
 console shows the same words; the participant's own topic `supportTopics.payment` ("… / транзакцией") is velo's and
 stays.
 
+### `ui/` and `comms/`: "client" instead of "student" (FE-480)
+
+Owner decision of 17.12: in Goodo nobody is a "student" (ru ученик, uk учень, en student); the person is a "client"
+(ru клиент, uk клієнт, en client), in the UI and in every channel of the messages. This replaces the wording of the
+sections "student groups" (FE-322) and "of students" (FE-329) where they say "учеников" / "учнів" / "student": the rule "of students" now reads "of clients", and
+the master's groups are "Группы клиентов" / "Групи клієнтів" / "Client groups". The sections stay as the history of the
+rule. Keys the package did not override before are added (see `CHANGELOG.md`, 0.11.11); a new velo key that says
+"ученик" / "учень" / "student" needs an override here.
+
+In the finance columns of the admin screens "Клиент" / "Клієнт" / "Client" means the payer (the column
+`…columns.client`, with the values "Компания" / "Частный"). That is deliberate, not an overlap to fix.
+
+The words were written by an agent as an editor, **not by Goodo's people**: uk above all wants a native reader. Worth a
+native read: ru "Приглашение в клиенты" / "приглашает вас в свои клиенты" and the uk and en lines of the same keys.
+
 ## `comms/`: the message templates
 
 The form is the one the profile's `templates/<lang>.yaml` had: `{type: {channel: {field: str}}}`. Since comms 4.4
@@ -162,12 +177,3 @@ rollout (`accepts.texts`, `python -m app.validate payments <dir>`). The contract
 
 `comms validate --texts comms` and `comms validate --profile <velo profile> --texts comms` (comms 4.4), and
 `validate-texts` of velo (above). velo CI runs them on the pinned tag.
-
-### `ui/` and `comms/`: "client" instead of "student" (FE-480)
-
-Owner decision of 17.12: in Goodo nobody is a "student" (ru ученик, uk учень, en student); the person is a "client"
-(ru клиент, uk клієнт, en client), in the UI and in every channel of the messages. This replaces the wording of the
-two sections above where they say "учеников" / "учнів" / "student": the rule "of students" now reads "of clients", and
-the master's groups are "Группы клиентов" / "Групи клієнтів" / "Client groups". The sections stay as the history of the
-rule. Keys the package did not override before are added (see `CHANGELOG.md`, 0.11.11); a new velo key that says
-"ученик" / "учень" / "student" needs an override here.
