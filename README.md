@@ -129,6 +129,11 @@ It asks nothing new of velo. `skin/` is the 0.10.0 one (contract `2.8`), `seeds/
 0.11.4 one. In the finance columns of the admin, "Клиент" means the payer; that is deliberate. uk above all wants a
 native reader.
 
+Version 0.11.12 changes `texts/comms/` and `texts/ui/` (velo BE-398): the messages `practice.edited_by_admin`,
+`practice.cancelled_by_admin`, `practice.deleted_by_admin`, and the key `console.companies.note` is removed (velo
+BE-365). It goes with the velo of BE-398 (see CHANGELOG). `skin/` is the 0.10.0 one (contract `2.8`), `seeds/` the
+0.11.8 one, `texts/payments/` the 0.11.4 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from

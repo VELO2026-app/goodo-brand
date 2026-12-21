@@ -163,7 +163,6 @@
       "kind": {
         "school": "group"
       },
-      "note": "A company is a group with requisites, employees, a session price and invoices.",
       "noteClosed": "A company is a closed group: its members see and book only the sessions of their group.",
       "tabs": {
         "school": "Groups"

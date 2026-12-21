@@ -1,5 +1,32 @@
 # Changelog
 
+## 0.11.12 (prepared; the tag waits for the customer)
+
+BE-398 (https://linear.app/velo-space/issue/BE-398): **the psychologist hears that an administrator changed their
+session, cancelled it or deleted their draft.** `texts/comms/` and `texts/ui/`; `skin/` is the 0.10.0 one (contract
+`2.8`), `seeds/` the 0.11.8 one, `texts/payments/` the 0.11.4 one.
+
+- `texts/comms/{ru,uk,en}.yaml`: three new types right after `practice.created_by_admin` --
+  `practice.edited_by_admin`, `practice.cancelled_by_admin`, `practice.deleted_by_admin` (65 types and the section
+  `oauth` in each sheet; the other 62 types and `oauth` unchanged), each with `in_app` (title, body), `telegram`
+  (title, body, button_text) and `email` (subject, body). Variables: `practice_title`, `scheduled_at`, and
+  `cancelled_count` for the cancellation, whose line is in every channel, as in `practice.cancelled_by_curator`.
+  "Session" for "practice", the brand "Goodo" in the letter's last line, as in the other sheets; the administrator is
+  not named, nor a group. The words were approved by the owner (21.12, the backend line's ruling 83).
+- `texts/ui/{ru,uk,en}.json`: the key `console.companies.note` is removed. velo's BE-365 keeps a company's requisites
+  on the server in every build, the demo build's note went with the demo, and velo's catalog no longer has the key;
+  `console.companies.noteClosed`, the note under the table in every build, stays as this package words it.
+- Checked with comms v4.6.0 (`e4a8fe0d`) and velo's `backend/scripts/check_comms_texts.py`, both against velo's
+  profile and texts contract of BE-398 (the three types added): `comms validate --profile <that profile> --texts
+  texts/comms --languages en,ru,uk` says "good", `check_comms_texts.py` finds 0 problems. Against velo's profile of
+  `61da9ba5` (no such types) `check_comms_texts.py` refuses each template in each language (`not a type of the
+  profile`); that velo of BE-398 with the package 0.11.11 is refused too (`no template`). velo's
+  `frontend/scripts/validate-texts.mjs` of BE-365: 0 problems; with 0.11.11 it names `console.companies.note` a dead
+  key in each language.
+- **Order of release.** The types come with velo's BE-398. Tag `v0.11.12`, then BE-398 raises velo's pin
+  (`.github/brand-skins.json`, tag and sha) in the same commit as the types: either one without the other leaves
+  velo's CI `comms-texts` red. The instance's passport takes this tag together with that velo.
+
 ## 0.11.11 (prepared; the tag waits for the owner)
 
 FE-480 (https://linear.app/velo-space/issue/FE-480): **Goodo says "client", not "student".** `texts/ui/` and

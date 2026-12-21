@@ -676,6 +676,45 @@ practice.created_by_admin:
     subject: "Адміністратор створив і опублікував сесію від вашого імені"
     body: "Адміністратор створив і опублікував від вашого імені сесію «{practice_title}» ({scheduled_at}).\n\nПодробиці — у застосунку Goodo."
 
+# variables: practice_title, scheduled_at
+practice.edited_by_admin:
+  in_app:
+    title: "Адміністратор змінив вашу сесію"
+    body: "Адміністратор змінив вашу сесію «{practice_title}» ({scheduled_at}). Перевірте, чи все правильно."
+  telegram:
+    title: "Адміністратор змінив вашу сесію"
+    body: "✏️ Адміністратор змінив вашу сесію <b>{practice_title}</b> ({scheduled_at}).\n\nПеревірте, чи все правильно."
+    button_text: "Відкрити сесію"
+  email:
+    subject: "Адміністратор змінив вашу сесію"
+    body: "Адміністратор змінив вашу сесію «{practice_title}» ({scheduled_at}).\n\nПеревірте, чи все правильно.\n\nПодробиці — у застосунку Goodo."
+
+# variables: practice_title, scheduled_at, cancelled_count
+practice.cancelled_by_admin:
+  in_app:
+    title: "Вашу сесію скасовано"
+    body: "Сесію «{practice_title}» ({scheduled_at}) скасував адміністратор. Скасовано занять: {cancelled_count}. Учасникам повернено оплату."
+  telegram:
+    title: "Вашу сесію скасовано"
+    body: "❌ Сесію <b>{practice_title}</b> {scheduled_at} скасував адміністратор.\nСкасовано занять: {cancelled_count}\n\n💰 Учасникам повернено оплату."
+    button_text: "Відкрити сесію"
+  email:
+    subject: "Вашу сесію скасовано"
+    body: "Сесію «{practice_title}» {scheduled_at} скасував адміністратор.\nСкасовано занять: {cancelled_count}\n\nУчасникам повернено оплату.\n\nПодробиці — у застосунку Goodo."
+
+# variables: practice_title, scheduled_at
+practice.deleted_by_admin:
+  in_app:
+    title: "Адміністратор видалив вашу чернетку"
+    body: "Адміністратор видалив вашу чернетку «{practice_title}» ({scheduled_at}). Чернетка більше недоступна."
+  telegram:
+    title: "Адміністратор видалив вашу чернетку"
+    body: "🗑 Адміністратор видалив вашу чернетку <b>{practice_title}</b> ({scheduled_at}).\n\nЧернетка більше недоступна."
+    button_text: "Відкрити мої сесії"
+  email:
+    subject: "Адміністратор видалив вашу чернетку"
+    body: "Адміністратор видалив вашу чернетку «{practice_title}» ({scheduled_at}).\n\nЧернетка більше недоступна.\n\nПодробиці — у застосунку Goodo."
+
 # variables: master_name, practice_title, scheduled_at
 practice.one_on_one_assigned:
   in_app:

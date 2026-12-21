@@ -676,6 +676,45 @@ practice.created_by_admin:
     subject: "An administrator created and published a session for you"
     body: "An administrator created and published the session “{practice_title}” ({scheduled_at}) on your behalf.\n\nDetails are in the Goodo app."
 
+# variables: practice_title, scheduled_at
+practice.edited_by_admin:
+  in_app:
+    title: "An administrator changed your session"
+    body: "An administrator changed your session “{practice_title}” ({scheduled_at}). Check that everything is right."
+  telegram:
+    title: "An administrator changed your session"
+    body: "✏️ An administrator changed your session <b>{practice_title}</b> ({scheduled_at}).\n\nCheck that everything is right."
+    button_text: "Open session"
+  email:
+    subject: "An administrator changed your session"
+    body: "An administrator changed your session “{practice_title}” ({scheduled_at}).\n\nCheck that everything is right.\n\nDetails are in the Goodo app."
+
+# variables: practice_title, scheduled_at, cancelled_count
+practice.cancelled_by_admin:
+  in_app:
+    title: "Your session was cancelled"
+    body: "Session “{practice_title}” ({scheduled_at}) was cancelled by an administrator. Sessions cancelled: {cancelled_count}. Participants have been refunded."
+  telegram:
+    title: "Your session was cancelled"
+    body: "❌ Session <b>{practice_title}</b> {scheduled_at} was cancelled by an administrator.\nSessions cancelled: {cancelled_count}\n\n💰 Participants have been refunded."
+    button_text: "Open session"
+  email:
+    subject: "Your session was cancelled"
+    body: "Session “{practice_title}” {scheduled_at} was cancelled by an administrator.\nSessions cancelled: {cancelled_count}\n\nParticipants have been refunded.\n\nDetails are in the Goodo app."
+
+# variables: practice_title, scheduled_at
+practice.deleted_by_admin:
+  in_app:
+    title: "An administrator deleted your draft"
+    body: "An administrator deleted your draft “{practice_title}” ({scheduled_at}). The draft is no longer available."
+  telegram:
+    title: "An administrator deleted your draft"
+    body: "🗑 An administrator deleted your draft <b>{practice_title}</b> ({scheduled_at}).\n\nThe draft is no longer available."
+    button_text: "Open my sessions"
+  email:
+    subject: "An administrator deleted your draft"
+    body: "An administrator deleted your draft “{practice_title}” ({scheduled_at}).\n\nThe draft is no longer available.\n\nDetails are in the Goodo app."
+
 # variables: master_name, practice_title, scheduled_at
 practice.one_on_one_assigned:
   in_app:
