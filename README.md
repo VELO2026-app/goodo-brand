@@ -134,6 +134,11 @@ Version 0.11.12 changes `texts/comms/` and `texts/ui/` (velo BE-398): the messag
 BE-365). It goes with the velo of BE-398 (see CHANGELOG). `skin/` is the 0.10.0 one (contract `2.8`), `seeds/` the
 0.11.8 one, `texts/payments/` the 0.11.4 one.
 
+Version 0.11.13 changes `skin/` only (velo FE-245, the contrast values of DSGN-37): the text of the "free places" pill
+`velo.blue.400` is `#345778` (5.24:1 on the lavender `#D8D2FF`), and the falling delta and the "no places" value
+`velo.pink.500` is `#B84257` (5.31:1 on white). White on the green fill `#00AE69` stays (2.89:1, owner decision of
+21.12). The contract stays `2.8`; `texts/` is the 0.11.12 one, `seeds/` the 0.11.8 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from

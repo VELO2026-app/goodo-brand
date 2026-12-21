@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.11.13 (prepared; the tag waits for the owner)
+
+FE-245 (https://linear.app/velo-space/issue/FE-245): **the Goodo status colors hold WCAG AA contrast**, with the
+designer's values of 15.12 in DSGN-37 (https://linear.app/velo-space/issue/DSGN-37), approved by the owner on 21.12.
+`skin/` only; the contract stays `2.8`. `texts/` is the 0.11.12 one, `seeds/` the 0.11.8 one, `texts/payments/` the
+0.11.4 one.
+
+- `skin/tokens/skin.tokens.json`: `velo.blue.400` `#70A8C8` -> `#345778`, the text of the "free places" pill on the
+  lavender `velo.blue.100` `#D8D2FF` (1.79:1 -> 5.24:1); `velo.pink.500` is new, `#B84257` (velo's core keeps
+  `#d66674`), the falling delta of the statistics and the "no places" value on white (3.49:1 -> 5.31:1). The analytics
+  color `velo.analytics.neutral` keeps `#70A8C8`: it is its own token.
+- White on the green fill `#00AE69` (the booking button "Записатися", the success toast) stays at 2.89:1: owner
+  decision of 21.12; velo's accessibility check lists it as a decision.
+- Checked with velo's `frontend/scripts/validate-skin.mjs` of `deploy-machine` (`5f581234`): 0 fails, 0 warnings.
+  velo's axe check (`frontend/e2e/a11y/`) on a build of this package with the velo of FE-252, on a seeded backend: 97
+  screens, 0 open violations with the allowlist of that velo.
+- **Order of release.** The package is read by the velo of today (contract `2.8`). Tag `v0.11.13`, the PR of FE-252
+  raises velo's pin (`.github/brand-skins.json`), then the instance passport moves to this tag after that velo is
+  deployed.
+
 ## 0.11.12 (prepared; the tag waits for the customer)
 
 BE-398 (https://linear.app/velo-space/issue/BE-398): **the psychologist hears that an administrator changed their

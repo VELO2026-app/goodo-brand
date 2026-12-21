@@ -37,6 +37,8 @@ out of it. The set is whole or absent: velo refuses four icons of five.
 | lavender | `#B1A5FF` | illustrations, analytics "not great" |
 | done | `#A1E0C7` on `#005409` | paid / done badge |
 | green | `#00AE69` | check mark, analytics "good" |
+| steel blue | `#345778` on lavender `#D8D2FF` | the "free places" pill (`velo.blue.400`, DSGN-37) |
+| raspberry | `#B84257` | the falling delta and "no places" (`velo.pink.500`, DSGN-37) |
 
 Background: `assets/bg/background.png` is the mint to lavender gradient with a 50 %
 white veil (pastel), as in the Goodo App Calendar screen. Content rail
