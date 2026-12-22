@@ -715,45 +715,6 @@ practice.deleted_by_admin:
     subject: "Администратор удалил ваш черновик"
     body: "Администратор удалил ваш черновик «{practice_title}» ({scheduled_at}).\n\nЧерновик больше недоступен.\n\nПодробности — в приложении Goodo."
 
-# variables: master_name, practice_title
-practice.moved_to_zoom:
-  in_app:
-    title: "Сессия продолжится в Zoom"
-    body: "Сессия «{practice_title}» продолжится в Zoom. Нажмите «Войти»."
-  telegram:
-    title: "Сессия продолжится в Zoom"
-    body: "🔁 Сессия <b>{practice_title}</b> продолжится в Zoom.\n\nНажмите «Войти»."
-    button_text: "Открыть сессию"
-  email:
-    subject: "Сессия продолжится в Zoom"
-    body: "Сессия «{practice_title}» продолжится в Zoom.\n\nНажмите «Войти» в приложении Goodo."
-
-# variables: master_name, practice_title
-practice.moved_to_zoom_admins:
-  in_app:
-    title: "Сессию перенесли в Zoom"
-    body: "Сессию «{practice_title}» психолога {master_name} перенесли в Zoom."
-  telegram:
-    title: "Сессию перенесли в Zoom"
-    body: "🔁 Сессию <b>{practice_title}</b> психолога {master_name} перенесли в Zoom."
-    button_text: "Открыть сессию"
-  email:
-    subject: "Сессию перенесли в Zoom"
-    body: "Сессию «{practice_title}» психолога {master_name} перенесли в Zoom."
-
-# variables: master_name, practice_title
-practice.zoom_busy_admins:
-  in_app:
-    title: "Zoom занят"
-    body: "Сессию «{practice_title}» психолога {master_name} не удалось перенести в Zoom: Zoom занят другой сессией."
-  telegram:
-    title: "Zoom занят"
-    body: "⛔ Сессию <b>{practice_title}</b> психолога {master_name} не удалось перенести в Zoom: Zoom занят другой сессией."
-    button_text: "Открыть сессию"
-  email:
-    subject: "Zoom занят"
-    body: "Сессию «{practice_title}» психолога {master_name} не удалось перенести в Zoom: Zoom занят другой сессией."
-
 # variables: master_name, practice_title, scheduled_at
 practice.one_on_one_assigned:
   in_app:
