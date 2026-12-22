@@ -159,6 +159,10 @@ of the console, the note and the consent of step 3 of the master's application, 
 15 keys per language in `texts/ui/`, the same words as velo-brand's. A velo of BE-137 with an older tag shows the keys'
 paths; a velo without it already takes the note and the consent of step 3, which its core still has.
 
+Version 0.11.17 changes `texts/ui/` only (velo FE-197): the words of the call screen of a practice on meet, the group
+`user.screens.meetCall`, 77 keys per language; the words are velo-brand 0.7.1's with "сессия" for "практика". On a velo
+without FE-197 they are dead keys. The rest is the 0.11.16 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
