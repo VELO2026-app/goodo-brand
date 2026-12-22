@@ -154,6 +154,11 @@ velo lists such keys in `frontend/src/locales/brand-keys.json`), so a velo of BE
 paths. The words are velo's gold ones: Goodo's rules ("сессия", "группа") do not meet them. `skin/` is the 0.11.13 one
 (contract `2.8`), `texts/comms/` the 0.11.12 one, `seeds/` the 0.11.8 one, `texts/payments/` the 0.11.4 one.
 
+Version 0.11.16 also holds the texts of a master's education documents (velo BE-137, BE-338): the labels of two settings
+of the console, the note and the consent of step 3 of the master's application, the fields and messages of a document --
+15 keys per language in `texts/ui/`, the same words as velo-brand's. A velo of BE-137 with an older tag shows the keys'
+paths; a velo without it already takes the note and the consent of step 3, which its core still has.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
