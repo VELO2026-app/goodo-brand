@@ -1,19 +1,50 @@
 # Changelog
 
-## 0.11.26 (prepared; the tag waits for the owner)
+## 0.11.28 (prepared; the tag waits for the owner)
 
 FE-505 (https://linear.app/velo-space/issue/FE-505): **the words of a session that goes on in Zoom when the call does
-not work.** `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/comms/` the
-0.11.20 one, `seeds/` the 0.11.8 one, `texts/payments/` the 0.11.4 one.
+not work.** `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/legal/` the 0.11.26 one, `texts/comms/` the 0.11.20
+one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.11.8 one.
 
 - `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.meetCall.move.` `action`, `lostTitle`, `wait`,
   `askTitle`, `askText`, `zoomBusy`, `inProgress`, `failed`, `refused`, `mayCome` -- the question to the host and its
   refusals, and what a participant is told while the call is down; `user.screens.meetCall.end.moved.` `title`, `text` --
   the session went to Zoom. No key of before is changed.
 - Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-505 branch: 0 problems.
-- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.11.26`. On a velo without
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.11.28`. On a velo without
   FE-505 the twelve keys are dead keys, nothing on screen changes. The velo of FE-505 with an older tag shows the keys'
   paths in the question and in the notice.
+
+## 0.11.27 (prepared; the tag waits for the owner)
+
+FE-194 (https://linear.app/velo-space/issue/FE-194): **the words of the screen that shows a legal document in the app.**
+`texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/legal/` the 0.11.26 one, `texts/comms/` the 0.11.20 one,
+`texts/payments/` the 0.11.4 one, `seeds/` the 0.11.8 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `legal.viewer.*` -- `label`, `meta`, `sample`, `newVersion`,
+  `newVersionSample`, `failed`, `failedHint`, `unavailable`, `unavailableHint`.
+- `texts/README.md`: a version of a document below `1.0` is a draft, and velo marks its text as a sample.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-194 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.11.27`: on a velo without
+  FE-194 the keys are dead keys, nothing on screen changes. The velo of FE-194 with an older tag shows the keys' paths on
+  the screen of a document.
+
+## 0.11.26 (prepared; the tag waits for the owner)
+
+BE-225 (https://linear.app/velo-space/issue/BE-225): **the legal documents of the instance, temporary texts until the lawyer's.**
+`texts/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/ui/` the 0.11.25 one, `texts/comms/` the 0.11.20
+one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.11.8 one.
+
+- `texts/primer-package.yaml`: contract `"1.2"` (it was `"1.1"`).
+- `texts/legal/index.json`, new: the documents, each with its id, set (`user` or `master`), version, `effective_from` and
+  title in ru, uk and en -- `terms` and `privacy` of the user, `master-agreement` of the psychologist; all of version `0.1`.
+- `texts/legal/<id>/<version>/<lang>.md`, new: their texts, nine files, a temporary line each.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of `659a3879` (BE-225): 0 problems.
+- **Order of release.** Needs the velo of BE-225: a velo without it reads contract `1.x` up to `1.1` and refuses this
+  package before the rollout. The velo of BE-225 takes an older package too, with a warning that there are no documents.
+- **A new version of a document** is a new folder and the new `version` in the index; the folder before it goes (one version
+  is in force, the texts before it stay in the history of this repository). Consents are recorded by id and version, so a
+  text is never changed under a version that was released.
 
 ## 0.11.25 (prepared; the tag waits for the owner)
 

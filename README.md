@@ -191,8 +191,14 @@ Version 0.11.24 changes `texts/ui/` only (velo FE-484): the texts of the admins'
 Version 0.11.25 changes `texts/ui/` only (velo FE-448): the texts of the switch of the meetings' platform, Jitsi or Zoom
 (`console.settings.platform`). The rest is the 0.11.24 one.
 
-Version 0.11.26 changes `texts/ui/` only (velo FE-505): the texts of a session that goes on in Zoom when the call does
-not work (`user.screens.meetCall.move`, `user.screens.meetCall.end.moved`). The rest is the 0.11.25 one.
+Version 0.11.26 adds `texts/legal/`, the legal documents of the instance (contract 1.2 of `texts/`). It needs the velo of
+BE-225: an older velo refuses the contract. The rest is the 0.11.25 one.
+
+Version 0.11.27 changes `texts/ui/` only (velo FE-194): the texts of the screen of a legal document (`legal.viewer`). The
+rest is the 0.11.26 one.
+
+Version 0.11.28 changes `texts/ui/` only (velo FE-505): the texts of a session that goes on in Zoom when the call does
+not work (`user.screens.meetCall.move`, `user.screens.meetCall.end.moved`). The rest is the 0.11.27 one.
 
 ## TODO
 
