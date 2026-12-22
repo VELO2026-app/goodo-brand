@@ -293,6 +293,9 @@
         "text": "Nobody has booked this session yet"
       }
     },
+    "clientRequest": {
+      "title": "Request"
+    },
     "createPractice": {
       "draft": {
         "resumeText": "You have an unsaved session draft."
@@ -796,6 +799,10 @@
         },
         "delete": {
           "consequencePractices": "All your sessions will be cancelled"
+        },
+        "request": {
+          "title": "My request",
+          "hint": "Masters you book with can see it"
         }
       },
       "entry": {

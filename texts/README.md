@@ -89,6 +89,14 @@ In the finance columns of the admin screens "Клиент" / "Клієнт" / "C
 The words were written by an agent as an editor, **not by Goodo's people**: uk above all wants a native reader. Worth a
 native read: ru "Приглашение в клиенты" / "приглашает вас в свои клиенты" and the uk and en lines of the same keys.
 
+### `ui/`: the client's request (FE-483)
+
+Owner decision (FE-483): the request a client keeps in the profile and the psychologist reads (BE-390) has neutral words
+in velo -- "Мои цели" / "Цели", since on VELO the topics list holds the former onboarding goals -- and Goodo's words
+here: "Мой запрос" / "Мій запит" / "My request" for the client's block, "Запрос" / "Запит" / "Request" as its title on
+the psychologist's screens. A new velo key about the request that says "цели" / "цілі" / "goals" needs an override
+here. The onboarding question (`auth.onboarding.goals.title`) waits for the exact question of Goodo's questionnaire.
+
 ## `comms/`: the message templates
 
 The form is the one the profile's `templates/<lang>.yaml` had: `{type: {channel: {field: str}}}`. Since comms 4.4

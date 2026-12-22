@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.11.14 (prepared; the tag waits for the owner)
+
+FE-483 (https://linear.app/velo-space/issue/FE-483): **the client's request is a "request" in Goodo.** `texts/ui/`
+only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/comms/` the 0.11.12 one, `seeds/` the 0.11.8 one,
+`texts/payments/` the 0.11.4 one. Owner decision (FE-483): velo's own words for the request are neutral (on VELO the
+topics list holds the former onboarding goals, so velo says "goals"); Goodo's words are here.
+
+- `texts/ui/{ru,uk,en}.json`, 3 new keys per language, all of them new in velo with FE-483:
+  - `user.screens.editProfile.request.title`: velo "Мои цели" / "Мої цілі" / "My goals" -> **"Мой запрос" / "Мій
+    запит" / "My request"** (the block of the client's profile edit);
+  - `user.screens.editProfile.request.hint`: velo "Их видят мастера, к которым вы записываетесь" -> **"Его видят
+    мастера, к которым вы записываетесь" / "Його бачать майстри, до яких ви записуєтеся" / "Masters you book with can
+    see it"** (shown only where the instance lets masters see the request, `master_sees_client_request`);
+  - `masterScreens.clientRequest.title`: velo "Цели" / "Цілі" / "Goals" -> **"Запрос" / "Запит" / "Request"** (the
+    title of the request on the psychologist's screens: the check-ins of a session, the client's card, the
+    participants at the computer).
+- Not changed: the onboarding question `auth.onboarding.goals.title` -- the exact question of Goodo's questionnaire is
+  not given yet (BE-390 ruling 77: it goes here when it is).
+- **Asks of velo.** The 3 keys exist only in the velo of FE-483 (PR in `deploy-machine`). A velo without them reports
+  them as dead keys (`validate-texts.mjs`: warnings, 0 problems). Checked with `validate-texts.mjs` of the FE-483
+  branch: 0 problems, 9 warnings -- the same 9 dead keys as on `main` without this change.
+- **Order of release.** Merge velo FE-483, then tag `v0.11.14`, then a velo PR raises the pin
+  (`.github/brand-skins.json`), then the instance passport moves its `texts` slot to this tag after that velo is
+  deployed.
+
 ## 0.11.13 (prepared; the tag waits for the owner)
 
 FE-245 (https://linear.app/velo-space/issue/FE-245): **the Goodo status colors hold WCAG AA contrast**, with the
