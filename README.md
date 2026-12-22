@@ -176,6 +176,9 @@ three message templates of a session moved from meet to Zoom (`practice.moved_to
 `practice.moved_to_zoom_admins` and `practice.zoom_busy_admins` to the admins). The velo of BE-372 / BE-407 needs it:
 comms refuses a profile type without a template. The rest is the 0.11.19 one.
 
+Version 0.11.21 changes `texts/ui/` only (velo FE-515): the two texts of the comment a master sends with a request to
+change methods. The rest is the 0.11.20 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
