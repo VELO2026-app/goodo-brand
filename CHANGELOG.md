@@ -31,6 +31,28 @@ lists such keys in `frontend/src/locales/brand-keys.json`).
   instance passport takes this tag together with that velo: the velo of BE-409 with an older tag shows the four keys'
   paths.
 
+BE-137, BE-338 (https://linear.app/velo-space/issue/BE-137, https://linear.app/velo-space/issue/BE-338): **the words of
+a master's education documents** -- the diplomas and certificates of the application. `texts/ui/` only, in the same
+version.
+
+- `texts/ui/{ru,uk,en}.json`, 15 keys per language:
+  - `console.settings.values.field.education_document_required.label` and
+    `console.settings.values.field.education_documents_public.label`: the labels of the instance's two settings,
+    "Документ об образовании обязателен в заявке" and "Клиенты видят проверенные документы об образовании". No hint;
+  - `masterScreens.masterApply.step3.privacyNote` and `masterScreens.masterApply.step3.docsConsent`: the note and the
+    consent of step 3 of the application. velo's own words promised an encrypted storage and the deletion of an
+    identity document that is no longer asked for (owner's ruling 93); the velo of BE-137 drops them from its core;
+  - `masterScreens.masterApply.document.*`, 11 keys: the caption's three fields (title, institution, year), the name of
+    the delete button (`{name}` -- the document's title) and the seven messages of the form.
+
+  The words were approved by the owner (22.12). They are the same as velo-brand's: Goodo's rules ("сессия" for
+  "практика", "группа" for "школа", "клиент" for "ученик") do not meet these strings.
+- Checked with velo's `frontend/scripts/validate-texts.mjs`, the texts of BE-409 included: 0 problems; 30 warnings on
+  `deploy-machine` (`4ba0eaec`), 36 on the BE-137 branch -- dead keys, by design. No other key is changed.
+- **Order of release.** The same tag. On a velo without BE-137, 13 of the 15 keys are dead keys; the two of `step3` are
+  still in its core, so its step 3 shows the new note and consent while the upload is still closed there. Then velo's
+  BE-137 needs this tag in its pin (`.github/brand-skins.json`); that velo with an older tag shows the keys' paths.
+
 ## 0.11.15 (prepared; the tag waits for the owner)
 
 FE-192 (https://linear.app/velo-space/issue/FE-192): **a typo in the session form.** `texts/ui/ru.json` only: the hint
