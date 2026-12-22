@@ -167,6 +167,9 @@ Version 0.11.18 changes `texts/ui/` only (velo FE-405, FE-406): the 21 texts of 
 documents -- the master's list, the client's card, the viewer, the console's card. It goes before the velo of FE-405, see
 CHANGELOG.
 
+Version 0.11.19 changes `texts/ui/` only (velo FE-197, after its review): the call screen's words for "too early" and, new,
+for a call moved to another device. The rest is the 0.11.18 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
