@@ -144,6 +144,9 @@ request" in the profile and "Запрос" / "Запит" / "Request" on the psy
 say "goals". It needs the velo of FE-483 (its 3 keys are new there). `skin/` is the 0.11.13 one (contract `2.8`),
 `texts/comms/` the 0.11.12 one, `seeds/` the 0.11.8 one, `texts/payments/` the 0.11.4 one.
 
+Version 0.11.15 changes `texts/ui/ru.json` only (velo FE-192): a typo in the hint of the session description
+("подробнее"). Any velo takes it; `skin/` is the 0.11.13 one (contract `2.8`), the rest is the 0.11.14 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from

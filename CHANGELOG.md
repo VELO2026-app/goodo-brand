@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.11.15 (prepared; the tag waits for the owner)
+
+FE-192 (https://linear.app/velo-space/issue/FE-192): **a typo in the session form.** `texts/ui/ru.json` only: the hint
+of the session description, `masterScreens.createPractice.fields.about`, says "подробнее" (it said "подробее"). No key is
+added or removed. `skin/` is the 0.11.13 one (contract `2.8`), the rest of `texts/` the 0.11.14 one, `seeds/` the 0.11.8
+one, `texts/payments/` the 0.11.4 one.
+
 ## 0.11.14 (prepared; the tag waits for the owner)
 
 FE-483 (https://linear.app/velo-space/issue/FE-483): **the client's request is a "request" in Goodo.** `texts/ui/`
