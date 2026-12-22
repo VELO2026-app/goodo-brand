@@ -2,5 +2,7 @@
 # Languages: ru, uk, en (one ui/<lang>.json and one comms/<lang>.yaml each).
 # payments/ is the Brand of velpay's payment page (contract 1.1; velpay contract
 # for products, section 8): skin.json, logo.svg, texts/<lang>.json.
+# legal/ is the legal documents of the instance (contract 1.2, velo BE-225):
+# index.json names them, <id>/<version>/<lang>.md are their texts.
 schema: 1
-contract: "1.1"
+contract: "1.2"

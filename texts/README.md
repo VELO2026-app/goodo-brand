@@ -1,10 +1,10 @@
 # Goodo texts
 
 The Goodo wording for VELO instances: the `texts` slot package (velo `tz-i18n.md` section 7.4;
-data only, no code). Three parts, one package, because an instance has ONE `texts` package:
+data only, no code). Four parts, one package, because an instance has ONE `texts` package:
 
 ```
-primer-package.yaml   schema: 1, contract: "1.1"
+primer-package.yaml   schema: 1, contract: "1.2"
 ui/ru.json            the UI overrides: only the strings that differ from velo's base catalogs
 ui/uk.json            same for uk
 ui/en.json            same for en
@@ -14,11 +14,31 @@ comms/en.yaml         same for en
 payments/skin.json    the colours and the font of velpay's payment page
 payments/logo.svg     its logo
 payments/texts/ru.json  its words; uk.json and en.json the same
+legal/index.json      the legal documents: id, set, version, date, titles (0.11.26 and later)
+legal/<id>/<version>/<lang>.md  their texts
 README.md
 ```
 
 Languages: `ru`, `uk`, `en` -- every language the product has. comms refuses to start when a language the
 instance has on lacks a template, so a language is never left out.
+
+## `legal/`: the legal documents
+
+What a person accepts when signing up (the set `user`) and a psychologist in the application (the set `master`). velo shows
+the texts as they are and records each consent: who, which document, which version, in which language, when (velo BE-225).
+
+| id | set | ru | uk | en |
+|---|---|---|---|---|
+| `terms` | user | Условия использования | Умови використання | Terms of Use |
+| `privacy` | user | Политика конфиденциальности | Політика конфіденційності | Privacy Policy |
+| `master-agreement` | master | Соглашение с психологом | Угода з психологом | Agreement with the Psychologist |
+
+Version `0.1` is a temporary line in every one until the lawyer's texts come.
+
+- `index.json` names the documents: `id` (a-z, 0-9, "-"), `set`, `version` (`X.Y`), `effective_from`, a `title` per
+  language. `<id>/<version>/<lang>.md` is the text: Markdown, no HTML, no images, one for every sheet of `comms/`.
+- **A new version**: a new folder, the new `version` and `effective_from` in the index, the old folder deleted. A text is
+  never changed under a version that was released: the consents name the version.
 
 ## `ui/`: "session" instead of "practice"
 
