@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.11.22 (prepared; the tag waits for the owner)
+
+FE-456 (https://linear.app/velo-space/issue/FE-456): **the words of a company's invite link and QR code on its card in the
+console.** `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/comms/` the 0.11.20 one, `seeds/`
+the 0.11.8 one, `texts/payments/` the 0.11.4 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: 11 keys per language under `console.companies.invite` -- `title`,
+  `hint`, `frozen`, `copy`, `copyFailed`, `download`, `downloadFailed`, `change`, `changeConfirm`, `changed`, `changeFailed`.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-456 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.11.22`: on a velo without
+  FE-456 the keys are dead keys, nothing on screen changes. The velo of FE-456 with an older tag shows the keys' paths on
+  the card.
+
 ## 0.11.21 (prepared; the tag waits for the owner)
 
 FE-515 (https://linear.app/velo-space/issue/FE-515): **the words of the comment a master sends with a request to change
