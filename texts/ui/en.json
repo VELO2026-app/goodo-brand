@@ -188,6 +188,10 @@
           },
           "zoom": {
             "hint": "Session meetings in Zoom"
+          },
+          "meet": {
+            "title": "Meet",
+            "hint": "Session meetings in Meet"
           }
         }
       },

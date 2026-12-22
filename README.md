@@ -170,6 +170,12 @@ CHANGELOG.
 Version 0.11.19 changes `texts/ui/` only (velo FE-197, after its review): the call screen's words for "too early" and, new,
 for a call moved to another device. The rest is the 0.11.18 one.
 
+Version 0.11.20 changes `texts/` only (velo BE-372, BE-407): the label of the option `meet` in the console ("Meet",
+"Встречи сессий в Meet" / "Зустрічі сесій у Meet" / "Session meetings in Meet" -- velo's core drops it with BE-372) and
+three message templates of a session moved from meet to Zoom (`practice.moved_to_zoom` to its clients,
+`practice.moved_to_zoom_admins` and `practice.zoom_busy_admins` to the admins). The velo of BE-372 / BE-407 needs it:
+comms refuses a profile type without a template. The rest is the 0.11.19 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
