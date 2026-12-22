@@ -89,6 +89,34 @@ In the finance columns of the admin screens "Клиент" / "Клієнт" / "C
 The words were written by an agent as an editor, **not by Goodo's people**: uk above all wants a native reader. Worth a
 native read: ru "Приглашение в клиенты" / "приглашает вас в свои клиенты" and the uk and en lines of the same keys.
 
+### `ui/`: a master's education documents (FE-405, FE-406)
+
+The keys (0.11.18) velo reads only from a brand (`frontend/src/locales/brand-keys.json`):
+
+| key | ru | uk | en |
+|---|---|---|---|
+| `education.title` | Образование и сертификаты | Освіта та сертифікати | Education and certificates |
+| `education.status.verified` | Проверено | Перевірено | Verified |
+| `education.status.onReview` | На проверке | На перевірці | On review |
+| `education.mine.list` | Ваши документы | Ваші документи | Your documents |
+| `education.mine.none` | Документов пока нет. | Документів ще немає. | No documents yet. |
+| `education.mine.support` | Изменить или добавить документ → Поддержка | Змінити або додати документ → Підтримка | Change or add a document → Support |
+| `education.mine.hint.none` | Проверенные документы автоматически появятся в вашей карточке. | Перевірені документи автоматично з’являться у вашій картці. | Verified documents appear on your card automatically. |
+| `education.mine.hint.review` | Документы появятся в вашей карточке после проверки. | Документи з’являться у вашій картці після перевірки. | The documents will appear on your card once they are verified. |
+| `education.mine.hint.verified` | Проверенные документы уже видны в вашей карточке. | Перевірені документи вже видно у вашій картці. | Your verified documents are already on your card. |
+| `education.mine.hint.partial` | Проверенные документы видны в вашей карточке. Остальные появятся после проверки. | Перевірені документи видно у вашій картці. Решта з’явиться після перевірки. | Your verified documents are on your card. The rest will appear once they are verified. |
+| `education.viewer.slides` | Документы | Документи | Documents |
+| `education.viewer.gone` | Документ больше недоступен | Документ більше недоступний | This document is no longer available |
+| `education.viewer.unreadable` | Не получилось показать файл: он повреждён или защищён паролем | Не вдалося показати файл: він пошкоджений або захищений паролем | The file cannot be shown: it is damaged or protected with a password |
+| `education.admin.none` | Документов пока нет. | Документів ще немає. | No documents yet. |
+| `education.admin.add` | Добавить документ | Додати документ | Add a document |
+| `education.admin.verify` | Отметить проверенным | Позначити перевіреним | Mark as verified |
+| `education.admin.unverify` | Снять отметку | Зняти позначку | Remove the mark |
+| `education.admin.pickFile` | Выбрать файл | Вибрати файл | Choose a file |
+| `education.admin.replace` | Заменить файл | Замінити файл | Replace the file |
+| `education.admin.replacing` | Новый файл вместо «{name}» | Новий файл замість «{name}» | A new file in place of “{name}” |
+| `education.admin.removeConfirm` | Удалить документ «{name}»? Файл не восстановить. | Видалити документ «{name}»? Файл не можна буде відновити. | Delete the document “{name}”? The file cannot be restored. |
+
 ### `ui/`: the client's request (FE-483)
 
 Owner decision (FE-483): the request a client keeps in the profile and the psychologist reads (BE-390) has neutral words

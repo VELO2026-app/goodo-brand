@@ -163,6 +163,10 @@ Version 0.11.17 changes `texts/ui/` only (velo FE-197): the words of the call sc
 `user.screens.meetCall`, 77 keys per language; the words are velo-brand 0.7.1's with "сессия" for "практика". On a velo
 without FE-197 they are dead keys. The rest is the 0.11.16 one.
 
+Version 0.11.18 changes `texts/ui/` only (velo FE-405, FE-406): the 21 texts of the screens that show a master's education
+documents -- the master's list, the client's card, the viewer, the console's card. It goes before the velo of FE-405, see
+CHANGELOG.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
