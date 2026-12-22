@@ -139,6 +139,11 @@ Version 0.11.13 changes `skin/` only (velo FE-245, the contrast values of DSGN-3
 `velo.pink.500` is `#B84257` (5.31:1 on white). White on the green fill `#00AE69` stays (2.89:1, owner decision of
 21.12). The contract stays `2.8`; `texts/` is the 0.11.12 one, `seeds/` the 0.11.8 one.
 
+Version 0.11.14 changes `texts/ui/` only (velo FE-483): the client's request says "Мой запрос" / "Мій запит" / "My
+request" in the profile and "Запрос" / "Запит" / "Request" on the psychologist's screens, where velo's neutral words
+say "goals". It needs the velo of FE-483 (its 3 keys are new there). `skin/` is the 0.11.13 one (contract `2.8`),
+`texts/comms/` the 0.11.12 one, `seeds/` the 0.11.8 one, `texts/payments/` the 0.11.4 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
