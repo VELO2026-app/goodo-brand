@@ -34,6 +34,8 @@ the texts as they are and records each consent: who, which document, which versi
 | `master-agreement` | master | Соглашение с психологом | Угода з психологом | Agreement with the Psychologist |
 
 Version `0.1` is a temporary line in every one until the lawyer's texts come.
+A version below `1.0` is a draft: velo marks its text as a sample (`legal.viewer.sample` in `ui/`, velo FE-194). The
+lawyer's first text comes as `1.0`.
 
 - `index.json` names the documents: `id` (a-z, 0-9, "-"), `set`, `version` (`X.Y`), `effective_from`, a `title` per
   language. `<id>/<version>/<lang>.md` is the text: Markdown, no HTML, no images, one for every sheet of `comms/`.
