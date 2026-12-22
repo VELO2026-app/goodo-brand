@@ -159,6 +159,10 @@ of the console, the note and the consent of step 3 of the master's application, 
 15 keys per language in `texts/ui/`, the same words as velo-brand's. A velo of BE-137 with an older tag shows the keys'
 paths; a velo without it already takes the note and the consent of step 3, which its core still has.
 
+Version 0.11.17 changes `texts/ui/` only (velo FE-405, FE-406): the 21 texts of the screens that show a master's education
+documents -- the master's list, the client's card, the viewer, the console's card. It goes before the velo of FE-405, see
+CHANGELOG.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
