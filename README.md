@@ -159,13 +159,12 @@ of the console, the note and the consent of step 3 of the master's application, 
 15 keys per language in `texts/ui/`, the same words as velo-brand's. A velo of BE-137 with an older tag shows the keys'
 paths; a velo without it already takes the note and the consent of step 3, which its core still has.
 
-Version 0.11.17 changes `texts/ui/` only (velo FE-197): the words of the call screen of a practice on meet, the group
-`user.screens.meetCall`, 77 keys per language; the words are velo-brand 0.7.1's with "сессия" for "практика". On a velo
-without FE-197 they are dead keys. The rest is the 0.11.16 one.
-
-Version 0.11.18 changes `texts/ui/` only (velo FE-405, FE-406): the 21 texts of the screens that show a master's education
-documents -- the master's list, the client's card, the viewer, the console's card. It goes before the velo of FE-405, see
-CHANGELOG.
+Version 0.11.17 changes `texts/` only (velo BE-372, BE-407): the label of the option `meet` in the console ("Meet",
+"Встречи сессий в Meet" / "Зустрічі сесій у Meet" / "Session meetings in Meet" -- velo's core drops it with BE-372) and
+three message templates of a session moved from meet to Zoom (`practice.moved_to_zoom` to its clients,
+`practice.moved_to_zoom_admins` and `practice.zoom_busy_admins` to the admins). The velo of BE-372 / BE-407 needs it:
+comms refuses a profile type without a template. `skin/` is the 0.11.13 one (contract `2.8`), the rest is the 0.11.16
+one.
 
 ## TODO
 
