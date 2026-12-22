@@ -1159,5 +1159,38 @@
   "school": {
     "loadFailed": "Failed to load the groups",
     "students": "{n} client | {n} clients"
+  },
+  "education": {
+    "title": "Education and certificates",
+    "status": {
+      "verified": "Verified",
+      "onReview": "On review"
+    },
+    "mine": {
+      "list": "Your documents",
+      "none": "No documents yet.",
+      "support": "Change or add a document → Support",
+      "hint": {
+        "none": "Verified documents appear on your card automatically.",
+        "review": "The documents will appear on your card once they are verified.",
+        "verified": "Your verified documents are already on your card.",
+        "partial": "Your verified documents are on your card. The rest will appear once they are verified."
+      }
+    },
+    "viewer": {
+      "slides": "Documents",
+      "gone": "This document is no longer available",
+      "unreadable": "The file cannot be shown: it is damaged or protected with a password"
+    },
+    "admin": {
+      "none": "No documents yet.",
+      "add": "Add a document",
+      "verify": "Mark as verified",
+      "unverify": "Remove the mark",
+      "pickFile": "Choose a file",
+      "replace": "Replace the file",
+      "replacing": "A new file in place of “{name}”",
+      "removeConfirm": "Delete the document “{name}”? The file cannot be restored."
+    }
   }
 }
