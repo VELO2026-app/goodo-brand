@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.11.19 (prepared; the tag waits for the owner)
+
+FE-197 (https://linear.app/velo-space/issue/FE-197): **two words of the call screen after its review.** `texts/ui/`
+only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/comms/` the 0.11.12 one, `seeds/` the 0.11.8 one,
+`texts/payments/` the 0.11.4 one.
+
+- `texts/ui/{ru,uk,en}.json`, the group `user.screens.meetCall.end`:
+  - `tooEarly.text`: the app no longer enters by itself when the door opens, it goes back to the check of the camera and
+    waits for a press; the old words promised the entry;
+  - `replaced.title`, `replaced.text`, new: the person came in from another device, and this one was let go.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-197 branch: 0 problems.
+- **Order of release.** The tag first, then velo's FE-197 raises its pin (`.github/brand-skins.json`) to `v0.11.19`. A velo
+  without FE-197 shows none of these words.
+
 ## 0.11.18 (prepared; the tag waits for the owner)
 
 FE-405, FE-406 (https://linear.app/velo-space/issue/FE-405, https://linear.app/velo-space/issue/FE-406): **the words of
