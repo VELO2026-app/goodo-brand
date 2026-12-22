@@ -179,6 +179,9 @@ comms refuses a profile type without a template. The rest is the 0.11.19 one.
 Version 0.11.21 changes `texts/ui/` only (velo FE-515): the two texts of the comment a master sends with a request to
 change methods. The rest is the 0.11.20 one.
 
+Version 0.11.22 changes `texts/ui/` only (velo FE-518): the six texts of the document a master sends with a request to
+change methods. The rest is the 0.11.21 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
