@@ -185,6 +185,9 @@ the console. The rest is the 0.11.21 one.
 Version 0.11.23 changes `texts/ui/` only (velo FE-518): the seven texts of the document a master sends with a request to
 change methods. The rest is the 0.11.22 one.
 
+Version 0.11.24 changes `texts/ui/` only (velo FE-484): the texts of the admins' note about an employee of a company
+(`console.companies.employees.note`) and the hint of the search there. The rest is the 0.11.23 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from

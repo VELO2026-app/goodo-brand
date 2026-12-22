@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.11.24 (prepared; the tag waits for the owner)
+
+FE-484 (https://linear.app/velo-space/issue/FE-484): **the words of the admins' note about an employee of a company.**
+`texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/comms/` the
+0.11.20 one, `seeds/` the 0.11.8 one, `texts/payments/` the 0.11.4 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `console.companies.employees.note.*` -- `label`, `edit`,
+  `editName`, `placeholder`, `erase`, `eraseConfirm`, `saved`, `erased`, `failed`.
+- `texts/ui/{ru,uk,en}.json`, `console.companies.employees.search` over velo's own word: the search of a company's people
+  finds by the note too (velo BE-392).
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-484 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.11.24`. On a velo without
+  FE-484 the keys of the note are dead keys; the search field already reads the new hint, and that is true since BE-392.
+  The velo of FE-484 with an older tag shows the keys' paths at the note.
+
 ## 0.11.23 (prepared; the tag waits for the owner)
 
 FE-518 (https://linear.app/velo-space/issue/FE-518): **the words of the document a master sends with a request to change
