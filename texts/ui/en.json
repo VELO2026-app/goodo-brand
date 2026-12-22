@@ -172,6 +172,20 @@
       "noteClosed": "A company is a closed group: its members see and book only the sessions of their group.",
       "tabs": {
         "school": "Groups"
+      },
+      "employees": {
+        "search": "Name, email or note",
+        "note": {
+          "label": "Note",
+          "edit": "Edit note",
+          "editName": "Edit note: {name}",
+          "placeholder": "For example: Relative of Ivan Petrov",
+          "erase": "Erase",
+          "eraseConfirm": "Erase the note? It cannot be brought back.",
+          "saved": "The note is saved",
+          "erased": "The note is erased",
+          "failed": "Could not save the note"
+        }
       }
     },
     "search": {
