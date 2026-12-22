@@ -191,6 +191,9 @@ Version 0.11.24 changes `texts/ui/` only (velo FE-484): the texts of the admins'
 Version 0.11.25 changes `texts/ui/` only (velo FE-448): the texts of the switch of the meetings' platform, Jitsi or Zoom
 (`console.settings.platform`). The rest is the 0.11.24 one.
 
+Version 0.11.26 changes `texts/ui/` only (velo FE-505): the texts of a session that goes on in Zoom when the call does
+not work (`user.screens.meetCall.move`, `user.screens.meetCall.end.moved`). The rest is the 0.11.25 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
