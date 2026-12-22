@@ -147,6 +147,13 @@ say "goals". It needs the velo of FE-483 (its 3 keys are new there). `skin/` is 
 Version 0.11.15 changes `texts/ui/ru.json` only (velo FE-192): a typo in the hint of the session description
 ("подробнее"). Any velo takes it; `skin/` is the 0.11.13 one (contract `2.8`), the rest is the 0.11.14 one.
 
+Version 0.11.16 changes `texts/ui/` only (velo BE-409): the four texts of the translation quotas -- the mark "Не
+переведено: квота" and the button "Перевести" in the admin's support feed, the labels of the two quota settings of the
+console. velo's core does not hold them (owner's ruling 22.12: a new interface text of velo lives in the brands only;
+velo lists such keys in `frontend/src/locales/brand-keys.json`), so a velo of BE-409 with an older tag shows the keys'
+paths. The words are velo's gold ones: Goodo's rules ("сессия", "группа") do not meet them. `skin/` is the 0.11.13 one
+(contract `2.8`), `texts/comms/` the 0.11.12 one, `seeds/` the 0.11.8 one, `texts/payments/` the 0.11.4 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from

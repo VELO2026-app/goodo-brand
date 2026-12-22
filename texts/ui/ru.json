@@ -18,6 +18,12 @@
       "practicesStat": "Сессий",
       "studentsStat": "Клиенты"
     },
+    "adminSupportDetail": {
+      "translation": {
+        "quota": "Не переведено: квота",
+        "translate": "Перевести"
+      }
+    },
     "adminSupport": {
       "categories": {
         "practices": "Сессии"
@@ -182,6 +188,16 @@
           },
           "zoom": {
             "hint": "Встречи сессий в Zoom"
+          }
+        }
+      },
+      "values": {
+        "field": {
+          "support_translation_daily_limit": {
+            "label": "Переводов сообщений в поддержку в день на человека"
+          },
+          "bio_translation_daily_versions": {
+            "label": "Переводов «О себе» в день на мастера"
           }
         }
       }

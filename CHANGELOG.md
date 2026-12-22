@@ -1,5 +1,36 @@
 # Changelog
 
+## 0.11.16 (prepared; the tag waits for the customer)
+
+BE-409 (https://linear.app/velo-space/issue/BE-409): **the words of the translation quotas.** `texts/ui/` only; `skin/`
+is the 0.11.13 one (contract `2.8`), `texts/comms/` the 0.11.12 one, `seeds/` the 0.11.8 one, `texts/payments/` the
+0.11.4 one. Owner's ruling of 22.12: what differs between instances, the interface texts included, lives in the brands;
+velo's core keeps its old strings until BE-411, and a new text of a velo delivery is written into the brands only (velo
+lists such keys in `frontend/src/locales/brand-keys.json`).
+
+- `texts/ui/{ru,uk,en}.json`, 4 new keys per language, none of them in velo's catalogs:
+  - `adminScreens.adminSupportDetail.translation.quota`: "Не переведено: квота" / "Не перекладено: квота" / "Not
+    translated: quota" -- the mark of a user's support message over their day's quota, in the admin's feed;
+  - `adminScreens.adminSupportDetail.translation.translate`: "Перевести" / "Перекласти" / "Translate" -- the button
+    next to it (the admin's own retry; a failed job keeps velo's "Повторить");
+  - `console.settings.values.field.support_translation_daily_limit.label`: "Переводов сообщений в поддержку в день на
+    человека" / "Перекладів повідомлень у підтримку на день на людину" / "Support message translations per person a
+    day";
+  - `console.settings.values.field.bio_translation_daily_versions.label`: "Переводов «О себе» в день на мастера" /
+    "Перекладів «Про себе» на день на майстра" / "“About” translations per master a day".
+
+  The words are velo's gold ones (owner 22.12: the wording of a brand's texts is the brand's; Goodo's rules -- "сессия"
+  for "практика", "группа" for "школа" -- do not meet these strings, and Goodo keeps "мастер" and "О себе"). No hint for
+  the two settings, as their neighbour `transcription_daily_limit` has none. The groups go where velo's catalogs have
+  them (`adminSupportDetail` next to `adminSupport`, `console.settings.values` after `console.settings.instance`).
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the BE-409 branch: 0 problems, 21 warnings -- the 9 dead
+  keys of 0.11.15 and the four new keys in each language (velo's catalogs do not hold them, by design, until velo
+  BE-411).
+- **Order of release.** The tag first: on a velo without BE-409 the keys are dead keys (warnings; the machine takes the
+  package), nothing on screen changes. Then velo's BE-409 raises its pin (`.github/brand-skins.json`) to `v0.11.16`. The
+  instance passport takes this tag together with that velo: the velo of BE-409 with an older tag shows the four keys'
+  paths.
+
 ## 0.11.15 (prepared; the tag waits for the owner)
 
 FE-192 (https://linear.app/velo-space/issue/FE-192): **a typo in the session form.** `texts/ui/ru.json` only: the hint
