@@ -835,7 +835,11 @@
       },
       "editProfile": {
         "methods": {
-          "adminNote": "Changing methods requires administrator confirmation."
+          "adminNote": "Changing methods requires administrator confirmation.",
+          "comment": {
+            "label": "Comment for the administrator (optional)",
+            "placeholder": "For example, the training you have completed"
+          }
         },
         "languages": {
           "title": "Session languages"
