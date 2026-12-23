@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.11.29 (prepared; the tag waits for the owner)
+
+FE-196 (https://linear.app/velo-space/issue/FE-196): **the words of the master's set of legal documents in the
+application.** `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/legal/` the 0.11.26 one, `texts/comms/` the 0.11.20
+one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.11.8 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `masterScreens.masterApply.legal.` `title`, `required`. No key of
+  before is changed. The rest of the block (its rows, the consent, the failures) has the words of FE-195.
+- Checked with velo's `frontend/scripts/validate-texts.mjs`: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`). On a velo without FE-196 the
+  two keys are dead keys, nothing on screen changes. The velo of FE-196 with an older tag shows the keys' paths.
+
 ## 0.11.28 (prepared; the tag waits for the owner)
 
 FE-505 (https://linear.app/velo-space/issue/FE-505): **the words of a session that goes on in Zoom when the call does
