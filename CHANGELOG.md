@@ -12,6 +12,20 @@ one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.11.8 one.
 - **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`). On a velo without FE-196 the
   two keys are dead keys, nothing on screen changes. The velo of FE-196 with an older tag shows the keys' paths.
 
+## 0.11.29 (prepared; the tag waits for the owner)
+
+FE-195 (https://linear.app/velo-space/issue/FE-195): **the words of the sign-up's step where a person accepts the legal
+documents.** `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/legal/` the 0.11.26 one, `texts/comms/` the
+0.11.20 one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.11.8 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `legal.consent.` `accept`, `version`, `newVersion`, `updated`,
+  `empty`, `failed`, `saveFailed` -- the list of the documents with its consent, any form's; `legal.signUp.` `section`,
+  `title`, `hint`, `hintEmail`, `continue` -- the step of the sign-up. No key of before is changed.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-195 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.11.29`. On a velo without
+  FE-195 the twelve keys are dead keys, nothing on screen changes. The velo of FE-195 with an older tag shows the keys'
+  paths on the step.
+
 ## 0.11.28 (prepared; the tag waits for the owner)
 
 FE-505 (https://linear.app/velo-space/issue/FE-505): **the words of a session that goes on in Zoom when the call does
