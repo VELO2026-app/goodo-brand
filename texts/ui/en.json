@@ -63,6 +63,11 @@
         },
         "serviceKind": {
           "changeLabel": "Service type of the session"
+        },
+        "lateChanges": {
+          "title": "Late cancellations and moves by the psychologist",
+          "cancelled": "Cancelled",
+          "moved": "Moved"
         }
       }
     },

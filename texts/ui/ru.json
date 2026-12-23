@@ -63,6 +63,11 @@
         },
         "serviceKind": {
           "changeLabel": "Вид услуги сессии"
+        },
+        "lateChanges": {
+          "title": "Поздние отмены и переносы психологом",
+          "cancelled": "Отмена",
+          "moved": "Перенос"
         }
       }
     },
