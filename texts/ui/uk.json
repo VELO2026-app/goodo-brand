@@ -484,6 +484,8 @@
         "deleteConfirm": "Видалити чернетку сесії? Ця дія незворотна."
       },
       "shareLinkHint": "Посилання на сесію — для каналу та гостей",
+      "shareLinkHintBooked": "Посилання на сесію — для каналу. Увійти можна після запису й оплати",
+      "shareLinkHintOwn": "Посилання для ваших клієнтів. Увійти можна після запису",
       "pastTitle": "Минула сесія",
       "practiceWord": "Сесія",
       "cancelCta": "Скасувати сесію",
@@ -709,7 +711,8 @@
     },
     "shareMessage": {
       "students": "{name} запрошує вас у свої клієнти\n{link}",
-      "studentsUnnamed": "Запрошення в клієнти\n{link}"
+      "studentsUnnamed": "Запрошення в клієнти\n{link}",
+      "ownTitle": "Запрошення на сесію"
     },
     "masterSummary": {
       "allWell": "Усі клієнти в порядку",

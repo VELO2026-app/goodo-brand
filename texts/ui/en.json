@@ -492,6 +492,8 @@
         "deleteConfirm": "Delete the session draft? This action cannot be undone."
       },
       "shareLinkHint": "The session link — for your channel and guests",
+      "shareLinkHintBooked": "The session link — for your channel. Joining opens after booking and payment",
+      "shareLinkHintOwn": "A link for your clients. Joining opens after booking",
       "pastTitle": "Past session",
       "practiceWord": "Session",
       "cancelCta": "Cancel the session",
@@ -716,7 +718,8 @@
     },
     "shareMessage": {
       "students": "{name} invites you to become their client\n{link}",
-      "studentsUnnamed": "You are invited to become a client\n{link}"
+      "studentsUnnamed": "You are invited to become a client\n{link}",
+      "ownTitle": "Invitation to a session"
     },
     "masterSummary": {
       "allWell": "All clients are doing well",
