@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.11.35 (prepared; the tag waits for the owner)
+## 0.11.36 (prepared; the tag waits for the owner)
 
 FE-369 (https://linear.app/velo-space/issue/FE-369): **two words of the masters' invite links in the console.**
 `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/legal/` the 0.11.26 one, `texts/comms/` the 0.11.20
