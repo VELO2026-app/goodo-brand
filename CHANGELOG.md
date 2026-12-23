@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.11.36 (prepared; the tag waits for the owner)
+
+FE-369 (https://linear.app/velo-space/issue/FE-369): **two words of the masters' invite links in the console.**
+`texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/legal/` the 0.11.26 one, `texts/comms/` the 0.11.20
+one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.11.8 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `console.masters.invites.expired` (a link that ran out) and
+  `console.masters.invites.until` (takes `{date}`: the last day of an open one). No key of before is changed.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-369 branch: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`). On a velo without FE-369 the
+  two keys are dead keys, nothing on screen changes. The velo of FE-369 with an older tag shows the keys' paths beside
+  the open and the expired links of the tab "Invitations" of the console's masters.
+
 ## 0.11.35 (prepared; the tag waits for the owner)
 
 FE-447 (https://linear.app/velo-space/issue/FE-447): **the words of a practice closed to the viewer: whose it is and how to
