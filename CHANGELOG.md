@@ -13,6 +13,21 @@ one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.11.8 one.
   two keys are dead keys, nothing on screen changes. The velo of FE-369 with an older tag shows the keys' paths beside
   the open and the expired links of the tab "Invitations" of the console's masters.
 
+## 0.11.35 (prepared; the tag waits for the owner)
+
+FE-447 (https://linear.app/velo-space/issue/FE-447): **the words of a practice closed to the viewer: whose it is and how to
+get in.** `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/legal/` the 0.11.26 one, `texts/comms/` the 0.11.20
+one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.11.8 one.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.practiceClosed.` `title`, `students` and `group` (both
+  take `{name}`, the master's name in the nominative).
+- No key of before is changed. GooDo keeps the secret of a consultation (`closed_practice_reveals_master` is off): a stranger
+  still reads `user.screens.practiceUnavailable.text`, and the new words show only if the switch is turned on.
+- Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-447 branch: 0 problems.
+- **Order of release.** After 0.11.34 (FE-385). The tag first, then velo raises its pin (`.github/brand-skins.json`). On a velo
+  without FE-447 the three new keys are dead keys. The velo of FE-447 with an older tag shows the keys' paths on that screen,
+  and only where `closed_practice_reveals_master` is on: turn it on after the tag is out.
+
 ## 0.11.34 (prepared; the tag waits for the owner)
 
 FE-385 (https://linear.app/velo-space/issue/FE-385): **the words of a late cancellation or move of a booked

@@ -1261,6 +1261,11 @@
           "paused": "Timer paused: {time}",
           "onlyYou": "Only you can see the timer"
         }
+      },
+      "practiceClosed": {
+        "title": "Closed session",
+        "students": "{name} holds this session for their own clients. To book it, ask for an invitation.",
+        "group": "{name} holds this session for a separate group. To book it, ask for an invitation."
       }
     }
   },
