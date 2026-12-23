@@ -121,6 +121,10 @@
       "newPractice": {
         "students": "All of the master’s clients",
         "noGroups": "The master’s separate client groups cannot be picked in the admin yet."
+      },
+      "invites": {
+        "expired": "Expired",
+        "until": "until {date}"
       }
     },
     "finance": {
