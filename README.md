@@ -200,8 +200,8 @@ rest is the 0.11.26 one.
 Version 0.11.28 changes `texts/ui/` only (velo FE-505): the texts of a session that goes on in Zoom when the call does
 not work (`user.screens.meetCall.move`, `user.screens.meetCall.end.moved`). The rest is the 0.11.27 one.
 
-Version 0.11.29 changes `texts/ui/` only (velo FE-196): the texts of the psychologist's legal documents in the application
-(`masterScreens.masterApply.legal`). The rest is the 0.11.28 one.
+Version 0.11.30 changes `texts/ui/` only (velo FE-196): the texts of the psychologist's legal documents in the application
+(`masterScreens.masterApply.legal`). The rest is the 0.11.29 one.
 
 ## TODO
 
