@@ -203,6 +203,9 @@ not work (`user.screens.meetCall.move`, `user.screens.meetCall.end.moved`). The 
 Version 0.11.29 changes `texts/ui/` only (velo FE-195): the texts of the step of the sign-up where the legal documents
 are accepted (`legal.consent`, `legal.signUp`). The rest is the 0.11.28 one.
 
+Version 0.11.30 changes `texts/ui/` only (velo FE-196): the texts of the psychologist's legal documents in the application
+(`masterScreens.masterApply.legal`). The rest is the 0.11.29 one.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
