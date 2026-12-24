@@ -716,43 +716,43 @@ practice.deleted_by_admin:
     body: "An administrator deleted your draft “{practice_title}” ({scheduled_at}).\n\nThe draft is no longer available.\n\nDetails are in the Goodo app."
 
 # variables: master_name, practice_title
-practice.moved_to_zoom:
+practice.meeting_moved:
   in_app:
-    title: "Session continues in Zoom"
-    body: "Session “{practice_title}” continues in Zoom. Press “Join”."
+    title: "Session continues in a new meeting"
+    body: "Session “{practice_title}” continues in a new meeting. Press “Join”."
   telegram:
-    title: "Session continues in Zoom"
-    body: "🔁 Session <b>{practice_title}</b> continues in Zoom.\n\nPress “Join”."
+    title: "Session continues in a new meeting"
+    body: "🔁 Session <b>{practice_title}</b> continues in a new meeting.\n\nPress “Join”."
     button_text: "Open session"
   email:
-    subject: "Session continues in Zoom"
-    body: "Session “{practice_title}” continues in Zoom.\n\nPress “Join” in the Goodo app."
+    subject: "Session continues in a new meeting"
+    body: "Session “{practice_title}” continues in a new meeting.\n\nPress “Join” in the Goodo app."
 
 # variables: master_name, practice_title
-practice.moved_to_zoom_admins:
+practice.meeting_moved_admins:
   in_app:
-    title: "Session moved to Zoom"
-    body: "The session “{practice_title}” of the psychologist {master_name} was moved to Zoom."
+    title: "Session meeting moved"
+    body: "The meeting of the session “{practice_title}” of the psychologist {master_name} was moved to another service."
   telegram:
-    title: "Session moved to Zoom"
-    body: "🔁 The session <b>{practice_title}</b> of the psychologist {master_name} was moved to Zoom."
+    title: "Session meeting moved"
+    body: "🔁 The meeting of the session <b>{practice_title}</b> of the psychologist {master_name} was moved to another service."
     button_text: "Open session"
   email:
-    subject: "Session moved to Zoom"
-    body: "The session “{practice_title}” of the psychologist {master_name} was moved to Zoom."
+    subject: "Session meeting moved"
+    body: "The meeting of the session “{practice_title}” of the psychologist {master_name} was moved to another service."
 
 # variables: master_name, practice_title
-practice.zoom_busy_admins:
+practice.service_busy_admins:
   in_app:
-    title: "Zoom is busy"
-    body: "The session “{practice_title}” of the psychologist {master_name} could not be moved to Zoom: Zoom is busy with another session."
+    title: "No place to move to"
+    body: "The meeting of the session “{practice_title}” of the psychologist {master_name} could not be moved: the other services have no place right now."
   telegram:
-    title: "Zoom is busy"
-    body: "⛔ The session <b>{practice_title}</b> of the psychologist {master_name} could not be moved to Zoom: Zoom is busy with another session."
+    title: "No place to move to"
+    body: "⛔ The meeting of the session <b>{practice_title}</b> of the psychologist {master_name} could not be moved: the other services have no place right now."
     button_text: "Open session"
   email:
-    subject: "Zoom is busy"
-    body: "The session “{practice_title}” of the psychologist {master_name} could not be moved to Zoom: Zoom is busy with another session."
+    subject: "No place to move to"
+    body: "The meeting of the session “{practice_title}” of the psychologist {master_name} could not be moved: the other services have no place right now."
 
 # variables: master_name, practice_title, scheduled_at
 practice.one_on_one_assigned:

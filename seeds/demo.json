@@ -16,7 +16,7 @@
     "MOOD AND RATING are 1..10 (ck_checkin_mood, ck_feedback_rating). A rating of 4 or less puts the student on the master's 'needs attention' list.",
     "METHODS of each master cover every direction/style pair of that master's practices: create_practice refuses an unconfirmed pair.",
     "GROUPS: the schools section. Goodo calls a school a group in its texts; the keys of the schema keep the word 'school'.",
-    "DRAFTS: two drafts and no Zoom meeting for them. Publishing one by hand mints a real meeting; every scheduled practice of this seed already did when it was published at seed time."
+    "DRAFTS: two drafts and no meeting for them. Publishing one by hand mints a real meeting; every scheduled practice of this seed already did when it was published at seed time."
   ],
   "masters": [
     {

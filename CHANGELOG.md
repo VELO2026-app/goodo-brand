@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.11.38 (prepared; the tag waits for the owner)
+
+BE-422 (https://linear.app/velo-space/issue/BE-422): **the calls of a session name no service: the words of the option `stream` and of a
+meeting moved to the next one.** `texts/ui/`, `texts/comms/`; `skin/` is the 0.11.13 one (contract `2.8`), `texts/legal/` the 0.11.26 one, `texts/payments/` the
+0.11.4 one; `seeds/` changes in its comments alone.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `console.settings.instance.option.stream.` `title`, `hint`;
+  `user.screens.practiceMove.` `action`, `lostTitle`, `wait`, `askTitle`, `askText`, `busy`, `inProgress`, `failed`, `refused`,
+  `mayCome`, `moved.title`, `moved.text`; `user.screens.practiceLive.unknownCall.` `title`, `text` (a meeting this version of the
+  app cannot open); `masterScreens.masterDashboard.meetingNoPlace`; `console.practices.detail.meeting.status.` `no_place`,
+  `replaced`, `moved`.
+- Removed: `console.settings.platform.*`, `console.settings.instance.option.meet.*` and the hint of the other service's option,
+  `user.screens.meetCall.move.*`, `user.screens.meetCall.end.moved.*`, `user.screens.meetCall.entry.*` -- what read them is gone
+  with BE-422.
+- Changed, over velo's own: `errors.entry_not_joinable`, `user.screens.bookingConfirmed.callNote` (both under new names),
+  `user.screens.feedback.gate.notAttended`, `user.screens.practiceLive.notBookedHint` -- no service is named.
+- `texts/comms/{ru,uk,en}.yaml`: three types under new names and words, the same variables and buttons:
+  `practice.meeting_moved` (to every person booked), `practice.meeting_moved_admins`, `practice.service_busy_admins` (to the admins).
+- `README.md`, `CHANGELOG.md`, `skin/README.md`: the services are not named.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) in the commit of BE-422, and the
+  instance's passport takes this tag together with that velo: comms refuses a profile type without a template and a
+  template of a type the profile does not declare.
+
 ## 0.11.37 (prepared; the tag waits for the owner)
 
 FE-519 (https://linear.app/velo-space/issue/FE-519): **the words of the late cancellations and moves on the admin's card of a session.**
@@ -122,14 +145,14 @@ documents.** `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `tex
 
 ## 0.11.28 (prepared; the tag waits for the owner)
 
-FE-505 (https://linear.app/velo-space/issue/FE-505): **the words of a session that goes on in Zoom when the call does
-not work.** `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/legal/` the 0.11.26 one, `texts/comms/` the 0.11.20
+FE-505 (https://linear.app/velo-space/issue/FE-505): **the words of a session that goes on at another service when the call
+does not work.** `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/legal/` the 0.11.26 one, `texts/comms/` the 0.11.20
 one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.11.8 one.
 
 - `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.meetCall.move.` `action`, `lostTitle`, `wait`,
-  `askTitle`, `askText`, `zoomBusy`, `inProgress`, `failed`, `refused`, `mayCome` -- the question to the host and its
+  `askTitle`, `askText`, the word for a busy service, `inProgress`, `failed`, `refused`, `mayCome` -- the question to the host and its
   refusals, and what a participant is told while the call is down; `user.screens.meetCall.end.moved.` `title`, `text` --
-  the session went to Zoom. No key of before is changed.
+  the session went to the other service. No key of before is changed.
 - Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-505 branch: 0 problems.
 - **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.11.28`. On a velo without
   FE-505 the twelve keys are dead keys, nothing on screen changes. The velo of FE-505 with an older tag shows the keys'
@@ -168,12 +191,12 @@ one, `texts/payments/` the 0.11.4 one, `seeds/` the 0.11.8 one.
 
 ## 0.11.25 (prepared; the tag waits for the owner)
 
-FE-448 (https://linear.app/velo-space/issue/FE-448): **the words of the switch of the meetings' platform, Jitsi or Zoom.**
+FE-448 (https://linear.app/velo-space/issue/FE-448): **the words of the switch of the meetings' platform.**
 `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts/comms/` the
 0.11.20 one, `seeds/` the 0.11.8 one, `texts/payments/` the 0.11.4 one.
 
-- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `console.settings.platform.*` -- `title`, `hint`, `meet`, `zoom`,
-  `none`, `moving`, `ask`, `askHint`, `onlyNew`, `newAndScheduled`, `saved`, `failed`. `ask` has the plural forms of its
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `console.settings.platform.*` -- `title`, `hint`, the names of the
+  two platforms, `none`, `moving`, `ask`, `askHint`, `onlyNew`, `newAndScheduled`, `saved`, `failed`. `ask` has the plural forms of its
   language.
 - Checked with velo's `frontend/scripts/validate-texts.mjs` of the FE-448 branch: 0 problems.
 - **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) to `v0.11.25`: on a velo without
@@ -238,7 +261,7 @@ methods.** `texts/ui/` only; `skin/` is the 0.11.13 one (contract `2.8`), `texts
 ## 0.11.20 (prepared; the tag waits for the owner)
 
 BE-372, BE-407 (https://linear.app/velo-space/issue/BE-372, https://linear.app/velo-space/issue/BE-407): **the label of
-the option `meet` and the words of a session moved to Zoom.** `texts/` only; `skin/` is the 0.11.13 one (contract `2.8`), `seeds/` the 0.11.8 one, `texts/payments/` the 0.11.4 one; the rest is the 0.11.19 one.
+the option `meet` and the words of a session moved to the other service.** `texts/` only; `skin/` is the 0.11.13 one (contract `2.8`), `seeds/` the 0.11.8 one, `texts/payments/` the 0.11.4 one; the rest is the 0.11.19 one.
 
 - `texts/ui/{ru,uk,en}.json`, 2 keys per language, which velo's core drops with BE-372 (what differs between instances
   lives in the brands; velo lists the keys in `frontend/src/locales/brand-keys.json`):
@@ -248,10 +271,10 @@ the option `meet` and the words of a session moved to Zoom.** `texts/` only; `sk
 - `texts/comms/{ru,uk,en}.yaml`: three new types right after `practice.deleted_by_admin` (68 types and the section
   `oauth` in each sheet; the other 65 types and `oauth` unchanged), each with `in_app` (title, body), `telegram` (title,
   body, button_text) and `email` (subject, body); variables `practice_title`, `master_name`:
-  - `practice.moved_to_zoom` -- to every person booked on a session its psychologist moved from meet to Zoom:
-    "Сессия «…» продолжится в Zoom. Нажмите «Войти»." (BE-407's words, the app's button);
-  - `practice.moved_to_zoom_admins` -- to the admins: "Сессию «…» психолога … перенесли в Zoom.";
-  - `practice.zoom_busy_admins` -- to the admins: a move refused, the one Zoom licence runs another session.
+  - to every person booked on a session its psychologist moved from meet to the other service:
+    that it goes on there, press «Войти» (BE-407's words, the app's button);
+  - to the admins: the move was made;
+  - to the admins: the move was refused, the other service runs another session.
 - Checked with velo's `frontend/scripts/validate-texts.mjs` and `backend/scripts/check_comms_texts.py` of the BE-372
   branch: 0 problems.
 - **Order of release.** The tag first. The velo of BE-372 / BE-407 names the three types in its profile, and comms
@@ -565,7 +588,7 @@ FE-462 (https://linear.app/velo-space/issue/FE-462): **three keys velo no longer
 the 0.9.0 one.
 
 - Removed, in the three languages: `adminScreens.adminSchools.emptyNote`,
-  `user.screens.practiceDetail.zoomAfterBooking`, `user.screens.userProfile.menu.mySchools`. No velo that can take
+  the note on the call under `user.screens.practiceDetail`, `user.screens.userProfile.menu.mySchools`. No velo that can take
   a tag with this change has them: they left its base before BE-325, which the package needs since 0.11.5.
 - Kept: `user.screens.practiceDetail.notFound`. velo dropped it in FE-447, after BE-325, so a velo between the two
   still shows it.
@@ -640,7 +663,7 @@ velo added since says "session" and "group" too.** `texts/ui/` only; `skin/` is 
   - `console.masters.{cardTabs.practices,practicesEmpty}`
   - `console.practices.detail.{cancelled.label,participants.snapshotNote,serviceKind.changeLabel}`
   - `console.search.{practices,school,anySchool}`
-  - `console.settings.instance.option.{schools.title,schools.hint,zoom.hint}`, `console.support.user.practices`
+  - `console.settings.instance.option.{schools.title,schools.hint}` and the hint of the calls, `console.support.user.practices`
   - `errors.service_kind_in_use`
   - `masterScreens.masterPractices.upcoming.{emptyDay.title,emptyDay.text,dayFailed.title}`
 - Every string is velo's with the word replaced ("practice" -> "session", "school" -> "group"). One idiom fix:
@@ -712,7 +735,7 @@ the contract is `2.8`. `texts/comms/` is the 0.9.1 one, `texts/ui/` the 0.7.3 on
   height.
 - New `velo.badge.padding.y` = 5.7px: with that shorter line a badge keeps its height, about 27 px (owner, 8.12). A
   badge that was 29 px is 27 px now; a badge whose text wraps to two lines is 42.5 px instead of 50.
-- New `velo.dashboard.action.fs` = `{velo.fs.15}`: the Zoom and Check-in labels of the two dashboards are 15.
+- New `velo.dashboard.action.fs` = `{velo.fs.15}`: the call and Check-in labels of the two dashboards are 15.
 - Needs velo from the PR of FE-376 (contract `2.8`). An older velo refuses the package, so the instance's passport
   takes this tag after velo is rolled out.
 

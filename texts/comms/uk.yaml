@@ -716,43 +716,43 @@ practice.deleted_by_admin:
     body: "Адміністратор видалив вашу чернетку «{practice_title}» ({scheduled_at}).\n\nЧернетка більше недоступна.\n\nПодробиці — у застосунку Goodo."
 
 # variables: master_name, practice_title
-practice.moved_to_zoom:
+practice.meeting_moved:
   in_app:
-    title: "Сесія продовжиться в Zoom"
-    body: "Сесія «{practice_title}» продовжиться в Zoom. Натисніть «Увійти»."
+    title: "Сесія продовжиться на новій зустрічі"
+    body: "Сесія «{practice_title}» продовжиться на новій зустрічі. Натисніть «Увійти»."
   telegram:
-    title: "Сесія продовжиться в Zoom"
-    body: "🔁 Сесія <b>{practice_title}</b> продовжиться в Zoom.\n\nНатисніть «Увійти»."
+    title: "Сесія продовжиться на новій зустрічі"
+    body: "🔁 Сесія <b>{practice_title}</b> продовжиться на новій зустрічі.\n\nНатисніть «Увійти»."
     button_text: "Відкрити сесію"
   email:
-    subject: "Сесія продовжиться в Zoom"
-    body: "Сесія «{practice_title}» продовжиться в Zoom.\n\nНатисніть «Увійти» у застосунку Goodo."
+    subject: "Сесія продовжиться на новій зустрічі"
+    body: "Сесія «{practice_title}» продовжиться на новій зустрічі.\n\nНатисніть «Увійти» у застосунку Goodo."
 
 # variables: master_name, practice_title
-practice.moved_to_zoom_admins:
+practice.meeting_moved_admins:
   in_app:
-    title: "Сесію перенесли в Zoom"
-    body: "Сесію «{practice_title}» психолога {master_name} перенесли в Zoom."
+    title: "Зустріч сесії перенесли"
+    body: "Зустріч сесії «{practice_title}» психолога {master_name} перенесли на інший сервіс."
   telegram:
-    title: "Сесію перенесли в Zoom"
-    body: "🔁 Сесію <b>{practice_title}</b> психолога {master_name} перенесли в Zoom."
+    title: "Зустріч сесії перенесли"
+    body: "🔁 Зустріч сесії <b>{practice_title}</b> психолога {master_name} перенесли на інший сервіс."
     button_text: "Відкрити сесію"
   email:
-    subject: "Сесію перенесли в Zoom"
-    body: "Сесію «{practice_title}» психолога {master_name} перенесли в Zoom."
+    subject: "Зустріч сесії перенесли"
+    body: "Зустріч сесії «{practice_title}» психолога {master_name} перенесли на інший сервіс."
 
 # variables: master_name, practice_title
-practice.zoom_busy_admins:
+practice.service_busy_admins:
   in_app:
-    title: "Zoom зайнятий"
-    body: "Сесію «{practice_title}» психолога {master_name} не вдалося перенести в Zoom: Zoom зайнятий іншою сесією."
+    title: "Немає місця для перенесення"
+    body: "Зустріч сесії «{practice_title}» психолога {master_name} не вдалося перенести: на інших сервісах зараз немає місця."
   telegram:
-    title: "Zoom зайнятий"
-    body: "⛔ Сесію <b>{practice_title}</b> психолога {master_name} не вдалося перенести в Zoom: Zoom зайнятий іншою сесією."
+    title: "Немає місця для перенесення"
+    body: "⛔ Зустріч сесії <b>{practice_title}</b> психолога {master_name} не вдалося перенести: на інших сервісах зараз немає місця."
     button_text: "Відкрити сесію"
   email:
-    subject: "Zoom зайнятий"
-    body: "Сесію «{practice_title}» психолога {master_name} не вдалося перенести в Zoom: Zoom зайнятий іншою сесією."
+    subject: "Немає місця для перенесення"
+    body: "Зустріч сесії «{practice_title}» психолога {master_name} не вдалося перенести: на інших сервісах зараз немає місця."
 
 # variables: master_name, practice_title, scheduled_at
 practice.one_on_one_assigned:

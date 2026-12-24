@@ -68,6 +68,13 @@
           "title": "Late cancellations and moves by the psychologist",
           "cancelled": "Cancelled",
           "moved": "Moved"
+        },
+        "meeting": {
+          "status": {
+            "no_place": "No place",
+            "replaced": "Replaced",
+            "moved": "Moved"
+          }
         }
       }
     },
@@ -222,12 +229,9 @@
             "hint": "Masters join into groups",
             "title": "Groups"
           },
-          "zoom": {
-            "hint": "Session meetings in Zoom"
-          },
-          "meet": {
-            "title": "Meet",
-            "hint": "Session meetings in Meet"
+          "stream": {
+            "title": "Video calls",
+            "hint": "Session meetings inside the app"
           }
         }
       },
@@ -252,20 +256,6 @@
             "label": "Closed session: tell an outsider whose it is"
           }
         }
-      },
-      "platform": {
-        "title": "Meeting platform",
-        "hint": "New meetings are created on it. A switch takes effect at once.",
-        "meet": "Jitsi",
-        "zoom": "Zoom",
-        "none": "No new meetings are being created: the chosen platform is off. Choose another one.",
-        "moving": "Moving the scheduled meetings, left: {n}",
-        "ask": "{n} meeting is scheduled. Move it to {platform}? | {n} meetings are scheduled. Move them to {platform}?",
-        "askHint": "Meetings already in progress stay where they are.",
-        "onlyNew": "New only",
-        "newAndScheduled": "New and scheduled",
-        "saved": "New meetings are created on {platform}",
-        "failed": "Could not switch the platform"
       }
     },
     "support": {
@@ -311,7 +301,7 @@
   "errors": {
     "style_not_confirmed": "This session style has not been confirmed in your profile yet",
     "group_in_use": "This client group is the only audience of one of your sessions. Change the session audience first, then delete it.",
-    "zoom_entry_not_joinable": "This session cannot be joined right now",
+    "entry_not_joinable": "This session cannot be joined right now",
     "blocked_by_master": "The master of this session has blocked you",
     "not_a_student": "This session is only available to the master's clients",
     "not_in_audience": "This session is not available to you",
@@ -470,7 +460,8 @@
       "nearestOne": "Nearest session",
       "emptyNewMaster": "No data yet — create your first session",
       "emptyUpcoming": "No upcoming sessions",
-      "myGroups": "Client groups"
+      "myGroups": "Client groups",
+      "meetingNoPlace": "All meeting places are taken at this time. Try again later or change the time"
     },
     "masterInbox": {
       "filter": {
@@ -828,7 +819,7 @@
         },
         "title": "The session is booked!",
         "practiceLine": "Session: {title}, {when}\n\n{body}",
-        "zoomNote": "You will be able to join Zoom right in @:brand — on the session screen."
+        "callNote": "You will be able to join the meeting right in @:brand — on the session screen."
       },
       "calendar": {
         "pickPractices": "Choose sessions",
@@ -942,7 +933,7 @@
       },
       "feedback": {
         "gate": {
-          "notAttended": "Zoom did not confirm your attendance at this session",
+          "notAttended": "Your attendance at this session was not confirmed",
           "cancelled": "The booking for this session has been cancelled"
         },
         "question": {
@@ -996,12 +987,16 @@
         "cancelled": {
           "title": "The session has been cancelled"
         },
-        "notBookedHint": "Book the session — after booking, the Zoom entry will open here",
+        "notBookedHint": "Book the session — after booking, the entry will open here",
         "toPractice": "To the session",
         "toast": {
           "stateChanged": "The session state has changed"
         },
-        "titleFallback": "Session"
+        "titleFallback": "Session",
+        "unknownCall": {
+          "title": "Update the app",
+          "text": "This meeting opens only in the new version. Close the app and open it again."
+        }
       },
       "reflection": {
         "practiceFallback": "Session"
@@ -1229,28 +1224,7 @@
           },
           "back": "Back",
           "toDashboard": "To the home screen",
-          "toFeedback": "Share your impression",
-          "moved": {
-            "title": "The session continues in Zoom",
-            "text": "Press “Join” to be together again."
-          }
-        },
-        "entry": {
-          "unavailable": "Entry is unavailable",
-          "unavailableText": "This meeting cannot be joined. Contact support.",
-          "notBookedHint": "Book the session and the entry will open here"
-        },
-        "move": {
-          "action": "Move to Zoom",
-          "lostTitle": "The video call is not working",
-          "wait": "Wait a little longer",
-          "askTitle": "Move the session to Zoom?",
-          "askText": "The participants will be notified and will join in Zoom. The session cannot be moved back here.",
-          "zoomBusy": "Zoom is busy with another session now. Try again in a minute",
-          "inProgress": "The session is already being moved. Try again in a minute",
-          "failed": "Could not move the session. Check your internet connection and try again",
-          "refused": "This session can no longer be moved",
-          "mayCome": "If the connection does not come back, the psychologist will move the session to Zoom. We will notify you."
+          "toFeedback": "Share your impression"
         },
         "timer": {
           "title": "Timer",
@@ -1271,6 +1245,22 @@
         "title": "Closed session",
         "students": "{name} holds this session for their own clients. To book it, ask for an invitation.",
         "group": "{name} holds this session for a separate group. To book it, ask for an invitation."
+      },
+      "practiceMove": {
+        "action": "Move the meeting",
+        "lostTitle": "The video call is not working",
+        "wait": "Wait a little longer",
+        "askTitle": "Move the meeting to another service?",
+        "askText": "Participants will be notified and join the new meeting. There is no way back to this one.",
+        "busy": "All places are taken right now. Try again in a minute",
+        "inProgress": "The session is already being moved. Try again in a minute",
+        "failed": "Could not move the session. Check your internet connection and try again",
+        "refused": "This session can no longer be moved",
+        "mayCome": "If the connection does not come back, the psychologist will move the meeting. We will notify you.",
+        "moved": {
+          "title": "The session continues in a new meeting",
+          "text": "Press “Join” to be together again."
+        }
       }
     }
   },

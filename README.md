@@ -172,8 +172,7 @@ for a call moved to another device. The rest is the 0.11.18 one.
 
 Version 0.11.20 changes `texts/` only (velo BE-372, BE-407): the label of the option `meet` in the console ("Meet",
 "Встречи сессий в Meet" / "Зустрічі сесій у Meet" / "Session meetings in Meet" -- velo's core drops it with BE-372) and
-three message templates of a session moved from meet to Zoom (`practice.moved_to_zoom` to its clients,
-`practice.moved_to_zoom_admins` and `practice.zoom_busy_admins` to the admins). The velo of BE-372 / BE-407 needs it:
+three message templates of a session moved from meet to the other service (one to its clients, two to the admins). The velo of BE-372 / BE-407 needs it:
 comms refuses a profile type without a template. The rest is the 0.11.19 one.
 
 Version 0.11.21 changes `texts/ui/` only (velo FE-515): the two texts of the comment a master sends with a request to
@@ -188,7 +187,7 @@ change methods. The rest is the 0.11.22 one.
 Version 0.11.24 changes `texts/ui/` only (velo FE-484): the texts of the admins' note about an employee of a company
 (`console.companies.employees.note`) and the hint of the search there. The rest is the 0.11.23 one.
 
-Version 0.11.25 changes `texts/ui/` only (velo FE-448): the texts of the switch of the meetings' platform, Jitsi or Zoom
+Version 0.11.25 changes `texts/ui/` only (velo FE-448): the texts of the switch of the meetings' platform
 (`console.settings.platform`). The rest is the 0.11.24 one.
 
 Version 0.11.26 adds `texts/legal/`, the legal documents of the instance (contract 1.2 of `texts/`). It needs the velo of
@@ -197,14 +196,18 @@ BE-225: an older velo refuses the contract. The rest is the 0.11.25 one.
 Version 0.11.27 changes `texts/ui/` only (velo FE-194): the texts of the screen of a legal document (`legal.viewer`). The
 rest is the 0.11.26 one.
 
-Version 0.11.28 changes `texts/ui/` only (velo FE-505): the texts of a session that goes on in Zoom when the call does
-not work (`user.screens.meetCall.move`, `user.screens.meetCall.end.moved`). The rest is the 0.11.27 one.
+Version 0.11.28 changes `texts/ui/` only (velo FE-505): the texts of a session that goes on at another service when the
+call does not work. The rest is the 0.11.27 one.
 
 Version 0.11.29 changes `texts/ui/` only (velo FE-195): the texts of the step of the sign-up where the legal documents
 are accepted (`legal.consent`, `legal.signUp`). The rest is the 0.11.28 one.
 
 Version 0.11.30 changes `texts/ui/` only (velo FE-196): the texts of the psychologist's legal documents in the application
 (`masterScreens.masterApply.legal`). The rest is the 0.11.29 one.
+
+Version 0.11.38 changes `texts/` (velo BE-422): the option `stream`, a meeting moved to the next service
+(`user.screens.practiceMove`), three types of `texts/comms/` under new names; no service of calls is named. It needs the velo
+of BE-422, see CHANGELOG. The rest is the 0.11.37 one.
 
 ## TODO
 
