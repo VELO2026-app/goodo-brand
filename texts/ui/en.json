@@ -233,6 +233,17 @@
             "title": "Video calls",
             "hint": "Session meetings inside the app"
           }
+        },
+        "streams": {
+          "title": "Stream services",
+          "main": "Main",
+          "reserve": "Reserve",
+          "connected": "Connected",
+          "full": "Full",
+          "load": "Sessions now: {now} of {limit}",
+          "loadNoLimit": "Sessions now: {now}, no limit",
+          "problems": "Connection errors",
+          "empty": "No service is connected."
         }
       },
       "values": {
