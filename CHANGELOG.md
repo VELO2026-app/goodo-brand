@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.11.39 (prepared; the tag waits for the owner)
+
+FE-522 (https://linear.app/velo-space/issue/FE-522): **the words of the connected stream services on the admin's "instance"
+tab.** `texts/ui/` alone; `skin/` is the 0.11.13 one (contract `2.8`), `texts/comms/`, `texts/legal/`, `texts/payments/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `console.settings.instance.streams.` `title`, `main`, `reserve`,
+  `connected`, `full`, `load` (`{now}`, `{limit}`), `loadNoLimit` (`{now}`), `problems`, `empty`. The sessions counted are
+  those running on a service now.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) in the pull request of FE-522. With
+  an older tag the card shows the keys' paths.
+
 ## 0.11.38 (prepared; the tag waits for the owner)
 
 BE-422 (https://linear.app/velo-space/issue/BE-422): **the calls of a session name no service: the words of the option `stream` and of a
