@@ -340,7 +340,11 @@
     "addressee_is_master": "You can’t pick yourself. Pick a client from the list.",
     "addressee_not_student": "This person is not one of your clients. Pick a client from the list.",
     "addressee_unavailable": "This person’s access is closed. Pick another client.",
-    "addressee_locked": "The client can’t be changed now: they are booked, a request by link is waiting, or the start time has passed."
+    "addressee_locked": "The client can’t be changed now: they are booked, a request by link is waiting, or the start time has passed.",
+    "practice_slot_taken": "There is already a session with this title at this time. Change the title or the time.",
+    "series_slot_taken": "The series was not published: on one of its dates there is already a session with this title at this time. Change the title or the start time.",
+    "taxonomy_label_taken": "This name is already taken. Choose another one.",
+    "taxonomy_label_separator": "A direction name cannot contain “ — ” (a long dash with spaces)."
   },
   "storeErrors": {
     "bookings": {
