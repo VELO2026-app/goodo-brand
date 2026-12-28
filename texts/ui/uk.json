@@ -854,7 +854,8 @@
         },
         "windowClosedHint": "Check-in закрито — сесія вже почалася",
         "start": "Почати сесію",
-        "restrictGroupNames": "Ви не перебуваєте в групі клієнтів «{names}»"
+        "restrictGroupNames": "Ви не перебуваєте в групі клієнтів «{names}»",
+        "sentNote": "Чек-ін надіслано"
       },
       "schoolPage": {
         "tabs": {

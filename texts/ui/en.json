@@ -863,7 +863,8 @@
         },
         "windowClosedHint": "Check-in is closed — the session has already started",
         "start": "Start the session",
-        "restrictGroupNames": "You are not in the \"{names}\" client group"
+        "restrictGroupNames": "You are not in the \"{names}\" client group",
+        "sentNote": "Check-in sent"
       },
       "schoolPage": {
         "tabs": {
