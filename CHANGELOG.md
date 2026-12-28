@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.11.42 (prepared; the tag waits for the owner)
+
+FE-548 (https://linear.app/velo-space/issue/FE-548): **whether the microphone and the camera are on, under their buttons on
+the call screen.** `texts/ui/` alone; `skin/` is the 0.11.13 one (contract `2.8`),
+`texts/comms/`, `texts/legal/`, `texts/payments/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.meetCall.` `deviceOn`, `deviceOff`.
+- `texts/ui/uk.json`: `user.screens.meetCall.devicesShort` gets a soft hyphen. The name is the longest under the buttons
+  of a phone and takes two lines there.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`), and only then is the velo PR of
+  FE-548 merged: with the tag 0.11.41 or older the call screen shows the key path in place of the word.
+
 ## 0.11.41 (prepared; the tag waits for the owner)
 
 FE-546 (https://linear.app/velo-space/issue/FE-546): **the words that stand in the Check-in button's place once the check-in
