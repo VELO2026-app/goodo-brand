@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.12.0 (prepared; the tag waits for the owner)
+
+FE-381 (https://linear.app/velo-space/issue/FE-381): **a direction without artwork of its own shows the "Psychology" icon
+instead of velo's lotus.** `skin/` alone: contract `2.8` -> `2.12`, new `assets/direction/default.svg` and
+`default-small.svg` (DSGN-58). `texts/` and `seeds/` are untouched.
+
+- **Order of release.** velo with contract `2.12` first (the pull request of FE-381 merged and deployed), then the tag, then
+  velo raises its pin (`.github/brand-skins.json`) and the passports move. An older velo refuses the package, so no tag from
+  this commit on may reach an instance before that velo does.
+
 ## 0.11.43 (prepared; the tag waits for the owner)
 
 FE-547 (https://linear.app/velo-space/issue/FE-547): **the words of the host's background music on the call screen of a session.**

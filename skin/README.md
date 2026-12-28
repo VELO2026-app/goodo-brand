@@ -7,15 +7,16 @@ diff». Converted from the velo skin of generation 1 by
 `frontend/scripts/skin-to-dtcg.mjs` (velo FE-131).
 
 ```
-primer-package.yaml          schema: 1, contract: "2.8" (velo token generation 2; 2.2 = supportMark, 2.3 = mood icons,
+primer-package.yaml          schema: 1, contract: "2.12" (velo token generation 2; 2.2 = supportMark, 2.3 = mood icons,
                              2.4 = weight tokens, 2.5 = velo.fw.label and velo.lh.tight, 2.6 = brand record `layouts`,
-                             2.7 = velo.tg.bg.keyboard, 2.8 = the text role tokens of velo FE-376)
+                             2.7 = velo.tg.bg.keyboard, 2.8 = the text role tokens of velo FE-376, 2.12 = the direction icon)
 tokens/brand.tokens.json     $extensions["velo-skin"]: displayName, shortName,
                              themeColor, backgroundColor, fonts?, supportMark?, layouts?
 tokens/skin.tokens.json      W3C DTCG overrides at the paths of velo's
                              frontend/tokens.json (velo.*, bare.font-body)
 assets/                      logo words, empty ring slots, PWA icons, favicon; assets/bg/
 assets/mood/                 the five mood icons (bad, low, neutral, good, fire)
+assets/direction/            the icon of a direction without artwork of its own
 ```
 
 ## Mood icons
@@ -26,6 +27,17 @@ other place that shows a mood (contract 2.3). Source: the Figma frame «Check-in
 face lines are `currentColor` (velo draws them in the ink `#120054`), the glow
 keeps the mood's own color. `viewBox` is the nominal icon box and the glow runs
 out of it. The set is whole or absent: velo refuses four icons of five.
+
+## Direction icon
+
+`assets/direction/` replaces the lotus velo draws for a direction without artwork of its own: the "Psychology" sign for
+every direction of psychology (contract 2.12, velo FE-381). Source: the Figma frame «DSGN-58 · Иконка «Психология» в
+Goodo» (node 5256:319), approved on 28.12. Both files are one color, `currentColor`.
+
+| file | what | where velo draws it |
+|---|---|---|
+| `default.svg` | the head with a heart in the ring of velo's direction icons (the ring of 431 in a 462 box) | the session card, the diary and every place of 24 px and more |
+| `default-small.svg` | the head with a heart without the ring, 12 × 12 | the method chips (12 px), where the ring and the sign run together |
 
 ## Palette (ink + mint + lavender)
 

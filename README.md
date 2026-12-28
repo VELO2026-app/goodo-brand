@@ -209,6 +209,10 @@ Version 0.11.38 changes `texts/` (velo BE-422): the option `stream`, a meeting m
 (`user.screens.practiceMove`), three types of `texts/comms/` under new names; no service of calls is named. It needs the velo
 of BE-422, see CHANGELOG. The rest is the 0.11.37 one.
 
+Version 0.12.0 sets `skin/` to contract `2.12` and adds `skin/assets/direction/`: the "Psychology" icon of a direction without
+artwork of its own (velo FE-381, DSGN-58). It needs velo with contract 2.12: an older velo refuses the package, so from this
+version on every tag of this repository needs that velo.
+
 ## TODO
 
 - **Support address** (velo FE-251, contract `2.2`): the address will come from
