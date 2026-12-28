@@ -10,6 +10,17 @@ instead of velo's lotus.** `skin/` alone: contract `2.8` -> `2.12`, new `assets/
   velo raises its pin (`.github/brand-skins.json`) and the passports move. An older velo refuses the package, so no tag from
   this commit on may reach an instance before that velo does.
 
+## 0.11.43 (prepared; the tag waits for the owner)
+
+FE-547 (https://linear.app/velo-space/issue/FE-547): **the words of the host's background music on the call screen of a session.**
+`texts/ui/` alone; `skin/` is the 0.11.13 one (contract `2.8`), `texts/comms/`, `texts/legal/`, `texts/payments/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.meetCall.music.` `title`, `forAll`, `start`, `stop`,
+  `stopShort`, `pause`, `resume`, `repeat`, `volume`, `file`, `otherFile`, `tab`, `tabPicked`, `tabHint`, `tabControls`,
+  `headphones`, `paused`, `notHeard`, `silent`, `problem.` `denied`, `noSound`, `unreadable`, `ended`, `failed`.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) together with the screen that reads
+  the keys: a velo that reads them over an older tag shows the keys' paths in the host's call.
+
 ## 0.11.42 (prepared; the tag waits for the owner)
 
 FE-548 (https://linear.app/velo-space/issue/FE-548): **whether the microphone and the camera are on, under their buttons on
