@@ -908,6 +908,7 @@
         }
       },
       "editProfile": {
+        "firstNameRequired": "Введите имя",
         "methods": {
           "adminNote": "Изменение методов требует подтверждения администратора.",
           "comment": {

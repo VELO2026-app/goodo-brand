@@ -903,6 +903,7 @@
         }
       },
       "editProfile": {
+        "firstNameRequired": "Введіть ім’я",
         "methods": {
           "adminNote": "Зміна методів потребує підтвердження адміністратора.",
           "comment": {
