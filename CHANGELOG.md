@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.11.43 (prepared; the tag waits for the owner)
+
+FE-547 (https://linear.app/velo-space/issue/FE-547): **the words of the host's background music on the call screen of a session.**
+`texts/ui/` alone; `skin/` is the 0.11.13 one (contract `2.8`), `texts/comms/`, `texts/legal/`, `texts/payments/` and `seeds/` are untouched.
+The number before this one is left for FE-548, which changes the same screen and goes first.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.meetCall.music.` `title`, `forAll`, `start`, `stop`,
+  `stopShort`, `pause`, `resume`, `repeat`, `volume`, `file`, `otherFile`, `tab`, `tabPicked`, `tabHint`, `tabControls`,
+  `headphones`, `paused`, `notHeard`, `silent`, `problem.` `denied`, `noSound`, `unreadable`, `ended`, `failed`.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) together with the screen that reads
+  the keys: a velo that reads them over an older tag shows the keys' paths in the host's call.
+
 ## 0.11.41 (prepared; the tag waits for the owner)
 
 FE-546 (https://linear.app/velo-space/issue/FE-546): **the words that stand in the Check-in button's place once the check-in
