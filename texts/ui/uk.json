@@ -152,6 +152,9 @@
           "evening": "Вечірня сесія",
           "morning": "Ранкова сесія"
         }
+      },
+      "withdrawals": {
+        "card": "Картка"
       }
     },
     "catalog": {

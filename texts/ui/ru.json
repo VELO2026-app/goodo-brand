@@ -157,6 +157,9 @@
         "lines": {
           "who": "Сотрудник · сессия"
         }
+      },
+      "withdrawals": {
+        "card": "Карта"
       }
     },
     "catalog": {

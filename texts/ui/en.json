@@ -157,6 +157,9 @@
         "lines": {
           "who": "Employee · session"
         }
+      },
+      "withdrawals": {
+        "card": "Card"
       }
     },
     "catalog": {
