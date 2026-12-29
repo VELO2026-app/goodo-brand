@@ -292,7 +292,8 @@
   },
   "common": {
     "pwaDescription": "A platform for well-being sessions",
-    "backToSchools": "My groups"
+    "backToSchools": "My groups",
+    "fieldTooLong": "Too long: {have} of {max} characters"
   },
   "tabs": {
     "practices": "Sessions",
@@ -747,6 +748,11 @@
       "reasonHint": "The administrator will see it. The client will not.",
       "moveTitle": "Move the session?",
       "move": "Move"
+    },
+    "masterNewPromocode": {
+      "validation": {
+        "codeTooShort": "A code needs at least {min} characters"
+      }
     }
   },
   "filters": {
@@ -879,6 +885,7 @@
         },
         "loadFailed": "Failed to load the group",
         "edit": {
+          "avatarLinkInvalid": "Enter a link that starts with https://",
           "title": "Edit the group"
         },
         "leave": {

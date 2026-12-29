@@ -287,7 +287,8 @@
   },
   "common": {
     "pwaDescription": "Платформа для ведення сесій благополуччя",
-    "backToSchools": "До моїх груп"
+    "backToSchools": "До моїх груп",
+    "fieldTooLong": "Занадто довго: {have} із {max} символів"
   },
   "tabs": {
     "practices": "Сесії",
@@ -740,6 +741,11 @@
       "reasonHint": "Її побачить адміністратор. Клієнт не побачить.",
       "moveTitle": "Перенести сесію?",
       "move": "Перенести"
+    },
+    "masterNewPromocode": {
+      "validation": {
+        "codeTooShort": "Код — не менше {min} символів"
+      }
     }
   },
   "filters": {
@@ -870,6 +876,7 @@
         },
         "loadFailed": "Не вдалося завантажити групу",
         "edit": {
+          "avatarLinkInvalid": "Потрібне посилання, що починається з https://",
           "title": "Редагувати групу"
         },
         "leave": {
