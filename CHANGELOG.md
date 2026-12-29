@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.12.1 (prepared; the tag waits for the owner)
+
+FE-550 (https://linear.app/velo-space/issue/FE-550): **the words under an emptied first name on the profile edit screen.**
+`texts/ui/` alone; `skin/`, `texts/comms/`, `texts/legal/`, `texts/payments/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `user.screens.editProfile.firstNameRequired`.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`), then the velo pull request of
+  FE-550 merges: a velo that reads the key over an older tag shows the key's path under an emptied first name.
+
 ## 0.12.0 (prepared; the tag waits for the owner)
 
 FE-381 (https://linear.app/velo-space/issue/FE-381): **a direction without artwork of its own shows the "Psychology" icon

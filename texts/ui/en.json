@@ -912,6 +912,7 @@
         }
       },
       "editProfile": {
+        "firstNameRequired": "Enter your first name",
         "methods": {
           "adminNote": "Changing methods requires administrator confirmation.",
           "comment": {
