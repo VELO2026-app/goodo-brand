@@ -81,7 +81,7 @@
       },
       "input": {
         "rest": {
-          "$value": "transparent"
+          "$value": "#4D407F"
         }
       }
     },
