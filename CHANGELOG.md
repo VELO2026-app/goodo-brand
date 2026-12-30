@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.12.7 (prepared; the tag waits for the owner)
+
+FE-559 (https://linear.app/velo-space/issue/FE-559): **the refusal of a curator or an admin who creates a session for a
+master while the master's own draft holds that title and time.**
+`texts/ui/` alone; `skin/`, `texts/comms/`, `texts/legal/`, `texts/payments/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, new, in no catalog of velo: `errors.practice_exists_as_draft`.
+- **Order of release.** The velo pull request of FE-559 and this tag need no order: a velo that reads the code over an
+  older tag shows its generic failure. The words appear once velo raises its pin (`.github/brand-skins.json`) to this tag.
+
 ## 0.12.6 (prepared; the tag waits for the owner)
 
 FE-387 (https://linear.app/velo-space/issue/FE-387): **the sessions a company pays for its employee: what is left on the
