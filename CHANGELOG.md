@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.12.9 (prepared; the tag waits for the owner)
+
+FE-562 (https://linear.app/velo-space/issue/FE-562): **the client sees "Психолог" / "Psychologist" instead of "Мастер" /
+"Master" on the specialist's profile, after an invite link and on the session page.**
+`texts/ui/` alone; `skin/`, `texts/comms/`, `texts/legal/`, `texts/payments/` and `seeds/` are untouched.
+
+- `texts/ui/{ru,uk,en}.json`, overrides of velo's catalogs:
+  `user.screens.masterPublic.{title,role.master}`, `user.screens.practiceDetail.fields.master`,
+  `masterScreens.studentJoin.{schedule,restricted.title}`.
+- Reworded: `masterScreens.studentJoin.{title,restricted.text}`.
+- `user.screens.masterPublic.role.master` is also the name shown when a profile has none, and the master option of the
+  group role choice.
+- **Order of release.** No velo code change is needed: every key is already in velo's catalogs. The words reach velo's CI
+  once velo raises its pin (`.github/brand-skins.json`) to this tag, and an instance once its passport takes the tag.
+
 ## 0.12.8 (prepared; the tag waits for the owner)
 
 FE-560 (https://linear.app/velo-space/issue/FE-560), DSGN-83: **the words of the meeting host's music panel and of the status
