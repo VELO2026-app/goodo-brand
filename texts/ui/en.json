@@ -716,13 +716,15 @@
       "resetConfirm": "Reset the link? The old one will stop working. Those who have already followed it stay your clients."
     },
     "studentJoin": {
-      "title": "You are now a client of",
+      "title": "You are now a client of the psychologist",
       "restricted": {
-        "text": "You cannot become this master's client."
+        "text": "You cannot become this psychologist’s client.",
+        "title": "The psychologist has restricted your access"
       },
       "own": {
         "text": "Send it to the people you want to invite as clients."
-      }
+      },
+      "schedule": "Psychologist’s schedule"
     },
     "masterChat": {
       "peerFallback": "Client"
@@ -989,8 +991,10 @@
           "alreadyLeftSchool": "The master is no longer in the group"
         },
         "role": {
-          "student": "Client"
-        }
+          "student": "Client",
+          "master": "Psychologist"
+        },
+        "title": "Psychologist"
       },
       "myBookings": {
         "empty": {
@@ -1006,7 +1010,10 @@
         "titleBooked": "My session",
         "titlePlain": "Session",
         "aboutSection": "About the session",
-        "checkinCta": "Check-in before the session"
+        "checkinCta": "Check-in before the session",
+        "fields": {
+          "master": "Psychologist"
+        }
       },
       "practiceLive": {
         "notFound": {
