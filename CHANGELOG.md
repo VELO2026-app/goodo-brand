@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.12.10 (prepared; the tag waits for the owner)
+
+BE-348 (https://linear.app/velo-space/issue/BE-348): **the reminder three days before a session: to the participant, with the
+moment until which he may cancel for nothing, and to the master of a session somebody is booked on.** `texts/comms/` alone;
+`skin/`, `texts/ui/`, `texts/legal/`, `texts/payments/` and `seeds/` are untouched.
+
+- `texts/comms/{ru,uk,en}.yaml`, three new types, each in `in_app`, `telegram` and `email`:
+  - `booking.reminder_3d` (`practice_title`, `master_name`, `scheduled_at`, `free_cancel_until`) -- «Сессия через 3 дня» / «Сесія через 3 дні» /
+    “Session in 3 days”. The words of the reminder of 24 hours and one line more, in every channel: «Отменить бесплатно можно до
+    {free_cancel_until}.» / «Скасувати безкоштовно можна до {free_cancel_until}.» / “You can cancel free of charge until
+    {free_cancel_until}.”
+  - `booking.reminder_3d_past_deadline` (the same without `free_cancel_until`) -- the same title and words without that line: for an
+    instance whose deadline of a free cancellation is over three days before.
+  - `practice.master_reminder_3d` (`practice_title`, `scheduled_at`) -- «Ваша сессия через 3 дня» / «Ваша сесія через 3 дні» / “Your session in 3 days”.
+- The buttons are the ones of the other reminders.
+- Checked with velo's `backend/scripts/check_comms_texts.py` of the BE-348 branch and with `comms validate` v4.6.1: 0 problems.
+- **Order of release.** The tag first, then velo raises its pin (`.github/brand-skins.json`) in the commit of BE-348, and the
+  instance's passport takes this tag together with that velo: comms refuses a profile type without a template and a
+  template of a type the profile does not declare. No pin is raised to this tag before that commit.
+
 ## 0.12.9 (prepared; the tag waits for the owner)
 
 FE-562 (https://linear.app/velo-space/issue/FE-562): **the client sees "Психолог" / "Psychologist" instead of "Мастер" /
